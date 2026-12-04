@@ -1,0 +1,1445 @@
+{
+ "U0.5.3.2.3.1.1": {
+  "core_idea": "Schur unfolding turns the zero theta lift into vanishing of the distinguished descent of the conjugated highest-weight coefficient, and the fitted parameter makes the distinguished Fock vector a half-edge for the swapped correspondence, so the real type’s reproducing property expresses polynomial descents of that coefficient with the auxiliary finite datum as real convolutions of the distinguished descent. Moving real translations into the polynomial data, removing the target determinant twist, and using highest-vector cyclicity give vanishing for every coefficient, including with integrated polynomial data, so [AuxPair.descentsVanish_of_reflectionSum] uses reflection sums and twist-place nontriviality to give vanishing for all descents to U(W) with data vacuum off the level. Conjugate-linearity transfers Hecke annihilation to the conjugated test value with unchanged modulus, and the off-level condition, sphericity at w, unramified base change at w̄, and the rank bound let [descentsVanish_add_planes] propagate vanishing up the hyperbolic tower.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.2.1.1.1.2": {
+  "core_idea": "On the adapted model over definite J, block theta factorization and vacuum expansion turn the slice periods into rapid equal-rank periods, so universal vanishing and [thetaLarge_eq_apply_one_of_even_rank] give a zero small-side exchange by the sign alternative of [stdExchange_of_periods], and μ ≥ k lets [exists_stdExchange_removing_planes] descend a determinant lift to the vacuum, whose positive identity period over U(0) contradicts vanishing whenever a character exists. Starting with a datum whose ratio is nonzero for one character, [exchange_of_partners] gives two exchanges through zero with reciprocal L-value factors, and Fubini on their common determinant-twisted (J,J) kernel identifies the product of exchange constants with a character-independent zero-space value, making the nonnegative ratio constant. Framed comparison and [thetaLarge_move] transport the period up to phase and translation, so group constancy gives the same ratio on ℍ ⊕ W.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.3.1.4": {
+  "core_idea": "[Data.auxLift_injective] makes θ_jθ_j^* surjective in finite dimension, realizing F as a theta lift whose conjugate is adelic-holomorphic because [mem_holomorphicData_of_highestVector] extends joint-harmonic holomorphy to all class vectors by compact equivariance and distinct Harish-Chandra entries, and [isAdelicHol_pairTheta] transfers it to the kernels. If F is nonzero, [exists_near_max] bounds the first minimum from below at near-maximal points, where [Data.exists_fNatural_approx] supplies translated carrier combinations approximating K₀ with a strict lower bound on |K₀(1)| and [Data.mul_fNatural_mem_rapidOfLevel_and_hol] supplies carrier holomorphy and product decay. Under the integrability premise for m_κ, [reproducing_formula_modKernel] uses a negative-letter highest-vector seed made holomorphic by [letterPoly_highestVector_holomorphic], with compact translates in the tableau span by Weil substitution and Schur re-expansion, to express the weighted integral through conjugates of single-class pairings, whose vanishing gives [isolation]’s contradictory upper bound on |K₀(1)|.",
+  "promotions": [
+   {
+    "lean_name": "Data.mul_fNatural_mem_rapidOfLevel_and_hol",
+    "name": "Carrier holomorphy and decay",
+    "why": "It supplies the carrier holomorphy required by isolation and the rapid decay of the products required by the reproducing formula."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3": {
+  "core_idea": "On ramified inputs, [Data.seesaw] identifies the lift chains of P(cφ) with composite lifts, so a positive rational scaling with prime exponents ⌊err(p)−gain*(p)⌋ gives integrality above p on the small-index submodules from [Data.exists_indexDvd_Bmu_divisible] for twists of modulus prime to p and cancels the gains up to weighted losses in [Data.weylNormSq_Bmu_le] on the short spanning set from [Data.span_short_ramifiedColumns]. Matching the top and a-place prime sums isolates −m·rem, Stirling’s bound for the normalized factorial jet and the lower bound on log N give h₀ ≤ h_main − m·rem + 𝓑, and harmonic summation of inverse-prime losses reindexed at p = mc ± 1, together with the upper bound on log N, gives Σₚ err(p) log p ≤ 𝓑. [Data.normSqAt_goodProjTranslate_le] uses self-adjointness of the conjugate idempotents, group order and a uniform class count to bound the projection cost within the 𝓑·log b allowance, while lattice-preserving output translations and integral coefficients of the scaled idempotent preserve integrality, so local index bounds pull back to ramified sources and determinant costs multiply across translates.",
+  "promotions": [
+   {
+    "lean_name": "Data.normSqAt_goodProjTranslate_le",
+    "name": "Projected class-sum bound",
+    "why": "It incorporates the uniform arithmetic class-count bound at the relevant output level."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.2.3": {
+  "core_idea": "Auxiliary primes chosen by Chebotarev, at which the cocycle's value on tame inertia is tied to its value on Frobenius, cut every Selmer group down to its balanced budget; twisting by a character whose value at the tame generator of each added prime is a point 1 + t(u − 1) on a line through 1 makes these ties hold automatically, up to a defect measured by det(uρ(Frob) − 1). Since Selmer lengths and family values are bounded by valuations of polynomials in the character values, one first picks a root of unity u on the line and then a tuple of ℓ-power roots of unity at all added primes, keeping all these valuations — and the Euler factors contributed by the added primes — within a small δ of their values at the trivial character.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.3.2.2.2.2.3.1": {
+  "core_idea": "With the cokernel killers E^a and ℓ^a from [Lift.KummerChart.PairingSide.killsCokernel_of_isUnramified], [Lift.KummerChart.PairingSide.pointsOver_nonempty_of_killsCokernel] gives lifts by dividing out the E-power, and [Lift.KummerChart.PairingSide.pointsOver_nonempty_of_noMultipleNear] deepens them freely to ρ_{2a+η}, with own-exponent shift −η for all constants and zero for ℓ^a multiples. For −η ≤ t < 0, [Lift.KummerChart.JumpLattice.exists_comb_of_jumpMultiplicity_le] makes the (0,t) exponent positive via a relation with one coefficient 1, [Lift.KummerChart.JumpLattice.mem_withExponents_of_deep] advances shift t to t+1, and [Lift.relLength_le_of_relations] bounds the total loss by a·n_i using multiplicity and ℓ^a-annihilation of successive constant quotients. For the negative far window, apply [Lift.KummerChart.PairingSide.relLength_deepConstants_le] twice, rounding E-depth up to the least ℓ-multiple at or above target, with zero far-line cost and a factorial valuation bounding low-line cost by a+1, then raising φE-depth at σ⁻¹i by W+1 per line plus 2a on low lines, at most three per step by the gap, while relaxing E-depth to target.",
+  "promotions": [
+   {
+    "lean_name": "Lift.KummerChart.PairingSide.pointsOver_nonempty_of_noMultipleNear",
+    "name": "Pointwise Free Deepening",
+    "why": "It deepens individual normalized lifts while controlling their own exponents at the shifts needed for the induction."
+   }
+  ],
+  "from": "split_apply14 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply15/r1"
+ },
+ "U0.5.2.1.1.1.1.1.1": {
+  "core_idea": "[exists_isEquivariantLift] realizes the scaled theta difference as an equivariant lift, and [Theorem A] reduces its vanishing on standard column data to centre coefficients along D on the dual frame’s standard column, at invertible Gram indices unrepresented by t′ and at T = J_{V′} with q = α·x_{V′}·Y and Y_f unitary up to integral change of basis. At standard tests, invertible-Gram unfolding with [Space.Splitting.sourceTerm_levi] and [ReadsAt.sourceTerm_localDatum] gives slice periods with stabilisers U(W₁) and the trivial group, and integral frame extension confines the large-side contribution to the finite block-diagonal saturation of K_f, where compact invariance and the translated slice-period identity give the inner integral for integration in stages with cutoff ρ there and zero elsewhere, yielding after determinant cancellation proportionality by l(𝔠) times a scalar of fixed positive modulus. At invertible indices unrepresented by t′, [thetaTerm_stdDatum_spec] gives vanishing by automatic Gram support on the small side and the support alternative on the large side, while positivity of μ at every infinite place gives the strict bound for [centreCoeff_eq_zero_of_not_negative] under the sign alternative.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.3.3": {
+  "core_idea": "At served small non-split primes, take \\(S=Y^mM+p^{j_p}M\\), where \\(Y\\) is the scaled Hecke product for a full mark from [Data.exists_isMarked] that eliminates unprotected collisions by [Data.IsFullMark.collisionSum_evenPlaces_eq_zero], and the jet bonus in [Data.le_jetExponent] cancels the top term in [Data.IsMarked.sum_lowColumns_le], giving valuation at least \\(\\mathrm{gain}(p)-2\\mathrm{loss}(p)\\) on \\(Y^mM\\) via [Data.IsGoodDatum.gaugeLe_markOperator_pow]. The padding absorbs the empty-mark collision bound from [Data.collisionSum_le], while [Data.mul_collisionSum_le_loss] makes that estimate sufficient on \\(S=M\\) at unserved small non-split primes, and [HasType.prod] composes the elementary-divisor bounds from [Data.IsMarked.hasType_markOperator] to control the padded module’s index, using \\(2m^2f\\le x^{14}\\) to bound the accumulated padding cost. At \\(N\\), require the Fourier iterate \\(F^{ϱ+1}\\phi\\) to be integral at \\(d_N\\), with [Data.exists_indexDvd_fourierOp_pow] controlling the relative index and [Data.gaugeLe_Bmu_at_N] giving valuation at least \\(-3mfb\\) for ramified forms, while [Data.IsGoodDatum.gaugeLe_one] gives integrality on \\(M\\) at the remaining primes.",
+  "promotions": [
+   {
+    "lean_name": "Data.exists_isMarked",
+    "name": "Full mark construction",
+    "why": "The order and decomposition-group arguments show that primes induced by tops occur in distinct conjugate pairs, so one can choose a representative from each pair."
+   },
+   {
+    "lean_name": "Data.exists_indexDvd_fourierOp_pow",
+    "name": "Fourier lattice index",
+    "why": "It packages the Fourier shift, the diagonal lattice comparisons, and the tableau determinant bound that together control the relative index."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.4.1.1.1.5.1.3": {
+  "core_idea": "[Filling.lintegral_boxCutoff_le_of_average] supplies ν·|ℬ| and reduces the orbit sum to uniform bounds on unipotent polydisc averages, with at most i^{k+1} colours from residues of the columns of the conjugate-transposed middle block modulo the g-scaled Ô-span of the first m conjugated frame Gram rows. Within each colour, [Filling.HasLevel.exists_frameImage_toRows₂_eq_add] gives shift labels integral in class coordinates, and radii proportional to inverse frame scales let [exists_kernel_frameVolume_le] bound the volume-ratio powers by translates of a common kernel at each place. Integrality of the Hermitian norm separates polydiscs with distinct labels, so contributors share an evaluation point and their frame images differ only along isotropic frame directions, giving a box-count factor τ via [Filling.tsum_classCutoff_box_le], while frame-scale cancellation, minor integrality and the size of g bound the kernel mass by τ·(b⁴g)^{−mkf}·λ^{−(k+1)/2}, with τ absorbing the rank-independent loss.",
+  "promotions": [
+   {
+    "lean_name": "Filling.pow_le_tailScale",
+    "name": "Tail scale power bound",
+    "why": "It supplies the rank comparison needed to absorb the frame count and the rank-independent kernel loss into one τ each."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.3.1.7.1": {
+  "core_idea": "Sign change expresses the conjugated scaled multiplier as a weighted double class sum of conjugates of products of three definite theta kernels, with the scalar lift kernel conjugated inside each product and the uniform scale absorbing the sign-change factor, stabiliser denominators, normalisers from [exists_modKernel_integral_bound], and the hook denominator from [Data.exists_denom_linePolyCoords]. For p ∤ N(Q), weak approximation makes the translated arguments integral, and short-basis lattice membership from [Space.exists_short_basis_stdSpace] gives integral polynomial coefficients after hook scaling, while the automorphy factor from [modKernel_embFin_mul] cancels the stacked determinant factor, leaving the Schur action from [twoSidedSubst_firstColsCoord] that CM conjugation identifies with gauge transport to the integral point, where [exists_modKernel_integral_bound] applies. For Q = ∅, Weyl duality reduces the vector estimate to scalar kernel bounds, the same basis has entries bounded by g⁴ at every complex embedding by scale comparison so [Data.weylNormSq_linePolyCoords_le] controls the test polynomials, and combining the kernel bounds, datum bound, and class counts from [Data.card_stdClasses_le_exp] gives squared Weyl norm at most exp(r·B₀) at every conjugate by scale comparison.",
+  "promotions": [
+   {
+    "lean_name": "Data.exists_denom_linePolyCoords",
+    "name": "Uniform hook denominator",
+    "why": "The integral Fock dual basis gives coefficient-ring control after translation and quantitative degree and denominator bounds."
+   },
+   {
+    "lean_name": "Data.weylNormSq_linePolyCoords_le",
+    "name": "Line polynomial Weyl bound",
+    "why": "Reduction to maximal minors and Cauchy–Binet give the direct Weyl norm estimate at the required scale."
+   },
+   {
+    "lean_name": "twoSidedSubst_firstColsCoord",
+    "name": "First-column equivariance",
+    "why": "It carries the full polynomial substitution identity through Fock pairing to the Schur action on tableau coordinates."
+   },
+   {
+    "lean_name": "modKernel_embFin_mul",
+    "name": "Rational kernel translation",
+    "why": "It connects rational translation of the theta kernel to the two-sided polynomial substitution and the automorphy multiplier."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.3.2.2.2": {
+  "core_idea": "For p > k, the scale bounds give d < k and hence inertia, and truncation reserves budget to borrow the first Legendre layer from −pσ up to its degree, with the first ask term paying the shortfall and the squared depth block absorbing the remaining valuation. For p ≤ k, borrow ⌊n_σ/p^e⌋ between b-places at odd e < s in the inert case, using the three-term condition and the 2-adic order bound to rule out triples on short orbit segments and prevent loan conflicts, while the congruence modulo N₀ excludes ramified b-to-b steps. Bound each live layer by its unweighted ask term, any loan at that exponent, and a geometric error, then sum with the ask weight to obtain the coefficient 1/(p−1)−ρ_p and use factorial divisibility of the depth block to cover the error and 4b₂.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.4.1.1.1.4": {
+  "core_idea": "Take j minimal for normal form, allowing the vacuous index ϱ + 1, and use [Filling.hasCommonFlagVector_of_le], where coherence on conjugate Eichler transformations propagates the leading pair and norm comparison at z gives equal leading norms, so normalization and minimality rule out nontrivial relations fx = γfy with y supported below j. Normal form puts any padded leading block kernel vector in the kernel of Z, and the norm identity uses positive definiteness at an infinite place of X₀, the full orthogonal complement of the hyperbolic planes and Ez, to turn a nonzero such vector into a forbidden relation, proving D_j ≠ 0. At the vacuous index, vanishing discriminant lets the same identity turn the last adjugate column into a forbidden relation, excluding that index.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.4.1.1.1.1": {
+  "core_idea": "Take g = ω and use [isCuspKernel_typeKernel] and [Space.exists_kernel_form] to build deep-level Poincaré tests whose periods vanish by orthogonality, while away from the cusp [norm_poincare_period_sub_le] isolates the subgroup convolution by splitting 2A decay between an integrable shifted envelope and a packing bound on congruence-separated last columns. With α = (z ⊕ 1)ω, kernel averaging via [Space.IsForm.realConv_translate] gives y(x) times the branching product, while 4A decay from [norm_dsCoeff_le_pow] absorbs the polynomial error weight and [integral_tail_le] controls the remaining mass so the branching lower bounds yield halving. Near the cusp, square-root interpolation of 4A decay with [norm_dsCoeff_sub_le] controls translated kernel differences in L¹, so reproduction bounds variation at scale m⁻² and [Space.IsForm.norm_le_of_firstMinimum_lt] gives the same halving, forcing vanishing by [le_of_halving].",
+  "promotions": [
+   {
+    "lean_name": "norm_dsCoeff_le_pow",
+    "name": "Coefficient Power Decay",
+    "why": "The gap-controlled decay absorbs the polynomial translate weight and leaves an integrable tail."
+   },
+   {
+    "lean_name": "integral_tail_le",
+    "name": "Quantitative Tail Mass",
+    "why": "The explicit mass bound makes the averaged error small relative to the branching product."
+   },
+   {
+    "lean_name": "Space.IsForm.norm_le_of_firstMinimum_lt",
+    "name": "Siegel Cusp Estimate",
+    "why": "The first-minimum cutoff links uniform local variation to the desired halving bound."
+   },
+   {
+    "lean_name": "norm_dsCoeff_sub_le",
+    "name": "Coefficient Lipschitz Bound",
+    "why": "The uniform Lipschitz estimate supplies the small factor in the translated-kernel difference."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3.3.1.1": {
+  "core_idea": "[IsSplitLevel.translateSum_eq_sum_name] expands the vacuum-projected paired translates into last-column cuts and last-row characters, with translation and character exchanging factors on S away from π and equality after summation, while the split Weil action and theta equivariance absorb the diagonal substitutions into the lift data, cancel intermediate translations, and leave u₀ at each pair’s output. Integral equivariance and row-to-column conjugation by u₀ give the laws for [IsSplitLevel.compUpTo_pairs_eq_smul], which collapses the primitive orbit, uses ramification to discard vectors with a zero local component and nonunit corner residues, and transports one Fourier operator per pair to the source, leaving every lift cut to e_n. Orbit counts are integral and transport factors have N-adic size at most one by base-change cancellation and rank monotonicity, so two middle-rank determinant factors per pair, each bounded by N^{2fb}, give |ι(t)| ≤ N^{2mfb}.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.3.2.1": {
+  "core_idea": "Add augmentation multiples of the normaliser to the trace-ideal relations to force specialised ρ-cocycles to vanish at γ_π and impose the character coboundary condition, then use determinant–length duality to bound the ρ determinant at π and X=0. Dropping level coordinates forces vanishing at δ_w, so detection on s and duality modulo p give identity rows patched across characters, while [exists_mem_fittingIdeal_block] bounds v(d_e(0)) for reduced character Fitting elements d_e∏_{j∈I_e}X_j modulo earlier-variable colon ideals, with the ordered product absorbing those errors modulo variable squares. Glue the blocks on every lift using scalar and Lagrange elements, extract determinant factors from the level rows and Schur complement, and sum the annihilators from [exists_ribet_element_cramer], which include the trivial-character trace factors, to eliminate proper-divisor coefficients and isolate the bounded full squarefree coefficient, while the trivial character makes β vanish on the lifts.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.3.1.1": {
+  "core_idea": "[explicit_matching_of_sum] glues the twisted carrier class sum from [stdClassSum_carrierXi_eq_carrierForm] to the determinant-row exchange [explicit_matching] by a character-weighted general linear average that supplies partner data and twist-independent normalization, while the carrier and exchange scalars supply the signed-line and main-line factors in the squared scalar’s denominator. The factorization u·w = u_i makes the averaged trace invariant under the row stabilizer, so [stdClassSum_rowStabilizer_eq] unfolds through the unique coset on the invertible-block support and uses its block determinant to produce the product datum. Laplace expansion [Data.stdClassSum_carrierXi_eq_lineMultiplier] separates the stacked determinants, and [kernel_of_orthogonal_sum] factors each term over W_j, I_j⁻, and L⁺, so the I_j⁻ theta constant times the carrier-weighted L⁺ sum gives the line multipliers of the W_j coset sum.",
+  "promotions": [
+   {
+    "lean_name": "explicit_matching_of_sum",
+    "name": "Gluing exchange identities",
+    "why": "The character-weighted GL average produces partner data for explicit matching and supplies the reciprocal group-order normalization."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3.3.3.1.4": {
+  "core_idea": "Use unipotents 1+A with A²=0 and A supported on the paired entries and full remaining block to turn depth at least d for every translate into order-d vanishing at points indexed by residue-field tuples, treating non-deep variables as scalars. The reciprocal costs of the deep variables multiply to the point count, and iterated Frobenius shifts letters so staggered coordinate powers recover the parameters through a system triangular after specialization, giving coordinate-power relations with polynomials of cost below 1 so [exists_le_cost_of_vanishing] forces a supported monomial of cost at least d in each nonzero form of V_d. Projection onto coefficients of cost at least d is therefore injective, and counting levels per monomial bounds the dimension sum by μ^N times (1 plus the mean cost), with exponent symmetry, alternating parity, and the size bound giving mean cost at most z.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.3.2.3.1.1.2": {
+  "core_idea": "At each one-plane induction step, reduce by density to Fock–vacuum data, move the source Hecke operator to the conjugate place by bilinear adjointness, and use [hecke_transfer_of_equivariant] to obtain sphericity and a rescaled annihilator after canceling nonzero factors. Induction and [DescentsVanish.integral_sourceTerm_eq_zero] kill the new line’s constant-term integral, while at large height a rational isometry carries a short isotropic lattice vector to the new line’s generator. Averaging Heisenberg differences via Weil equivariance gives the remainder’s difference criterion, and isometric translations carry over the height bound from [ThetaKernel.moderate_growth], so [exists_norm_name_le] gives boundedness by definiteness of the source and [eq_zero_of_heckePolyOp_eq_zero] forces vanishing because the rank bound makes the transferred parameter small enough.",
+  "promotions": [
+   {
+    "lean_name": "hecke_transfer_of_equivariant",
+    "name": "Vacuum-vector Hecke transfer",
+    "why": "The appendix’s operator identity gives target sphericity and transfers the Hecke relation on the vacuum vector before evaluation against Y."
+   },
+   {
+    "lean_name": "exists_norm_name_le",
+    "name": "Uniform theta cusp estimate",
+    "why": "The appendix formulation supplies the difference criterion that gives a uniform bound on the theta remainder."
+   },
+   {
+    "lean_name": "ThetaKernel.moderate_growth",
+    "name": "Height-based theta growth",
+    "why": "It supplies the theta functional bound in the Schwartz norm and first-minimum heights used by the cusp estimate."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.2.1.1.1.1.1.1.1": {
+  "core_idea": "With standard row data as partners and kernel stability, [IntegralFrame.partner_mem_of_unimodular_vanishing] reduces vanishing to shear tests, and weak approximation, Fourier inversion and the shear law reduce those tests to coefficients of 𝒟Ψ₀ at finite adelic points trivial at S with (δ⁻¹T)_S primitive, where Fourier support gives T = ȷβ with β hermitian and primitivity gives invertibility. With the extra plane staged and integral right invariance off S ∪ S̄, [freitag] reduces to base points whose frame action is γ off S ∪ S̄, with T[γ] primitive there, and the identity elsewhere, using bordered radical invariance from tame equivariance and [shear_invariant] via the trivial upper-right shear character. Hermitian symmetry extends tame primitivity to S̄, completing finite unimodularity, so for matching signatures t′ in the stably unramified setting, [exists_orthonormal_Ô] supplies an integral orthonormal basis and [Space.exists_eq_move] supplies the rational isometry and compatible adelic frames for Levi transport to (i), while a real signature mismatch for β gives (ii).",
+  "promotions": [
+   {
+    "lean_name": "shear_invariant",
+    "name": "Standard Datum Shear Transfer",
+    "why": "It bridges the upper-right block shears detected by the bordered coefficient and the different shear induced by the radical translate."
+   },
+   {
+    "lean_name": "freitag",
+    "name": "Adelic Unitary Freitag Principle",
+    "why": "Lattice-index descent and shears along the reversed extra plane force an integral inverse for the Siegel bracket."
+   }
+  ],
+  "compressed": true,
+  "fallback": null,
+  "edit_notes": [
+   "The promotion exposes the stable unramifiedness needed for finite integral orthonormalization. The precise statement must include that assumption for this proof to apply."
+  ],
+  "verify_notes": [
+   "The precise statement omits stable unramifiedness, which the matching-signature argument uses in [exists_orthonormal_Ô] and [Space.exists_eq_move]."
+  ],
+  "verdict": "sufficient",
+  "source": "split_apply13/r3"
+ },
+ "U0.4.1.1.1.5.2": {
+  "core_idea": "Group contributing pairs by first class, shared label and common link \\(T^\\circ\\) of codimension \\(i\\), then cut to \\(L=T^\\circ\\cap(\\gamma f)^\\perp\\) of codimension at most \\(i+\\varrho+1\\), where isotropy from [mem_link_iff_orthogonal] and definiteness on \\(X_0\\) give \\((\\gamma'\\gamma^{-1}-1)x\\in X+\\gamma'X\\) for \\(x\\in L\\). In adapted coordinates, congruence gives each integral cut vector \\(y\\) the lift \\(-g^{-1}(\\kappa'\\kappa^{-1}-1)y\\) in the partner’s saturation lattice, whose frame values multiplied by \\(g\\) equal those of \\(y\\), so the partner’s index at \\(g\\) divides its saturation index, while finite-index row truncation makes the first term’s index at \\(g\\) divide its unscaled index times the row multiplier. Apply [Filling.tsum_invPowWeight_le_of_codim_le] to partners on \\(L\\) and first terms on \\(T^\\circ\\), bound the product by \\(\\tau^{i+1}\\) using [Filling.pow_le_tailScale], then sum over labels, apply [Filling.sum_latticeDisc_inv_le] and divide by the count weight to get \\(2^{-i}\\tau^2\\) per layer and at most \\(2\\tau^2\\) overall.",
+  "promotions": [
+   {
+    "lean_name": "Filling.pow_le_tailScale",
+    "name": "Tail scale absorption",
+    "why": "It supplies the size estimate that absorbs the product of the two labelled-term bounds."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.4.1": {
+  "core_idea": "Map the short spanning forms from [span_isShort_eq_top] through the twist-independent surjection of [Data.exists_isTidy_integral_eq_gridPeriod], then use its tidy period identity, [Data.gridPeriod_climb], and [Data.gridPeriod_eq_endPeriod] to express level-indexed lift pairings as a fixed multiple of end periods divided by γ(ϑ), which costs 2m² squares. At representatives integral above ℓ, use rows of C from [exists_dual_pairing_of_isHCParam] as delta tests and rescale the images by the hook number h, the common denominator-clearing integer from [Data.exists_mul_endPeriod_mem_embValRing], and a nonzero normalization involving γ(1), so C·A = h·Id gives integrality of the γ(ϑ)/γ(1)-corrected lifts away from twist ramification. For the trivial twist, norm-realizing delta tests at a level with trivial stabilisers let [Data.endPeriod_le] bound each squared conjugate lift norm by a controlled multiple of the norm itself, yielding the squared-norm bound exp(x₁²b²) by the scale inequalities.",
+  "promotions": [
+   {
+    "lean_name": "Data.gridPeriod_eq_endPeriod",
+    "name": "Last-stage period comparison",
+    "why": "It supplies the uniform comparison required to apply the climb to the end period."
+   },
+   {
+    "lean_name": "exists_dual_pairing_of_isHCParam",
+    "name": "Integral dual-weight pairing",
+    "why": "Its scaled inverse supplies integral coordinate probes, and its norm identity supplies the conjugate size test."
+   },
+   {
+    "lean_name": "span_isShort_eq_top",
+    "name": "Short forms span",
+    "why": "It supplies source forms that span while meeting the finite-place integrality and conjugate size requirements simultaneously."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.3.2": {
+  "core_idea": "Joint invariance unrolls the lift into plain class sums, with principal level inclusion giving the class count via [Data.card_stdClasses_le_exp] and lift-weight compatibility letting [Parameters.norm_jet_le_of_isAdmissibleComb] bound conjugated Schur jets of integral vacuum translates at scale π̄_g. Counting columns strictly below the target rank isolates one nominal a-row at each a-place and k−1 base rows per place, with factorial increments controlling excess jet costs and nonnegative jet sizes allowing k base rows in the upper bound. The triangle inequality combines the class count, coefficient bound and products of stage bounds before squaring, then [Data.weylNormSq_restrictToY_le] gives the height-one restriction saving up to a loss, the local ask identity cancels the height’s prime sums against twice the logarithmically weighted gains, and the scale inequalities absorb the remaining costs into the error budget.",
+  "promotions": [
+   {
+    "lean_name": "Data.card_stdClasses_le_exp",
+    "name": "Uniform class count",
+    "why": "Bounds the number of class tuples through the principal congruence subgroup at each stage."
+   },
+   {
+    "lean_name": "Data.weylNormSq_restrictToY_le",
+    "name": "Restriction norm bound",
+    "why": "Controls the Weyl norm cost of the branching matrix in the restriction estimate."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.3.2.2.2.2.3.1.1": {
+  "core_idea": "Raise depth one step at the least unfinished jump, where lower jumps have strictly greater current depth, and use [relLength_comap] and [relLength_mono] to bound the loss by the relative length of the deep lifts modulo the raised deep lifts plus the current kernel lattice. [Lift.KummerChart.PairingSide.exists_reaches_deep] annihilates this quotient by $\\ell^T$ for step cost $T$, while [Lift.KummerChart.PairingSide.exists_inclKer_eq_of_projTriv_eq_zero] lifts the kernel terms to $Y$, where [Lift.KummerChart.JumpLattice.exists_comb_of_jumpMultiplicity_le] gives a combination with one coefficient $1$ whose $\\ell$-multiple lies in the target up to an error at $E$. Deepen the error across the $\\ell$-free gap at zero cost, divide by $E^{\\ell^k}$, and use $E^{\\ell^k}\\equiv\\varphi^k(E)\\pmod{\\ell}$ for the kernel correction before cancelling $\\ell$ from the exponent conditions by [Lift.KummerChart.JumpLattice.mem_withExponents_of_smul] and summing the bounds from [Lift.relLength_le_of_relations], each the step cost times residue degree times jump multiplicity.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.3.2.2": {
+  "core_idea": "Build Θ from the high-multiplicity frame supplied by [Parameters.exists_isTightFrame], with a linear form whose coefficients are p-adic units, and use four squares in ℤ_p summing to −2 and [CMLattice.exists_log_theta] to factor Θ⁻¹ into five series whose coefficients are bounded by the monomial maxima, giving six-fold splits for integral parameter series. At split primes, combine the six-fold splits for n and zero obtained by applying [CMLattice.katz_divisibility_limit] along that form, while at nonsplit primes [Parameters.norm_iota_periodFactor_eq_one] gives unit scale, [Data.exists_isFrobPacking] budgets the loss, and [exists_hasLargeSplit_of_pairs] supplies the paired-derivative gain, with a unit coefficient from tightness or the Katz bound handling the remainder. [Parameters.exists_finitePart_of_isTightFrame] realizes the twelve maximizing blocks in an integral datum whose vacuum expansion and [exists_heis_vacElem_eq_sum_modDatum] transfer the bound ultrametrically to an indicator coefficient, using a fixed denominator formed from the level and depth factors and a nonzero scaled vacuum value, with conjugates controlled by admissibility and the rank-one bound from [Parameters.exists_isJetConjugate_generator] at the prescribed scale κ₀, multiplied across the twelve coordinates.",
+  "promotions": [
+   {
+    "lean_name": "Parameters.norm_iota_periodFactor_eq_one",
+    "name": "Period factor unit criterion",
+    "why": "Supplies the common scale compatibility needed to apply paired derivatives to Θ."
+   },
+   {
+    "lean_name": "exists_heis_vacElem_eq_sum_modDatum",
+    "name": "Vacuum translate decomposition",
+    "why": "Supplies the local Weil representation identity linking the vacuum translates to the prescribed indicator data."
+   },
+   {
+    "lean_name": "Parameters.exists_isJetConjugate_generator",
+    "name": "Prescribed vacuum height",
+    "why": "The appendix formulation gives the quantitative conjugate bound for the prescribed rank-one normalization κ₀."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.3.2.3.1": {
+  "core_idea": "Use [Space.eq_zero_of_realVec] to choose a real translate of the first-block vacuum with nonzero theta value at (g,h₁) and unchanged finite data, then form F by summing the augmented kernels against right-translated conjugate matrix coefficients of Ξ. Target factorisation [theta_boxProd_target], equivariance of C and Gram invariance identify the block restriction with that value times the conjugated summand, whose right K-invariance lets [Space.integral_quotMeasure_eq_classSum] identify the period with a nonzero multiple of the conjugated class sum. Source factorisation [theta_boxProd_source] combines the kernels and inverse Weil translation [ThetaKernel.lift_omega_left] absorbs the shifts, reducing U(ℍ^N) descents to coefficient descents to U(ℍ^N ⊕ W) while preserving the vacuum outside the level places and their conjugates, so [descentsVanish_hypSum] gives descent vanishing and [period_eq_zero] gives period vanishing using F’s right invariance under the part of K₀ supported on that complement.",
+  "promotions": [
+   {
+    "lean_name": "Space.eq_zero_of_realVec",
+    "name": "Real Translate Separation",
+    "why": "It supplies nonvanishing at the prescribed adelic point while allowing the auxiliary datum to retain every finite vacuum component."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.3.2.2.2.2.2": {
+  "core_idea": "[Lift.KummerChart.PairingSide.killsCokernel_at_cut] supplies cut killers, and [Lift.KummerChart.PairingSide.pointsOver_nonempty_of_killsCokernel] lifts all three sides over ℓ^κ with negated jumps shifted down at E, while the exceptional leading lift uses [Lift.KummerChart.PairingSide.killsCokernel_of_isUnramified] for the pure E-power killer, [Lift.KummerChart.PairingSide.pointsOver_nonempty_of_long_gap] for depth 2b, and [Lift.KummerChart.PairingSide.phi_pow_smul_mem_pointsOver] to transport it to the cut. Add slack to the upward E-shift of the negated jumps in the regular case and triple slack to the standard profile off the exceptional spike, absorbing transported partner bounds with the current or transported previous cut’s third-side profile, respectively. Crossed steps lie in two windows per level through 4J+1, so [Lift.sum_twoWindows_le] bounds the rank-independent cost, [Lift.KummerChart.PairingSide.pointsOver_nonempty_of_costs] gives points over ℓ^{25κ} whose own exponents meet the required floors by the jump conditions, and [Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_points_at_cuts] combines the deep points with the third-side lifts to make the scaled cup a coboundary for e≥51κ.",
+  "promotions": [
+   {
+    "lean_name": "Lift.KummerChart.PairingSide.killsCokernel_at_cut",
+    "name": "Cut cokernel killers",
+    "why": "Supplies the pure ℓ-power killer at a K1 cut by trading uniformiser powers across the small-jump letters."
+   },
+   {
+    "lean_name": "Lift.KummerChart.PairingSide.pointsOver_nonempty_of_costs",
+    "name": "Depth raising by steps",
+    "why": "Realizes the target depth and improved own profile on a single point by charging each distinct crossed level-integer pair once."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.3.3.3.1.1": {
+  "core_idea": "A Hermite and a Smith reduction write J = Q·K·diag(t)·P with Q left-invertible, and since 𝒫 is exactly the group whose depth-conjugates ρ(h) stay integral, divisibility of the values of J by t_i spreads to all depth-weighted GL_k-translates of the corresponding column of P⁻¹, so each t_i divides w^x and the columns not divisible by w^τ reduce to independent deep forms of depth τ, bounding det d. For the excess condition, a vector killed by J modulo w^x has all depth-weighted translates divisible by w^x, and choosing a term least for w-adic order plus a mixed depth–excess weight among all translates, the root lemma shows that this least weight is at least x, which forces the coefficients at families of excess above 2c to be divisible by an extra w^c.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.4.1.1.1.5": {
+  "core_idea": "Use the triangle inequality to bound the squared amplitude norm by the square of the sum of the link amplitude norms, so the diagonal pairs in R give the link energy and [Filling.enorm_amplitudeSum_le_classSize] bounds the remaining pairs by class-size products of congruent near representatives. Apply [Filling.exists_link_split_le_classGauge] in both orders for gauge and codimension control, using integral lifts from [Filling.exists_lifts_linkDiscSq_le] and the fixing-norm gain for coincident top-level links from [Filling.le_genIndex_det_of_fixesNormAtLeast], then use [Filling.liouville_gram] for a discriminant gain per complementary direction because [mem_link_iff_orthogonal] gives nondegeneracy and the trivial reduction of the position of γγ′⁻¹ gives divisibility by g on integral lifts. These bounds, admissibility, and the hypotheses on C control the class-size products by symmetrized pair weights, and [Filling.sum_pairWeight_le] bounds the normalized excess by 4C/τ, which the tail-scale bound reduces to the stated error.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.4.1.2": {
+  "core_idea": "Compose adjacent routes from path s to path s+1 using [one_square] and [Data.IsTidy.exists_square_move] to push each descent past s row lifts and cross the central square, raising tidy order by 4s+2 at that step and by 2j² on reaching path j. Split off the diagonal line by [Data.gridSpace_diag] and identify the common space by [Data.gridSpace_subdiag], so [exists_modKernel_flip_line] Fourier-transforms the column indicator and transforms the line polynomial, with odd diagonal block ranks supplying splitting characters 1 and υ. Two applications of [seesaw_periods] use the next diagonal’s line theta kernel as a shared weight on the common space to transfer proportionality backward at every real translate, with the inner seesaw matching each block polynomial with its product with the fixed flipped line polynomial, the outer seesaw matching spanning block–line products [mem_rename_range_mul] with their block factors, the central move relating the outer seesaw’s incoming Fourier sum of weights to the inner seesaw’s outgoing row-indicator pairing, and the divisor costing at most 2s+1 squares per step by multiplying the square normalizations [Data.exists_isTameFor_costsSquares_one] and dividing by the zero-cost flip factor [Data.CostsSquares.of_norm_sq_eq_mul_card_zpow].",
+  "promotions": [
+   {
+    "lean_name": "Data.exists_isTameFor_costsSquares_one",
+    "name": "Tameness and square cost",
+    "why": "It supplies tameness for the grid square character and converts the partial L-value normalization into the regular-family height bound."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3.1.3.1.1": {
+  "core_idea": "Start the induction with [Filling.Fits.exists_besselFin_mul_mem_of_ne_zero] for Bessel support at the chosen level and [Data.spansLattice_gradingY] for the reference lines. A nonzero unfolding integral gives simultaneous nonvanishing of the preceding stage and the theta constant term, and [Grading.HasNearLines.step] increases tolerance by one on Q ∪ Q̄ and preserves exact agreement elsewhere, using [Grading.IsAdaptedAt.ideleLogVal_add_rev_nonpos] for the reverse-pair bound and [isAdmissibleComb_name] for the vacuum expansion whose conjugate-modulus integrality gives Heisenberg invariance. In the exceptional odd-string Bessel configuration, [Data.isGeneric_unfoldStage] removes the unipotent factor up to a nonzero scalar, and resetting unused auxiliary entries lets [Data.unfoldStage_even] give a paired-lift coefficient in which [chain₂_equivariant] transports the ramifying scalar through unchanged data since the untwisted diagonal action and unramified character factors are trivial, so the stage level absorbs the translation and the ramified difference cancels.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.4.1.1.1.5.4": {
+  "core_idea": "Split the link Q₁-orthogonally along the intersection and its z-pairing kernel, using [Filling.exists_lifts_linkDiscSq_le] to bound the total squared discriminant and [Filling.HasIntegralLifts.exists_orthogonal_split] to factor it by adelic triangularization. Apply [Filling.HasLevel.exists_mem_link_termDisc_eq] to γ and γ⁻¹ and swap the inverse-link vector’s components so isotropy makes the test vectors represent the z-pairings, whose rank is at most one below top level by normal form and two on the full link at top level by the term discriminant, then use [Filling.liouville_gram] with an invertible integral pairing minor and matching test-vector Gram determinant for the transverse lower bound, with [Filling.le_genIndex_det_of_fixesNormAtLeast] supplying x at top level when i = 0. Isotropy makes the kernel’s first projection isometric, and [Filling.xRows_conjTranspose_mul_eq] puts the projected lifts’ frame values in the defining submodule, so [Filling.sublatticeDisc_mul_index_sq_le] supplies the common-link factor in the complement bound.",
+  "promotions": [
+   {
+    "lean_name": "Filling.HasLevel.exists_mem_link_termDisc_eq",
+    "name": "Frame-supported test vector",
+    "why": "A lift in the translated frame span gives the coefficient by Cramer’s rule at top level, and normal form supplies the vector at lower levels."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.3.2.2.2.2.2.1": {
+  "core_idea": "Multiply the localised point over c_i supplied by [Lift.KummerChart.PairingSide.pointsOver_nonempty_of_killsCokernel] by the monic degree-N product E^s∏_{t<l}(φ^tE)^g, using the jump bound and [Lift.KummerChart.JumpLattice.mem_withExponents_stdExponent_iff] to land in φ^l(M). Apply [Lift.KummerChart.JumpLattice.frame_theorem] and [Lift.KummerChart.JumpLattice.letterProj_mem_constantsModE] to expand its ℓ^{4δ}-multiple in points invariant modulo depth A at i, then use [Lift.KummerChart.JumpLattice.coeff_mem_constantsModE] at digit N in both lattices to obtain b with the required profile and depth and, by monicity and N<A, π(b)=ℓ^{4δ}c_i+E^A z₁ with z₁ localised of standard profile. Transport the earlier ℓ^κ-killer by [Lift.KummerChart.PairingSide.phi_pow_mem_liftIdeal_iff] and use [Lift.KummerChart.PairingSide.exists_lift_of_mem_liftIdeal] to lift ℓ^κ z₁ to a localised v of standard profile, yielding the desired point ℓ^κ b−E^A v.",
+  "promotions": [
+   {
+    "lean_name": "Lift.KummerChart.PairingSide.pointsOver_nonempty_of_killsCokernel",
+    "name": "Localized Cokernel Lift",
+    "why": "It obtains the starting point in the localization with the exponent bounds needed for polynomial clearing."
+   },
+   {
+    "lean_name": "Lift.KummerChart.JumpLattice.mem_withExponents_stdExponent_iff",
+    "name": "Standard Profile Characterization",
+    "why": "It turns the cleared exponent profile into Frobenius-transport membership for the frame theorem."
+   },
+   {
+    "lean_name": "Lift.KummerChart.PairingSide.exists_lift_of_mem_liftIdeal",
+    "name": "Localized Error Lift",
+    "why": "It turns the transported ambient lifting condition into a localized correction with the standard profile."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.3.2.3": {
+  "core_idea": "Sum point forms on the full space over the three orthogonal flat blocks with normalized lift weights, stacking the residues and placing the twist row in the q₂ block, with [exists_int_vector_harmonicPoly_eq] supplying the integral jet vector fixed by the flat blocks and [Data.Pair.xiSum_mem] preserving integrality. Conjugating the descent from [theta_pointForm] gives the pairing kernel, which [modKernelI_block] factors using the product datum, product polynomial and matching splitting characters into the multinomial-scaled rank-12 jet and three flat kernels, and [Data.Pair.smul_apply_xiSum] turns the weighted flat pairings into algebraic L-value factors. Unfolding the innermost lift into U(1) kernels that scale the fixed vector gives, by first-slot conjugation, periods that vanish by [stdClassSum_period_eq_zero], with [isApt_rank_one] supplying the nonroot condition under which [reflectionSum_mul_labelIdem] makes the reflection sums annihilate the false lifts.",
+  "promotions": [
+   {
+    "lean_name": "isApt_rank_one",
+    "name": "Rank-one label aptness",
+    "why": "It supplies the nonroot condition that turns label-idempotent membership into reflection-sum annihilation."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.4.1.1": {
+  "core_idea": "Induct by reverse inclusion on the chosen fixer places, using [Filling.energy_fixingSet_le] to bound the mass on the fixing set with enough slack to absorb the complement, which is empty on the support in the base case. At an unused place, cover the complement on the support by vanishing leading minors and apply [card_mul_sum_det_le] to the truncated frame and its Gram image, so the Fourier error is controlled by vector-fixer masses on both sides. Tensoring the positive-type vectors with orbit basis vectors preserves positive type under either fixer restriction, so in a counterexample induction at the enlarged set bounds those masses relative to the total, with a saving that absorbs the Fourier loss because the frame is small relative to the rank, leaving a field-size gain sufficient to sum over the minors.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.3.2.1.1.1.1": {
+  "core_idea": "Multiply the CM monomials pulled back along the frame forms, using tightness and area normalization to make the weighted sum of the pulled-back Hermitian forms standard so [thetaShift_prod] factors twisted shifts, and use trace integrality [Parameters.herm_mem_quadInt] and the lattice’s module structure to put the frame images of −r(δ̄γ) in the period lattice when α⁻¹γ is integral, giving normalized invariance for ω̄ by [CMLattice.monomialSection_mem] and [CMLattice.multiplier_eq_canonicalMultiplier]. The Fock dictionary [Space.exists_entireTheta_eq] gives the datum and vacuum expansion, while [entireTheta_translate_finiteImage] turns global translates into twisted shifts and [Space.jetSeries_eq_prod] gives their theta values and scaled Taylor series. Finite approximation [exists_finiteImage_approx] reduces evaluations to global theta values via [Space.θ_ϱ], and clearing denominators makes the factor shifts torsion modulo the period lattice, so [CMLattice.norm_monomialSection_le] and [CMLattice.norm_translate_le_naiveHeight_pow] give p-adic integrality of each translated factor at zero.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.3.2.2.3": {
+  "core_idea": "After rescaling the variables by a root ϖ of ϖ^{p−1} = −p, the theta product becomes V·exp(κΨ) with integral V, Ψ and |κ| > 1, and Frobenius makes the derivative of Ψ in the partner variable −p^iσ reduce modulo the maximal ideal to a nonzero multiple of z_σ^{p^i} in lowest weight; so each derivative along a partner variable gains a factor κ while leaving an integral cofactor Q whose reduction has lowest term a nonzero multiple of z^{Σ y_σ p^{i_σ} e_σ}. That coefficient of Q is a unit, and expanding it in Q = (Q·Θ(ϖz))·Θ⁻¹(ϖz) with the ultrametric inequality yields one large product of a coefficient of Θ⁻¹ and one of Θ, which the carrying hypotheses turn into the six-fold split.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.2": {
+  "core_idea": "The weighted first-arrow and corresponding single-lift Gram forms are multiples of the same Rallis series at ϑ^j, so [Data.exists_common_hecke_rallis] supplies one Hecke operator for both. Moving transposed lifts across the triangle [Data.exists_isTriangle] yields an operator whose determinant is the first-arrow determinant product, with a Gram form scalar costing at most m² squares and weights canceled by the level index [IsTriangle.inner_weightedChain_eq], while Petersson comparison transfers weighted-chain injectivity [IsTriangle.eq_zero_of_weightedChain] to the full chain. The injective untwisted chain and untwisted auxiliary lifts [Data.auxLift_injective] meet the spherical and tame parahoric conditions for rigid labels [Data.occurringLabels_subsingleton], so trace transfer [Data.trace_heckeOnGood_eq] matches dimensions and power traces, hence Hecke determinants, and the shared modulus makes the level factors cancel, leaving a zero-cost norm factor and the nonzero factorization with |c(ϑ)|^{D_r}.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.4.1.1.1.5.2.1": {
+  "core_idea": "Bounded integral frame-product matrices give polynomially many fibres, and within each fibre [Filling.tsum_inv_index_pow_le_of_congr] reduces the weighted count to bounding middle-frame congruence class sizes after adjoining the integrality preimage under g⁻¹(Y⁻¹)* to the comparison lattice, where Y is the padded leading block and d = q₀^{n⁴}g det(YY*). [Filling.HasLevel.exists_frameImage_toRows₂_eq_add] supplies the middle displacement for a first frame-fixing unipotent, leaving only the e-coordinates to colour modulo d. Within one colour, shared-vector shortness forces columns indexed at least j of (Ξ/d) adj(Y) to vanish for the e-coordinate gap Ξ, so unitarity and the adjugate identities yield an integral skew-hermitian parameter for a second frame-fixing unipotent that closes the gap, and equal corrected frame images together with the common label identify the terms by double-coset rigidity.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.2.3.1.1.1": {
+  "core_idea": "The conjugation-invariance relation on the coset zH is quadratic in the point, so differencing it along conjugates of the commutator τ = [g₀, γ] (whose cocycle value has a unit entry), with weights 1, −(s+1), s supplied by the scalar element γ, leaves a bilinear identity: every x_w on H is determined by the single functional x_w(cτ), and this functional kills (α − χ(cg)α′)A. Since y(τ) generates A under the full matrix algebra spanned by ρ(G), w ↦ x_w(cτ) is injective into the dual of A/(α − χ(cg)α′)A, whose size is that of the (α − χ(cg)α′)-torsion.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.4": {
+  "core_idea": "[Data.classAut_columnLevel_eq_bot] and [Data.exists_besselSystem] give a nonempty source basis indexed by classes and Bessel coordinates, and [Data.filling_fits] enables [Filling.Fits.petersson_poincare] to express translated Gram correlations as amplitude sums times the principal-level volume. Tensoring the per-prime sums of good-tuple idempotents gives the target projection, while the bad-share estimate [bad_share_le] from character degrees and polynomial and totient counts and the mass rank bound [Data.finrank_rows_le_mass] let the second moment [Filling.Fits.exists_translate_finrank_comap_le] bound preimages on all source forms. Precomposing with the scaled ramifying operator gives the desired images, and the central-scaling class fibres in [Data.ramifyingOp_finrank_comap_and_short] bound the extra preimage share by f/(N−1), yielding spreadness with parameter b⁻², which forces positive target rank under the zero-share convention and lets [exists_few_translates] reach the required span within budget via a greedy logarithmic potential.",
+  "promotions": [
+   {
+    "lean_name": "Data.filling_fits",
+    "name": "Global filling fit",
+    "why": "It supplies the base-point factorization and congruence at the chosen places needed to apply the filling theorem."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.3.1": {
+  "core_idea": "For a ramified source form, test the lift against arbitrary forms on Y_m and unfold the theta integrals successively, using [Data.unfoldStage_even] to identify the terminal function on the embedded definite group as a matrix coefficient of the paired chain and Schur orthogonality to express its Bessel period as a scalar times the restriction pairing of [Data.exists_last_stage_map] (ii). [Data.exists_isAdmissibleComb_unfolding] at the last grading (stage m−1) then gives the tested lift as one twist-independent scalar times this pairing evaluated on an admissible tensor, with column invariance from finite-evaluation equivariance, while [Data.exists_isAdmissibleComb_reducedVacuum] supplies the reduced-vacuum expansion for a single nonzero source rescaling that clears the denominator. [Data.exists_isGoodDatum_of_invariant] converts the normalized tensor into a good chain datum by expanding into level-qN translates and recovering the chain-at-N identity by projection, and [Data.exists_last_stage_map] (i) turns the resulting equality of restricted pairings into equality of the lifts.",
+  "promotions": [
+   {
+    "lean_name": "Data.exists_isGoodDatum_of_invariant",
+    "name": "Good Datum Criterion",
+    "why": "It supplies the residue-class expansion that constructs the actual datum and the projection identity that gives the chain-at-N equality before restriction."
+   },
+   {
+    "lean_name": "Data.exists_last_stage_map",
+    "name": "Last-stage restriction",
+    "why": "It carries the final theta lift from X_m to Y_m: the period formula against the restriction and the identification of the lift."
+   }
+  ],
+  "from": "manual: promote Data.exists_last_stage_map",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply15/r1"
+ },
+ "U0.5.3.2.2.4": {
+  "core_idea": "To the frame of N-th roots of unity one adds, for each prime l | N, the explicit frame ζ^j([k=0]a^i + (tμ_l/N)(a^i − a^k)) with a = ζ^{N/l}, where t = c̄₀ + nz, n = c₀c̄₀ and nz² + z + 1 ≡ 0 mod N, so that t t̄ = nNe makes the frame identity hold with an integer length coprime to N; the Frobenius coin problem then matches every length M ≥ (dN)^6(R+1), and integrality comes from μ_l·P′(ζ)(a−1) ∈ N·O_E at the places above c₀ and from c₀^N t ∈ N·O_E elsewhere. For the unit condition one takes the vector 1 when ι(s₁) is a unit, and otherwise (then every place φ_τ divides c₀ and p | N) the vector tμ_p(1−a)/N for l = p, whose product with ι(s₁) is −φ_τ(tV_p), a unit because t ≡ 1 mod c₀ and p ∤ μ_p.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.3.2.1.1": {
+  "core_idea": "Since the characteristic polynomials of the u(g) have coefficients in S, Amitsur's formula shows that every element of the group algebra over S, and every square matrix over it, has characteristic polynomial over S, so by Cayley–Hamilton the adjugates of V(w) and of the relation matrix M exist as polynomials in them with determinants in S. Multiplying the relations by the adjugate of M (Cramer's rule) writes (det M − m)·V(w), with m in 𝔞, as a combination of trace-ideal elements; f is the trace of (det M − m)·h, which equals det M·tr h wherever 𝔞h dies, and cyclicity of the trace together with the adjugate of V(w) shows that f·β is a sum of traces of trace-ideal elements, hence lies in 𝒥.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.3.2.2.2.2.1.1": {
+  "core_idea": "Over W(C^♭) the two classes become coboundaries up to their defects, so the ℓ^{e₁+e₂+e₃}-scaled cup product equals the (safe) cup product of the Galois defects (S0) plus the coboundary of an explicit W(C^♭)⊗ℤ/ℓ^m(1)-valued cochain D. The Frobenius defects (S1)–(S3) make (φ−1)D small, so the Artin–Schreier–Witt sequence over the tilt replaces D, modulo the small part (which meets ℤ/ℓ^m(1) trivially), by a continuous ℤ/ℓ^m(1)-valued cochain κ. This kills the scaled cup product on the subgroup Γ', and restriction–corestriction to Γ', whose index is prime to ℓ, then kills the ℓ^m-torsion class on all of Γ.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.3.2.2.2.1": {
+  "core_idea": "Pass to the tame Kummer chart of index M ≤ p^{r²}, where [IsLocalGalois.tame_inertia] makes the chart subgroup’s inertia act trivially on the Dieudonné modules and [IsPotCrys.isCrystalline_of_inertia_fixes] makes both lattices crystalline on that subgroup. Applying [Lift.exists_isKilledBy_tateDual_tensor] at t⁻¹ gives the third side’s annihilator at t of degree at most N², and the degree and jump bounds let [Lift.TameChart.killsCokernel_of_isKilledBy] kill all three cokernels by p^κ, averaging with q(X)(X−1) and paying at most r² powers of p per root of its reduction modulo p. The opposite windows, prime bound and different exponent at most one give the scaled cup bound at a = 0 with exponent 3κ + 150(η+W+1) by [Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_killsCokernel], and [Lift.KummerChart.mem_cupOrthogonal_of_scaledCupBounds] gives cup-orthogonality.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.3.2.2.1": {
+  "core_idea": "The best normalised coefficients c_k = max_{f ∈ 𝔬[[φ̂]]} |k!·f_k| / p^{(ρ_p − 1/(p−1))k} are submultiplicative by the integral addition formula for φ, so if one of them were below 1 they would be summable and tend to 0. Then the integral series in φ̂ attached to a uniformiser above p, rescaled by ϖ with |ϖ| = p^{−ρ_p}, would reduce modulo the maximal ideal to a polynomial P with P − P^q = X for some power q > 1 of p, which is impossible by comparing degrees.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3.3.3.1": {
+  "core_idea": "Writing p^{depth} = w^{depth}·w^{depth} with w² = p, and turning the left factor around by a diagonal form that intertwines ρ(γᵀ) with ρ(γ)ᵀ, the operator becomes a transposed product of two depth-weighted translate matrices, each of which is a left-invertible matrix whose columns obey the excess condition times a matrix whose determinant is controlled by the dimensions of the deep forms modulo p. The two left-invertible parts are glued by an approximate projector (an average over generic matrices that acts as a fixed power of p on forms obeying the excess condition), so a pairing argument bounds the failure to be onto modulo p^m by m times the excess of the dimension of excess-free forms modulo p over the rank; the two dimension counts, for excess-free forms (by flags and a cone volume) and for deep forms (by averaging), then give the index p^{(z + κm + y)·rank}.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.2.1.1.1.1.1.2": {
+  "core_idea": "The empty matrix gives Φχ a singleton partner on the rank-zero small side, and [exists_isEquivariantLift] realizes θ as its automorphic lift, right-invariant under the standard finite maximal compact off S and under the full subgroup supported on S ∪ S̄, the latter because the tame action fixes the partner and the rank-zero character is trivial. Applying [exists_constant_term_thetaLarge] to the adapted splitting on both copies of X gives a smaller equal-rank theta integral up to scale, so the line constant term is independent of the Levi GL₁-coordinate. If θ is left-invariant under the unipotent radical, it agrees with its constant term on the Levi, giving the conditional GL₁-independence that [IsAutFunction.apply_eq_apply_one] combines with finite right-invariance to deduce constancy by weak strong approximation.",
+  "promotions": [
+   {
+    "lean_name": "exists_constant_term_thetaLarge",
+    "name": "Constant term tower property",
+    "why": "The datum-specific appendix lemma applies to this noncuspidal integral and gives the Levi formula for every GL₁-coordinate at equal ranks."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.4.1.1.1.4.1": {
+  "core_idea": "By downward induction on a: at the top index the norm of the shared vector, computed on both sides, gives c c̄ = c′ c̄′ because z is the only frame vector of nonzero norm and γ is an isometry; below the top, shifting the coefficients up by one gives candidate vectors at a+1 that can be corrected into a shared vector exactly when every linear functional killing both flag spans up to a takes the same value on them. For such a functional, the Eichler transformation built from the shared vector at a and the vector representing the functional lies in 𝖴 ∩ γ𝖴γ⁻¹, so coherence equates the additive character at t times the two values for every t ∈ E, and density of E in the finite adeles with nondegeneracy of the finite additive character forces the values to agree.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3.3.3": {
+  "core_idea": "The a-places inducing l or its conjugate form an alternating orbit of length N under −p^{o₀}, and conjugating the odd embeddings makes successive embeddings of the localization at l differ by P-power Frobenius modulo pO, where P=p^{o₀} and the residue field has size P^N. Left-multiplying the Hecke coset representatives by the inverse target l-component in the local maximal compact contained in the source level gives a factorization whose one-row transpose formula absorbs the scaling into a monomial-depth diagonal between twisted symmetric powers of the inverse right factor and inverse parahoric representative, with integral invertible factors off the orbit. Gauge invariance and [Data.classAut_columnLevel_eq_bot] give unrestricted integral arrays, diagonal conjugation and trivial stabilizers give reverse-coset injectivity, and m∣o₀N from non-shortness and conductor divisibility combines with the weight and scale estimates to verify the size conditions for [TwistingData.hasType_twisted_hecke], which gives lattice preservation and the index bound.",
+  "promotions": [
+   {
+    "lean_name": "Data.classAut_columnLevel_eq_bot",
+    "name": "Trivial source-level stabilizers",
+    "why": "The chosen-level freeness theorem gives unrestricted evaluation coordinates and lets the reverse-coset argument identify the rational transports."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.3.3.3.1.2.1": {
+  "core_idea": "In each degree up to D, pair divided-power-weighted coefficients with coefficient matrices of the transposed generic Levi matrix’s tensor power and trace on the lattice generated by Levi translates of P-weight basis tensors, which is stable because [ClassMean.eq_top_of_eval_monomial] applied to the Levi determinant shows that Levi tensor powers span the coefficient operators. [ClassMean.exists_invariant_diagonal_form] gives transpose adjointness for equivariance and, for monomials of prescribed row weight, normalizes the full trace to p^{k²f} times identity evaluation because their operators factor through the lattice. Trace cyclicity gives invariance, unequal row and column weights make monomial operators square-zero and hence traceless, and expanding the lattice basis in Levi translates and using equivariance expresses the sum of the degree traces as an O-linear combination of conjugates of forms supported on the prescribed row weights.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3.3.2.1": {
+  "core_idea": "Cartan decomposition isolates diagonal scaling by p on selected indices at marked primes, and [Parameters.mem_raises_of_jet_bound] absorbs the integral factors and reduces the gauge bound to weighted Schur jets. [Parameters.norm_jetSeries_le] reduces the estimate to theta products of scale |ι(π̄_G s₁)| ≤ 1, whose null-cone integrality from [Parameters.thetaProducts_normal_form] lets [norm_schurJet_le] bound jet valuations below by J_p minus the total charge on unselected entries in height-one columns above marked primes and selected entries at every height above their conjugates, covering the required couplings because they pair conjugate primes when Λ is nonempty and the charge condition is vacuous when Λ is empty. The charge cancels the conjugate box weights and [Data.IsMarked.sum_inducedPlace_sub_star_eq_zero] cancels the determinant weights, leaving one unit per height-one column above marked primes and at most the local Hecke depth per other column below full height because its entries are distinct.",
+  "promotions": [
+   {
+    "lean_name": "Parameters.norm_jetSeries_le",
+    "name": "Tight-frame jet reduction",
+    "why": "The tight-frame expansion of the vacuum supplies the integral combinations of eligible theta products needed to apply the normal-form theorem."
+   },
+   {
+    "lean_name": "Parameters.mem_raises_of_jet_bound",
+    "name": "Weighted jet gauge criterion",
+    "why": "Global normalization turns a weighted Schur-jet bound on standard data into a gauge inequality uniform in both adelic arguments and the input form."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.2.1.1.1.1.1": {
+  "core_idea": "Prescribe the small-side zero term v along the reversed splitting with slices proportional to v along the original splitting, and use smooth Witt transport to build the large-side datum as a rapid section of cutoff Weil translates of v ⊠ v₁, supported where the Gram matrix is represented by V′. Where the relative-position cutoff can contribute, column-space normalization lets one block-diagonal correction for each h with ρ(h) ≠ 0 undo the transport for every B, leaving matching cutoffs and determinant weights that account for the character’s infinity type and idelic modulus, while both sides of the period identity vanish when ρ(h) = 0. Factor the product theta term and, when E contains a primitive 5040th root of unity, use [thetaLarge_eq_apply_one_of_even_rank] to identify the integrated equal-rank factor with its value at the identity and apply [stdExchange_of_periods] to obtain standard exchange with the equal-rank ratio, with the scalar period identity still to be established over fields lacking that root whenever split tame characters exist.",
+  "promotions": [],
+  "from": "split_apply14 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply15/try1/r1"
+ },
+ "U0.3.1.3": {
+  "core_idea": "Induct on the number of lifts for every grading of the prescribed length and Gram parameter and every coefficient function, unfolding at the identity by [Filling.Fits.integral_poincare]. In the fixed predecessor grading, use [Data.isArrow_datumY] and [IsArrow.integral_mul_formLift_swap] to transpose the normalized last lift onto the test form, then use [Data.isGeneric_unfoldStage] and [Grading.integral_besselGroup_unfold] to identify the inner Bessel average divided by the predecessor twist-level index with the integrable successor period after replacing the current auxiliary entries. Apply the successor hypothesis on ambient cut classes modulo the predecessor twist level using the stage-zero chosen-level property, then apply [Grading.exists_integral_eq_sum_over_cut] with a twist-independent compact open subgroup containing the embedded column level, classes stable under its finite Bessel intersection, and multiplicities dividing a conductor power on the cut and wherever the predecessor unfolded function is nonzero for ramified sources with y₀ in the chosen level, yielding an inverse-multiplicity sum of updated S-values for induction and a twist-independent coefficient by index–volume cancellation, with admissibility from off-conductor support and integrality, the unramified class bound and [IsAdmissibleComb.bind], and invariance by reindexing via [coverMultiplicity_smul].",
+  "promotions": [
+   {
+    "lean_name": "Data.isArrow_datumY",
+    "name": "Chain theta type compatibility",
+    "why": "The chain’s joint-harmonic datum supplies the rapid decrease and conjugate type needed for unfolding and induction."
+   },
+   {
+    "lean_name": "Data.isGeneric_unfoldStage",
+    "name": "Genericity under unfolding",
+    "why": "The initial Bessel character law and its preservation under unfolding supply the genericity required by Wang’s transfer."
+   }
+  ],
+  "from": "split_apply14 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply15/r1"
+ },
+ "U0.5.1.3.2.2.2.2.1.2": {
+  "core_idea": "Use [Lift.KummerChart.PairingSide.exists_inclKer_eq_of_projTriv_eq_zero] to recover the kernel components with unchanged exponents and [Lift.KummerChart.PairingSide.phi_pow_smul_mem_pointsOver] to bring the third point to the same letter with zero-filled exponents. Positivity and jump monotonicity let [Lift.KummerChart.JumpLattice.wittPairing_mem_withExponents] give the tensor a profile summing to 1 with the transported profile at dual jumps, then give the third-pairing lift length-zero standard Tate exponents using [Lift.Pairing.thirdPairing_equivariant] for equivariance. These exponents let τ make the lift integral by [Lift.KummerChart.JumpLattice.tau_pow_smul_mem_ainfLattice_of_chi], and the lift reduces to the p^κ-weighted side pairing by [Lift.KummerChart.PairingSide.wittPairing_constantAt_and_thirdPairing], so z sends the integral reduction into the small part by [Lift.Chart.z_eq_teichmuller] and [Lift.teichmuller_mem_wittMaxIdeal], with bilinearity allowing zτ on either side.",
+  "promotions": [
+   {
+    "lean_name": "Lift.KummerChart.PairingSide.exists_inclKer_eq_of_projTriv_eq_zero",
+    "name": "Kernel exponent strictness",
+    "why": "Strictness supplies the filtered compatibility needed to transfer the extension's exponent bounds to the kernel lattice."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.4.1": {
+  "core_idea": "Normalize using the Bessel identity term [Filling.amplitudeSum_besselS_one] and apply [finrank_sub_le_re_inner_dyadSum] to bound each preimage dimension by the energy captured in F plus the Gram defect and discarded mass. Drop the nonnegative overlap of the two bad projections to bound the discarded mass by their separate contributions, then use the Gram identity with [Filling.sum_norm_amplitudeSum_le] to control the defect and off-Bessel errors and with [Filling.re_trace_besselS_le] to control the Bessel traces. Pair the average of the translate dyads with the dyad of F using [inner_dyadSum], which also realizes amplitude energy as a positive-type Gram kernel, so [Filling.sum_le_of_positive_type] bounds the second moment and Cauchy–Schwarz combines it with the rank bound, canceling the degree and mass factors before AM–GM and pigeonholing give the spread bound.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.1": {
+  "core_idea": "Using a zero-density estimate for quadratic twists, choose a prime d in the class for which no twisted L-function L(s, ξ·(·/d)) vanishes in the relevant box to the right of β. Then, in the explicit formula for R_{M,d}, every pole of its Laplace transform in Re s > β comes from a zero of an untwisted L(s, ξ) and has a residue of one sign on the real axis, so Landau's lemma for functions of one sign rules out every such pole, that is, every zero of L(s, χ) with Re s > β.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.3.2.2.3.1": {
+  "core_idea": "Each factor of a theta product is a one-variable theta translate evaluated along a frame line, so the one-variable normal form exp(κψ)·(integral), with ψ ≡ u₀X² + u₁S^{p+1} + u₂S^{p+p^e} built from a Lubin–Tate series S − S^{p^e} ≡ X, sums up to Θ(ϖz) = exp(κΨ)·V. Modulo π the tight-frame identity Σ_i z_{σ,i}^{p^j} z_{σ′,i} = β^{p^j+1}M·[σ′ = (−p^j)σ] (Frobenius at a nonsplit prime acts as the place −p^j) controls Ψ: on the null cone it kills Ψ, so exp(κΨ) stays integral because |κπ| = p^{−1/(p−1)} absorbs the factorials, and in the inert case it reduces ∂_xΨ to a unit times Σ_i t_i^p z_{x,i}, whose monomials are exactly the z_y^{p^j}, j odd, (−p^j)y = x.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.3.2.2.2.2.3": {
+  "core_idea": "Opposite windows and cancellation between two far jumps bound all three sides’ jumps above by (ℓ−3)a, so [Lift.KummerChart.PairingSide.killsCokernel_of_isUnramified] gives the cokernel killer E^a on all three sides and the zero different exponent lets [Theorem B] give unscaled cup bounds in the vanishing cases. For the defect bound, cut at every letter, use [Lift.KummerChart.PairingSide.pointsOver_nonempty_of_killsCokernel] and [Lift.KummerChart.PairingSide.pointsOver_nonempty_of_noMultipleNear] to lift and deepen the tested and third sides without loss to depths raised at E by 2a+η and a, respectively, and apply [Theorem L] to L’s lift conditions at every allowed width with the same sign-dependent depth profiles and local ℤ_ℓ-colength bound as [Lift.KummerChart.PairingSide.exists_relLength_deepConstants_le]. Let the side with the negative far window lead, using the current third-side profile when the tested side leads and its Frobenius transport from the preceding letter when L leads, so that improved exponents and transported far-jump cancellation let [Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_points_at_cuts] give unscaled cup bounds on the intersection of the lift conditions, with [Lift.KummerChart.mem_cupOrthogonal_of_scaledCupBounds] giving orthogonality in both parts and reindexing, counting embeddings, and converting lengths yielding the defect bound.",
+  "promotions": [
+   {
+    "lean_name": "Lift.KummerChart.PairingSide.pointsOver_nonempty_of_noMultipleNear",
+    "name": "Gap Deepening at E",
+    "why": "It supplies the stronger Galois-difference depths required on T and R without scaling their classes."
+   }
+  ],
+  "from": "split_apply14 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply15/try1/r1"
+ },
+ "U0.5.1.3": {
+  "core_idea": "On the labelled levels supplied by [exists_baseLevel], vary the free part of the Ribet normaliser so its determinant is nonzero on every base eigensystem outside the weak lifts, then choose an integral polynomial with nonzero constant term vanishing at those values. Scalar inertia supplies the Frobenius density for [exists_isPrimeTriangle] to cut down even classes at places where weak lifts congruent to the chosen lift have cyclotomic root strings with controlled cofactors, and [BaseLevel.exists_diagOp_mem_ellIntegralForms] combines those strings with the coefficient bound from [ribet_columns] for short twisted Selmer groups to produce a diagonal operator with bounded eigenvalue valuation, composed with the label projection. At one admissible split place, [isRoot_hecke_string] identifies the surviving weak lifts in the label block orthogonal to Z as false lifts, so testing gives the agreement needed for integrality of Mk³-scaled pairings, and [norm_gram_det_le_of_operators] converts one such operator per spanning lift into the denominator bound.",
+  "promotions": [
+   {
+    "lean_name": "exists_baseLevel",
+    "name": "Base level of a label",
+    "why": "It supplies the labelled columns, ramification control and quadratic twist-inertia identity for the entire auxiliary-level family."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.3.2.2.2": {
+  "core_idea": "The row-type bounds and Tate duality give opposite low-plus-far windows, and cyclotomic splitting at tame level primes gives the full local group, so [Lift.tame_types_exponent] supplies an annihilator whose length cost fits the level-prime budget. In the crystalline case, Teichmüller images determine the embedding when ℓ ∤ N and mark b-place occurrence when ℓ | N, where [cm_sign_on_b_places] gives a constant sign label agreeing at b-places, while [not_thick_of_short_arc] excludes triples of thick letters on short Frobenius arcs for ℓ ≤ kt via the prime-to-ℓ part of N₁. With Q = kt, [crystalline_defect_le] bounds the defect using the local degree and factorial loss, with sparse low row jumps controlling the multiplicity cost and the single negative cyclotomic dual jump allowing μ = 0 to give the 1/t share.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.4.1.1.1.3": {
+  "core_idea": "Group blocks by left class and the X₀-coordinates of γ_i z, forming packets from inverse local term positions and coset pairs (β, A_i(β)) with (n_i)_T⁻¹β̂ in A_i(β), so [Filling.IsFillingLevel.correlation_smul_eq_cosetAmplitude] gives each packet’s Gram contribution as G·𝖬(K(g))² times its block’s r²-weighted squared coset sum. In a collision, [Filling.eq_and_mem_classUnip_of_besselS] identifies the right classes and makes the principal-level last-floor quotient Bessel unipotent and hence trivial, while the coset pair recovers the reduction, so [IntegralPlace.IsStdLevel.eventually_sum_packets_le_energy] bounds the normalized fibre weights by energy on orbits of nearby tail points using coset multiplicity and mass identities. [Filling.IsFillingLevel.siegel_sum_le_lintegral_quadric] bounds the weighted count by the slice energy integral, which [IntegralPlace.IsStdLevel.lintegral_energy_le_topKernel] bounds by the top-kernel quadratic form using disintegration, the common top entry and Gram positivity.",
+  "promotions": [
+   {
+    "lean_name": "Filling.eq_and_mem_classUnip_of_besselS",
+    "name": "Principal-level class rigidity",
+    "why": "It recovers the right class and puts the rational quotient in the Bessel unipotent subgroup."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.3": {
+  "core_idea": "The comparison forms [exists_comparison_forms] isolate the Hecke-value dependence in a scalar, so [Data.det_compressedGramOp] factors the untwisted-to-twisted lift determinant ratio as the twisted-to-untwisted compressed Gram determinant ratio times the untwisted-to-twisted Hecke-value ratio raised to D_r, the image dimension by lift injectivity and [Data.finrank_rows_eq_finrank_goodForms]. Use the untwisted Gram determinant as the height witness, with [Data.norm_det_compressedGramOp_arch_le] bounding its conjugates and [Data.norm_det_compressedGramOp_padic_le] bounding the twisted determinants ℓ-adically using regularity’s denominator bounds and the integrality from modulus coprimality, giving Gram-ratio height at most 3D_r·r·B₀. The inverse Hecke-value estimate [Data.heightLe_inv_heckeValueProd_div] contributes the term −kU per dimension, and the admissible scales absorb the remaining errors to give D_r·k·(B₀·log b − U).",
+  "promotions": [
+   {
+    "lean_name": "Data.finrank_rows_eq_finrank_goodForms",
+    "name": "Equality of multiplicities",
+    "why": "Multiplicity transfer across the two inner forms identifies the source dimension with the target dimension."
+   },
+   {
+    "lean_name": "Data.norm_det_compressedGramOp_padic_le",
+    "name": "ℓ-adic Gram bound",
+    "why": "Integral representing tables and an Auerbach basis let the same projected pairing determinant satisfy both integrality and testedness."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.4.1.1.1.5.1.3.1": {
+  "core_idea": "After moving y by a unipotent Bessel element ω to operator norm at most θ, the normal form of γ reduces the inverse volume ratio Δ(γ⁻¹y)/Δ(y) to |det(1 + p*M)| on the first j frame vectors, and the Ostrowski–Taussky inequality compares this with det(1 + G*G), where G is affine in A; the needed positivity is Bessel's inequality for the contraction θ⁻¹(ωy)⁻¹F, made possible by (1 − J)J(1 − J) = −(1 − J)². The kernel is then a constant times det(1 + G*G)^{−(k+n)}, and Hua's upper bound for the determinant integral bounds its mass.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3.3.3.1.3.2.1": {
+  "core_idea": "A point of the cone whose image is positive is strictly decreasing in each letter, so summing the cone indicator over all reorderings of the letters counts each point once, and this count is a product over letters of determinants of 0/1 interlacing matrices; expanded by Leibniz, it becomes a signed sum, over families σ of permutations, of positivity indicators of twisted step maps Φ_σ. Integrating, each Φ_σ is a linear change of variables onto the slab whose determinant is (block-cyclically) a fixed constant times det(1 − q^{−1}A_π) for π the composite of the family, and collecting families with the same composite gives the formula.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3.3.2.1.1": {
+  "core_idea": "[sum_schur_smul_nablaBasis] identifies the Schur row as coordinates of the target minor product in the determinant-weighted source basis, [PolyRep.coord_mem_of_coeff_mem] bounds the coordinate jets by the coefficient jets, and [exists_val_coeff_le_val_eval] reduces the estimate to one integral specialization. Build a linear substitution using heightwise frames from [exists_null_coupling_frames] to kill nonexceptional Frobenius couplings modulo (p, θ) at the determinant cost encoded by the coupling count, and use charge powers of p to kill the remaining couplings. The transposed substitution sends a matching determinant product to the specialized minor product times a scalar D carrying the frame, scaling and charge factors, so [jet_subst_linearSeries] and [jet_monomial] express the scaled jet as a sum of signed factorials times integral degree-B coefficients, and [padicValNat_factorial_mem_Icc] gives a valuation gain of B/(p−1) up to logarithmic error before dividing the absolute-value bound by |D|.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.2.1.1.1.1.2": {
+  "core_idea": "For one plane, [thetaLarge_move] permits replacing the large side by a reindexed hyperbolic sum up to a unit phase, and with the common test ζI′, [exists_constant_term_thetaLarge] gives the character-independent cone map and the normalization that absorbs the L-value shift, preserving ℓ. On the small side, [ReadsAt.isTargetBounded] permits unfolding over rational vectors by [integral_thetaIntegral_lineRadical], [Space.Splitting.sourceTerm_levi] transports source slices, and the conjugate-place transpose identity lets [ReadsAt.sourceTerm_localDatum] recover the lower column datum, giving the lower integral at y₀ times the vacuum factor from the zero vector, while [constTermAt_smul_k] supplies a second zero slice whose translation invariance, transported by Weil covariance, combines with full-rank column support to give vanishing of nonzero isotropic terms by [name_eq_zero_of_invariant]. Factor the adapted splitting and use strong induction to compose the cone maps, zero slices, and determinant-vector lifts supplied by [surjOn_cone_integral_detVectors] under the rank and weight hypotheses.",
+  "promotions": [
+   {
+    "lean_name": "surjOn_cone_integral_detVectors",
+    "name": "Determinant vector lifting",
+    "why": "The added plane block and compact-character cancellation turn the cone integral of the lift into a positive scalar multiple of the desired vector."
+   },
+   {
+    "lean_name": "ReadsAt.sourceTerm_localDatum",
+    "name": "Scaled source-slice formula",
+    "why": "It supplies the integrality cutoff and identifies the restricted finite datum and its vacuum normalization after Levi transport."
+   },
+   {
+    "lean_name": "Space.Splitting.sourceTerm_levi",
+    "name": "Levi source-term equivariance",
+    "why": "It supplies the normalized lower Weil action and the transported source point."
+   },
+   {
+    "lean_name": "constTermAt_smul_k",
+    "name": "Nonzero orbit contribution",
+    "why": "It identifies the unfolded isotropic contribution with the functional used in the vanishing argument."
+   },
+   {
+    "lean_name": "name_eq_zero_of_invariant",
+    "name": "Invariant functional vanishing",
+    "why": "The criterion turns transported translation invariance and a nonzero finite pairing on the support into vanishing of the nonzero orbit."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.2": {
+  "core_idea": "At a chosen place w of norm gᵢ ≠ ℓ, use its tame generator σ_w to measure the row budgets from [IsRow.eventually_isBalanced] and bound v_ℓ(ν_t(σ_w)−1) by cr_ℓ via nontrivial residue values of order dividing gᵢ−1, with norm-one idele factorizations x/xᶜ and reciprocity turning [Data.Pair.exists_isIntegralMeasure] into signed Galois families with Euler-factor growth for the finitely many ramified pairs, whose characters have fixed tame conductor. With these inputs, [exists_anticyclotomic_twist] gives simultaneous Selmer and family bounds for one character’s first m powers, and reciprocity identifies it as the inverse avatar of a tame character whose first m powers retain the modulus by finiteness of the tame valuation sums. The modulus norm is an ℓ-adic unit, so interpolation transfers the family bounds to L-value ratios, while triviality on decomposition groups above ℓ lets separating base-ring linear functionals show that the original crystalline relations hold on the twisted lattices after coefficient extension.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5": {
+  "core_idea": "Choose, for every prime ℓ and every ι : ℂ ≃ ℚ̄_ℓ, a twist with few congruences at ℓ; the determinant Z(ϑ) of the chain of lifts on the target forms factors, through the norms of theta lifts, into one determinant per lift, and each lift multiplies Z by roughly e^{D_r·k·U} when twisted, so Z(1)²/Z(θ)² has height about −2·D_r·h_main. On the other hand the integrality of the twisted lifts of the given family bounds the height of Z(θ)/Z(1) by covolume plus twice the index, and since the product of the two families is the constant 1, whose height is non-negative by the product formula, the main amount is bounded by V + 2δ up to the budget error.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.4.1.1.1.5.3": {
+  "core_idea": "Correct orthogonal link lifts to have zero tail coordinates and adjoin kernel vectors with identity tails, using [IsNormalForm.inv] and [Filling.exists_frameImage_eq_of_isNormalForm] to prescribe tails and [Filling.star_mul_last_eq_of_frameImage_eq] to force both z-coordinates of each shared vector to vanish when one is set to zero, then apply [exists_isPrimitiveMatrix_mul_fromBlocks] in class coordinates to obtain integral lifts of ve and auxiliary block a. After frame transport by [Filling.classCoord_mul_isotropicFramePair], [Filling.jacobi_perp_discriminant] identifies the completed family’s orthogonal complement as the span of F=(all eₐ, κeₐ for a<j), and the transported border ((e*_b)_{b≥j}, z, γz) with N added to every border diagonal entry gives d(v,e)·([det a]·i(F))² = Δⱼ(γ)², with i(F) the preimage lattice index, dual-tail pairings giving the auxiliary identity block, [Filling.framePair_last_eq_zFormPair_mul] giving the z-term in the metric correction and [Filling.HasLevel.abs_norm_bordered_det] giving the determinant. Opposite-frame pairings give row relations whose coefficient matrix becomes integral after multiplication by a, and [Filling.frameGram_inv] identifies the inverse rows, so [Filling.submoduleIndex_dvd_of_le] and saturation give iⱼ(κ) ∣ [det a] and iⱼ(κ⁻¹)·𝔡(κ) ∣ i(F), yielding finiteness and the bound.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1": {
+  "core_idea": "Label rigidity [Data.hasRigidLabels_spaceW] and the sign gaps let [Data.goodForms_inf_eigenPart_eq_bot] transfer good eigensystems from W_j to standard W_m, where [sphericalCompat_std] attaches Frobenius-compatible representations and [isLabelledColumn_of_hasProductLabel] makes them columns using apt good-tuple product labels. The trivial character supplies rank-one columns, while the uniform weight floor b/x₁, rank-sized offsets from −sgn(σ)w_j(σ) for initial-block and rank-one jumps, and conjugate pairing give row type, with only the m-entry block contributing to the low-jump count because ς_q(σ)+w_j(σ) there is an odd half-gap multiple of magnitude below mh, so [exists_row_for_all_twists] gives finitely many rows serving every tame twist and [exists_mFoldTwist_selmerLengthLe] gives one m-fold twist per (ℓ, ι) with modulus norm prime to ℓ and simultaneous Selmer and local inverse-ratio bounds at its first m powers. At the common Selmer exponent, [denominatorLe_rowBudget] bounds denominators using e₀ for good lifts and the X−1 tuple idempotent for rank-one lines, while prime factorisation, the summable tail and scale estimates give budget B₀ using the uniform odd-class bound X≤2^{4(N_E+t+3)^27}h_E from [exists_length_shaOdd_le], with h_E controlled by [classNumber_le] and [Data.hasLogBound_rootDisc], and give inverse-ratio height at most x^999 via [HeightLe.of_le].",
+  "promotions": [
+   {
+    "lean_name": "isLabelledColumn_of_hasProductLabel",
+    "name": "Product-label criterion",
+    "why": "It uses local–global compatibility to turn the labels of the chosen eigenform component into the local column conditions required by the row theorem."
+   },
+   {
+    "lean_name": "Data.hasRigidLabels_spaceW",
+    "name": "Source label rigidity",
+    "why": "The injective untwisted theta lift realizes the rigidity criterion needed for real-sign transfer."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.4.1.1.1.5.1.1.1": {
+  "core_idea": "Cancel the right factor supplied by [exists_eq_mul_gramSection_mul] with t=vja⁻¹w⁻¹, sampling a by Haar probability and w by normalized coordinate Haar on the base of the compact tube A from [exists_tube], while [IsBesselFunction.enorm_integral_besselS_mul] removes the outer actions. With [mem_openCell_and_bounds_of_near] controlling nearby discriminants and inverses, [lintegral_gramSection_integral_le] combines local Sobolev, Schur bounds on right derivatives, and the open-cell density to give a measure proportional to 1_A‖W‖²dy, whose mass [lintegral_mul_le_of_frameMatrix_le] bounds by unfolding over bounded relative frame coordinates, using the tube fiber bound to offset normalization and [IsCutPair.lintegral_sq_full_eq] to evaluate quotient mass. For coverage, [exists_norm_le_of_besselSize_le] supplies a reducing unipotent whose frame block [realFrameGram_eq_frameMatrix_mul] determines from the two Gram matrices and whose size is controlled by discriminant preservation and inverse bounds, while the explicit section recovers dual-frame vectors from the original and γ_Z⁻¹-translated frames so [norm_le_of_mem_frameBox] bounds ‖(wa)⁻¹y‖ for tube containment.",
+  "promotions": [
+   {
+    "lean_name": "exists_tube",
+    "name": "Quantitative tube construction",
+    "why": "It gives a compact enclosure at the required norm scale and controls its 𝖴⁰-fibers relative to the averaging volume."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.3.1": {
+  "core_idea": "Order places lexicographically by twist and the detecting set from [exists_detecting_points_cocycles], which controls the cost, and apply the stably unramified form of [exists_isLaw] to obtain a law \\(r\\) relative to earlier same-type Frobenii and vanishing on basis representatives, so basis subtraction clears earlier same-type laws while preserving a unit value of \\(r\\), and Vandermonde conjugation gives \\(u\\) at which all earlier laws vanish and \\(4r(u)\\mid\\ell^{yh}\\) modulo \\(\\ell^\\nu\\). For each pair, [Chebotarev] supplies a fresh split datum in \\(W\\) with Frobenius near the permitted power translate of \\(g\\bar g\\,u\\bar u^{-1}\\), where \\(g=(\\gamma^{-1}i)^{-1}(i\\gamma^{-1})\\), so by parity the selected laws take \\(2z(u)\\) and current-twist even classes unramified outside \\(\\ell\\) take \\(2c(g)\\). Earlier tame vanishing removes earlier ramification, and earlier same-type Frobenius vanishing and the current law’s vanishing at later Frobenii let reciprocity give tame annihilation by \\(\\ell^{yh}\\), while [sah] and detection make \\(2d_e(\\gamma^{-1})c\\) a coboundary when such a class \\(c\\) vanishes at its type’s Frobenii.",
+  "promotions": [
+   {
+    "lean_name": "exists_isLaw",
+    "name": "Reciprocity law existence",
+    "why": "The Greenberg–Wiles count and global reciprocity supply the new law with prescribed zeros and a unit value."
+   }
+  ],
+  "compressed": true,
+  "fallback": null,
+  "edit_notes": [
+   "The promoted form of [exists_isLaw] applies to stably unramified fields at the generality of the main statement."
+  ],
+  "verify_notes": [
+   "The promoted form of [exists_isLaw] applies to stably unramified CM fields with at least four infinite places and supplies the prescribed zeros and unit witness needed for the basis subtraction."
+  ],
+  "verdict": "sufficient",
+  "source": "split_apply13/r3"
+ },
+ "U0.5.2.1": {
+  "core_idea": "Archimedean correspondence supplies horizontal edges, and block reversal gives transposed and reverse parameter correspondences [Data.paramsCorrespond_first_arrow], while the opposite-space adjoint datum [IsEdgeFamily.exists_adjoint_first_arrow] seeds the next-datum recursion and doubling with level equivariance [Data.hasSum_inner_triLift] makes the first-arrow composite injective into the next row’s base. With tameness from [Data.exists_isTameFor_costsSquares_one], [one_square] relates partner sums of point-data composites and [SquareLaw.sum_eq_nextDatum] produces the GL-order weights, while in the first grid the denominator’s squared norm is proportional to the cost criterion’s partial L-value product for the tame character itself, omitting Euler factors at modulus primes and their conjugates and including the same modulus norm power, so the conjugate reciprocal of the square scalar costs one square when nonzero. For the first-grid adjoint law, combine the horizontal adjoint, Fourier kernel reversal on the transposed edges [exists_conj_modKernel_eq_swap], and twist-uniform polynomial pairing [IsEdgeFamily.petersson_descent_eq] with [SquareLaw.sum_fourier_eq_nextDatum] in a second [one_square] with equal middle ranks, pairing in opposite directions and using the signed conjugate transpose of the later reverse-edge polynomial as the test to keep both pairing scalars in the numerator, with zero cost following from the modulus norm powers in the squared scalar norms.",
+  "promotions": [
+   {
+    "lean_name": "Data.paramsCorrespond_first_arrow",
+    "name": "Transposed Edge Correspondence",
+    "why": "The reversed block matching supplies the two edge orientations at every column."
+   },
+   {
+    "lean_name": "Data.exists_isTameFor_costsSquares_one",
+    "name": "Tameness and Square Cost",
+    "why": "It supplies the modulus-specific tameness input and the regular-family height bound for the L-value normalization."
+   },
+   {
+    "lean_name": "Data.hasSum_inner_triLift",
+    "name": "Sharp First-Lift Nonvanishing",
+    "why": "The grid-specific Rallis doubling application supplies the nonvanishing needed for injectivity on base forms."
+   },
+   {
+    "lean_name": "IsEdgeFamily.exists_adjoint_first_arrow",
+    "name": "First Descent Adjointness",
+    "why": "It supplies the normalized opposite-space datum that makes the first descent an exact adjoint on the full corner space."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.2.3.1.1": {
+  "core_idea": "Coboundary normalization at γ and [SplitPlaces.hasFewCocycles_of_central] let the Greenberg–Wiles count [selmerZ1.exists_split_primes_relations] reduce the bound to local terms and dual relations, while the ties and [exists_conj_side_detects] bound each tied local term by the coefficient module’s length via one Frobenius evaluation. For the helper tame generator z and h ∈ H′ = [K,G] ∩ U ∩ c(U), with K the normal closure of γ and γ^{−c} and U the split-prime subgroup, the inertia support of zh lets [exists_isAnticyclotomicAt] supply a prime with Frobenius near zh whose character conditions and two Frobenius congruences ensure admissibility for every row-i slope, so the mirror condition realizes the unit-entry class’s Frobenius pair as relaxed tame values. [IsTameGeneratorFor.exists_apply_eq_nsmul] expresses these as a common multiple of the evaluations at the ℓ^{M+1}-tame generator from [exists_isTameGeneratorFor] and its inverse conjugate, so reciprocity on the scaled cocycle and local constancy give isotropy at zh and (zh)^c, and [card_le_torsion_of_isotropic] bounds the dual cardinality by that of the scalar torsion whose length the balance absorbs.",
+  "promotions": [
+   {
+    "lean_name": "exists_isAnticyclotomicAt",
+    "name": "Anticyclotomic Prime Existence",
+    "why": "It gives Frobenius approximation within the prescribed neighbourhood together with the new character’s vanishings at the old nonhelper places and at its own Frobenius."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.2.3": {
+  "core_idea": "Use common Hecke projectors to split the principal-level trace against the good idempotent by eigensystem, then subtract the tensor idempotents obtained by replacing primitive labels with cubic twists absent on both eigenparts, leaving both traces unchanged. Under rigidity, [exists_labelIdem_eq_off_irreducible] supplies those twists with matching local coefficients on reducible characteristic polynomials, so the subtraction leaves support only on tuples with irreducible characteristic polynomial at some chosen place. Irreducible reduction makes every element of each contributing principal-level coset elliptic at that place, and [Space.exists_trace_eq] equates the coset traces across the two signatures.",
+  "promotions": [
+   {
+    "lean_name": "Space.exists_trace_eq",
+    "name": "Coset trace comparison",
+    "why": "The appendix formulation supplies a common trace on the prescribed type for each contributing coset."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.4.1.1": {
+  "core_idea": "At the real point g supplied by [Data.eq_zero_of_orthogonal_gridLevelForms], compose untwisted bordered descent with the chosen-level Petersson representative map for restriction [Data.exists_restrict_bordered], which is surjective by detection and preserves twisted-level pairings by compact averaging. Adjointness [Data.iotaPlus_adjoint_weightedChain] and weighted-chain injectivity [IsTriangle.eq_zero_of_weightedChain] in the bordered triangle [Data.exists_isTriangle] make bordered descent surjective, and matching level indices to triangle weights lets adjointness move the lift chain onto Ξ and restriction give the diagonal period of the two descents weighted by the terminal index. [Data.exists_isTidy_diagonalPeriodForm_eq] expands the descents into finer matrix indicators and uses character-weighted coset averaging, with block extension and simultaneous translation invariance, to obtain a stage-0 grid period tidy of order 4m on path 0, with a twist-independent scalar from weight-to-grid-index ratios.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.2.1.1.1.1.1.1.3": {
+  "core_idea": "[Space.Splitting.centreCoeff_integral_eq_tsum] handles unrepresented indices, [Space.Splitting.centreCoeff_eq_integral_stabilizer] unfolds over the left quotient of the ambient adelic group by the rational stabiliser, and [integral_quotMeasure_eq_zero_of_mean] reduces vanishing to compact stabiliser averaging. At the chosen real place, [herm_represents_one] and [witt] put a positive coordinate vector in the transformed frame span, making one constraint redundant so the signature count gives each vacuum translate a line in the negative coordinate subspace orthogonal to the transformed frame and the translate’s columns from negative directions of Z. Via [Space.Splitting.sourceTerm_levi], [pairWeil_integrated_right], and [instIsMulRightInvariantOfCompactSpace_lib], averaging gives a Fock functional invariant under these line rotations, while [realPairWeil_polyVector], [Heisenberg.IsVacuum.weilRep_heisOp], and [beta_mul_realVac] give each rotated translate pointwise as η^N times a holomorphic factor with N = pos(Z) − μ(τ) > 0, so [integral_toCircle] kills the rotation average and [Heisenberg.IsVacuum.hom_ext] and [Space.ext_integrated] extend vanishing by density.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.2.2": {
+  "core_idea": "[HasParahoricType.hasProductLabel] transfers each occurring label to a product label whose ψ-twisted factor stays primitive by [IsPrimitiveLabel.scaleRoots]. The common off-level eigensystem lets us use one representation from [sphericalCompat_std], so [Attached.isLabelledAt] supplies annihilators and a determinant formula for the same tame inertia matrix. Two distinct twists have disjoint roots, so every inertia eigenvalue would be an auxiliary M_ω-torsion character value, making the determinant and hence the twisted root product M_ω-torsion, contrary to the order given by [IsPrimitiveLabel.isPrimitiveRoot_prod_roots] and the bound in [Data.dvd_card_resField_sub_one].",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.2.3.1": {
+  "core_idea": "Induct on the modulus from the helper supplied by [exists_isAnticyclotomicAt], minimizing total length at the larger modulus under the smaller budgets and a level-independent cap on prime count plus total length obtained by tame evaluation on the starting pencil. Division by the uniformizer handles rows with entirely divisible values, while [IsPencil.length_le_of_unseen_class] bounds the other rows once relaxed tame evaluations realize their Frobenius pairs at every admissible prime. If realization fails at the larger modulus, [tilting] supplies a common unit parameter s whose inverse slope bounds the new row length at both moduli by the realizable part of the tame kernel, which [exists_conj_side_detects] identifies with the old module, and with zero slopes elsewhere the smaller budgets hold and the strict length drop pays for the added prime, contradicting minimality.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0": {
+  "core_idea": "[exists_data] supplies admissible data with many b-places, and [Data.enough_forms] and [Data.short_forms] give a nearly spanning independent family with short untwisted theta lifts and small index, so comparing the upper bound for the log of its squared covolume with the index-adjusted lower bound from [Data.integral_forms_long] and controlling the dimension deficit cancels the main height and yields m·rem ≤ (log b)²𝓑. Sorting prime powers by place class expresses R_{N₀,d}(x) as rem divided by the order a and the number of b-places, plus the correction R_{N₀,d}(x₁) − (T / number of b-places)·R_{1,d}(x₁), and logarithmic-scale polarity lets [IsPolar.exists_window_sub_mul_le] bound this correction from above by a negligible error at an admissible second scale, giving R_{N₀,d}(x) ≤ x^{8ε−1/2} eventually for each prime d ≡ N₀/2 − 1 mod N₀. Inducing characters modulo q to N₀ = 18480q and choosing 0 < ε < 1/100 with 1/2 + 8ε below the putative Dirichlet L-function zero’s real part lets [entireL_ne_zero_of_primeError_le] exclude it, giving RH by the zeta functional equation.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.2.3.4": {
+  "core_idea": "If every ℓ^N-th root in O fails for some F_k, take P = ∏_k F_k and use [CoeffRing.eventually_primitiveRoot] to choose a primitive ℓ^{j+1}-th root η in sufficiently large O for each j < N, with [norm_zeta_sub_one_pow] and [norm_pow_sub_one_le_norm_sub_one] placing the shifts η^i − 1 strictly inside radius ρ_j = r^{1/ℓ^j}. Differentiate the linear factorization of (1+X)^{ℓ^{j+1}} − 1 and use divisibility by its linear factors to form an interpolation quotient whose numerator is dominated in Gauss norm by the derivative times P^{a(j+1)}, since choosing an integer a with r^a < |ℓ| makes the correction terms smaller. Monotonicity of the quotient’s Gauss norm between consecutive radii forces harmonic growth in the log Gauss norm of P, contradicting for large N the initial lower bound and the upper bound of 1 from [CoeffRing.norm_le_one].",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.1.1": {
+  "core_idea": "At level places away from ℓ, [exists_inertia_eigenvalues] and semisimplicity from finite inertia image give a uniform inertia exponent prime to the residue characteristic, while [norm_natCast_le_norm_sub_of_pow_eq_one] and [ellVal_le_crudeUnit] bound both determinant valuations by r′·cr_ℓ because the tame generator and its conjugate inverse have no eigenvalue 1. At a chosen place above g_l≠ℓ, [isChosen_chosenPlace] gives trivial tame twist and hence ψ_w=ω_w^j, so the scaling factor has order dividing M_ω and [IsPrimitiveLabel.scaleRoots] preserves primitivity using M_ω²∣q−1, while [frobenius_conj_pow_injOn] and [norm_pow_sub_pow_eq_one] give distinct reductions in the primitive case, letting Frobenius cycling on tame-exponent-one inertia from [IsPlaceOver.tame_inertia] yield full matrix span for every lattice over sufficiently large coefficient rings and a scalar r′-th arithmetic Frobenius power by [IsLatticeIn.span_eq_top_of_tame_pair]. The norm from [IsPrimitiveLabel.isPrimitiveRoot_prod_roots], or the name of ω_w^{−j} in rank one, gives a common power y of the inertia eigenvalues and hence scalar inertia, with M_ω∣j·ord(y) by the norm order or [Data.orderOf_ω], so the prime-to-ℓ part of M_ω exceeding j(4r′+2) forces residual order greater than 4r′+2.",
+  "promotions": [
+   {
+    "lean_name": "frobenius_conj_pow_injOn",
+    "name": "Frobenius orbit preservation",
+    "why": "The proper-subfield obstruction preserves the full orbit after the ℓ-primary part of the order is removed."
+   },
+   {
+    "lean_name": "isChosen_chosenPlace",
+    "name": "Local Twist Triviality",
+    "why": "The chosen-place construction shows that the place avoids the twist conductor, which determines the scaling character in both rank cases."
+   }
+  ],
+  "compressed": true,
+  "fallback": null,
+  "edit_notes": [
+   "Identifying the scaling character as ω_w^{−j} supplies the order restriction for preserving primitivity and the order calculation for the rank-one scalar."
+  ],
+  "verify_notes": [
+   "[isChosen_chosenPlace] identifies the scaling character needed for both preservation of primitivity and the rank-one scalar order."
+  ],
+  "verdict": "sufficient",
+  "source": "split_apply13/r2"
+ },
+ "U0.5.2.1.1": {
+  "core_idea": "Seesaw and transposition relate the paired composites to theta integrals on U₁ ⊕ U₂ with the same outer twist, and [exchange_theorem] gives a single rapidly decreasing A-side Fock vector whose integral equals c times the integral for the product of the A′ edge polynomials on partner data, with the prescribed |c|². Uniform real convolution reduces block-polynomial lifts to edge lifts, and orthogonality for the common cuspidal type after conjugating one lift puts each polynomial pairing vector in the span of the family-wide A-route pairing vector. On partner support, [pairTheta_decay_of_onto] and rapid decay of the test forms justify A-side Fubini and coordinatewise convergence under weighted polynomial approximation, so closedness of that span gives a common κ, and when E contains a primitive 5040th root of unity, [pairTheta_modDatum_decay] supplies the A′-side Fubini step that yields the partner factor κ/c, while the integral Weil action and tameness give χ∘det equivariance.",
+  "promotions": [
+   {
+    "lean_name": "pairTheta_decay_of_onto",
+    "name": "Primitive Row Decay",
+    "why": "Supplies the weighted bound that makes each A-side pairing continuous in the Fock vector."
+   },
+   {
+    "lean_name": "pairTheta_modDatum_decay",
+    "name": "Primitive Column Decay",
+    "why": "Supplies the kernel bound needed for absolute integrability on the A′ route."
+   }
+  ],
+  "compressed": true,
+  "fallback": null,
+  "edit_notes": [
+   "The A′-side Fubini argument applies over fields containing a primitive 5040th root of unity. The stated generality still requires a middle-variable integrability argument.",
+   "Uniform convolution and orthogonality within the common cuspidal type already explain the family-wide scalar reduction."
+  ],
+  "verify_notes": [
+   "The stated hypotheses allow general CM fields, so A′-side Fubini still needs a justification when E lacks a primitive 5040th root of unity."
+  ],
+  "verdict": "sufficient",
+  "source": "split_apply14/r2"
+ },
+ "U0.5.3.2.2.3.1.1": {
+  "core_idea": "Project φ̂ onto degrees ≡ 1 mod q−1 by [congruencePart_eq_sum], using [mem_normPairClosure_of_pow_eq] and [CMLattice.exists_log_theta] for integral dilations and twists, to obtain T with sparse inverse Z. The degree-q endomorphism coefficient is a unit by sparsity and [CMLattice.exists_unit_coeff_degree_le] at nonsplit primes and by contradiction using [CMLattice.one_le_norm_coeff_translatedWp_nonsplit] at split primes, fixing the rescaling of Z, with [exists_norm_eq_inv_pow_bounds] and integral Z′ giving X−X^q modulo π before inversion to S. At nonsplit p ≥ 13, multiply twists to isolate L in degrees ≡ p+1 mod q−1 and, for n prime to p, take δ = n(q−1) so that [CMLattice.rescale_translate_eq_theta_pow_mul] writes every translate with ny ∈ Λ after dilation by δ as θ̂^{δ²} times a factor in 𝔬[[φ]], then match that theta power by raising the twist product to n²(q−1) to extract a common exponential with an integral factor after rescaling, while [norm_coeff_le_of_deriv] leaves two monomials modulo π after quadratic subtraction, composition with Z, projection and normalized rescaling, yielding S^{p+1} and S^{p+q} by substitution, with a quadratic contribution possible only at ramification and u₁ a unit at inert primes by [CMLattice.one_le_norm_coeff_translatedWp_nonsplit].",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3.3.3.1.3.1.1": {
+  "core_idea": "Collapse u_i onto ū_i, mark each conjugate variable by T^{qP_s}, and add a parity-signed exchange correction using T^{P_s} away from i, where P_s = P^{⟨s−i⟩}, before extracting the collapsed coefficient modulo w^{l+1}. Two weightings tie u_i and ū_i and give T opposite weights, so [aeval_sub_mem_of_gaussFiltration] uses the correction’s weight gain in the first to give degree M = qΣ_s P_s α(ū_s) with leading coefficient the nonzero class of f_α, and uses Taylor-shift cancellation modulo w² in the second to give multiplicity at least E = qα(u_i) + Σ_{s≠i} P_s α(u_s) at every ι_i(r) via the correction, Levi products of a swap and a signed transvection, and [TwistingData.frobenius_pow_congr]. The q residue classes counted by [TwistingData.card_residueField] give shift centers with pairwise unit differences, so [stepanov_count] gives qE ≤ M, the excess inequality.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3.3.3.1.2.2": {
+  "core_idea": "Choose the sign of the w-adic Gauss weights to make the excess minus the row weight positive, and scale them by powers of P around the cycle, using row-minus-column weights away from i and the row weight alone at the wraparound. The scaling makes the pure Frobenius powers meet the entry bounds, while the Frobenius congruence supplies enough w-divisibility to cover the homogeneous errors. With root indices deep and conjugate root indices shallow, [TwistingData.frobOperator_mem] converts the entry bounds into a row bound governed by the signed excess, and balance cancels the weights away from i so the remaining gap forces divisibility even after the filtration loss.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3.3.2.2": {
+  "core_idea": "At l and l̄, [Data.mem_integralAfter] gives integral supported translations, so [Data.projOn_translateDatum] gives the local vacuum, while [AutChar.HasWeight.charUnramifiedAt] turns tame triviality at both places into unramifiedness, making the determinant action from [pairWeil_eq_smul_of_projOn_eq] trivial by [CharUnramifiedAt.det_maxCompactAt_eq_one]. With equivariance from [Kernel.lift_equivariant], [hecke_transfer_of_pairing] transfers spherical Hecke polynomials one lift at a time, and the common base change from [Data.spaceChar_rankTwist] lets the rescalings telescope to give a translation-independent factor with constant term one and p-integral coefficients, since [AutChar.HasWeight.norm_padic_eq_prod] gives a signed weight sum on y/ȳ for the uniformizer idele y and [Data.IsMarked.sum_inducedPlace_sub_star_eq_zero] cancels it, making the base-change values p-adic units. [sum_coeff_invOfUnit_smul_eq] isolates the transferred operator by inverting that factor and extracting degree 𝔯, and the residue-degree and rank bounds ensure p^{δ_p} clears the source normalization denominator when j < m.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.3.1.1": {
+  "core_idea": "Conjugation splitting lifts scalar images of even classes to E⁺ with action κ⁻ᵉ, where κ=χε, finite inertia agrees by [StablyUnram.exists_isUnit_sub_star], and [selmerZ1.exists_split_primes_relations] supplies auxiliary split primes ι for initial Kummer detection on V via ℓʳ-th powers, together with π for χκᵉ-twisted equivariant extension on V and uniform weighted tame-value relations for further split families outside T. Two extra [chebotarev] Frobenii target inverse cosets modulo V of a generator lift for κ(O) from [exists_procyclic_generator] and of c₀ if c₀∈O (identity otherwise), extending Kummer detection from V to O for the trivialised-cocycle bound [SplitPlaces.card_trivialised_of_isHigmanProjective] using [DiscreteModule.FiniteKilledFixedInj.isHigmanProjective_of_coprime], so the prescribed and infinite places give #Y[ℓ]·ℓ^{k+1}≤ℓ^{#ι} by [selmerZ1.card_mul_pow_le] and [exists_primitive_relation] gives a tame-value annihilator vanishing at π(y_β⁻¹) with a unit coordinate. Evaluating its extension on inverses gives the prescribed zeros and a unit at an inverse auxiliary Frobenius, with oddness from χ(c₀)=−1 and κ(c₀)=1 and reciprocity from the weighted relation on doubled scalar lifts via [eq_zero_of_mem_evenClasses].",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.3.3.1": {
+  "core_idea": "Evaluate (X−q^{t−1})e(X) at αU_ϖ on weighted line-stabilizer sums, using [exists_line_stabilizer_log] for the logarithm and its determinant transfer and [chain_lemma] for orthogonality to spherical base-level forms with T(x) ≠ 0. Via [BaseLevel.weightedSum_ext], the n!-shift difference selects characters on which [hecke_eq_frob_on_parahoricEigenspace] inserts the Frobenius polynomial into the inertia trace, while [galRep_of_parahoric_type] identifies scalar inertia with translation by γ on transfer eigenspaces, so constant transfer weights give group-sum annihilation of the inertia trace. With averaging from [BaseLevel.exists_higman_operator], [one_prime_first_order] constructs F by coset sums, gives the lift congruence, and uses a quadratic weight difference to obtain the group-summed Frobenius trace identity with factor 2·n! modulo ℓ^ν, where q^{t−1} reduces to 1.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.4.1.1.1": {
+  "core_idea": "[Filling.energy_le_of_linkEnergy_le] reduces the estimate to cut link energies and errors, using the vector-fixing gains to omit all links when Σ contains every chosen place above q₀, while otherwise nonvanishing reduced minors force the open cell and [Filling.exists_hasSum_cosetAmplitude] supplies coset expansions for Cartesian truncation with the place limit taken first. Matching the scaled last coordinate to the real Gram top entry lets [BesselSystem.band_limits] give a common product Gram matrix for blocks sharing that entry, and [IntegralPlace.md_evalPlaces_rpow_half] cancels the lower-coordinate powers against finite head densities for T-units. On levels from [Filling.exists_isFillingLevel], [Filling.IsFillingLevel.exists_finite_sieveSystem] supplies the saving and intermediate group, [Filling.IsFillingLevel.sum_blocks_le_topKernel] bounds each group by a Gram–kernel pairing using a common small subgroup, and [Filling.sieve] bounds their sum by iterated one-sided Poisson summation, with (1 + b⁻⁶) multiplying the entire sieve bound and inverse-square scales matching [Filling.IsAdmissible.packetConst_mul_mass_le] to the squared block normalization.",
+  "promotions": [
+   {
+    "lean_name": "Filling.exists_hasSum_cosetAmplitude",
+    "name": "Open-cell coset expansion",
+    "why": "The Bruhat fibre decomposition gives convergence to the full link block, and the floor-group relation supplies the strict support needed by the block bound."
+   },
+   {
+    "lean_name": "BesselSystem.band_limits",
+    "name": "Local band-limit identity",
+    "why": "It supplies the explicit local scalar and Gram identity for the cut correlations."
+   },
+   {
+    "lean_name": "Filling.exists_isFillingLevel",
+    "name": "Compatible filling level",
+    "why": "It constructs the local character, modulus, and lattice level needed by both filling-level results along the place-set limit."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.3.3.3.1.3": {
+  "core_idea": "The Stepanov count with Frobenius [TwistingData.finrank_excessCond_le_volume] bounds the dimension by a cone-slice volume weighted by the Levi Iwahori index, and a controlled nonnegative translation moves the slice into the level-zero cone in a shifted slab. The Frobenius step map sends the interlacing cone onto the level-zero cone, so its slab fraction from [prod_mul_volume_inter_slab] cancels the full-flag upper bound on the product of the Levi Iwahori and parahoric indices. A simplex-layer estimate for each letter and the size conditions [HeckeSizes] bound the remaining slab volume by (1 + κ)μ^N.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.3.2": {
+  "core_idea": "Trace equality, the nondegenerate trace form, and semiprimeness from row big image give block-diagonal twisted-row and cyclotomic lattices on the lifts, while conjugate self-duality doubles the ties with shared variables and ℓ^ν-scaled traces absorb the Frobenius corrections. On the full family, [ribet_first_order] gives the Ribet element and coefficient estimate using tame vanishing to impose Selmer conditions, short Selmer to bound the crystalline row part, [sum_blockLoss_le] to bound total crystalline loss since the twist is trivial on decomposition groups above ℓ, and [hasTriangleCost_tateTwist] to bound cyclotomic costs via even-class reduction, crystalline losses, and the odd-class bound v_ℓ(X). The inertia identity supplies annihilators at Q and its conjugates, [exists_inertia_eigenvalues] with finite-type inertia supplies them at level primes away from ℓ, and the row budget gives the strict row threshold and v_ℓ(Mk³d) ≤ r′β_ℓ.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.4.1.2.1": {
+  "core_idea": "Using the valuation-pair property from [Modulus.isValuationPair_resRing], [exists_partner_kernel] inverts the square law pointwise with factor C when an incoming μ-edge supplies a left-invertible row block, yielding a replacement sum that preserves the data on w and combines the kernel and Fourier variables into the outgoing matrices, with the Fourier variable supplying the T-block. [graphKernel_equivariant] and the character relations give outgoing equivariance, and the same transformation at the identity family lets [exists_partner_kernel] identify the unnormalized and normalized replacement functionals by averaging over right basis changes at p. The nonzero normalized kernel weights and the Fourier weights are roots of unity, and the normalized kernel transfers left invertibility to opposite outgoing blocks on its support, so [Data.IsShortSum.bind] gives order n + 2 from at most B² outgoing matrix pairs.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.1.3.3": {
+  "core_idea": "Choose a Hecke element \\(A\\) vanishing off the congruence class of \\(\\pi\\) with \\(A(\\pi)\\) a unit, and form the trace ideal using integral characteristic-polynomial coefficients. On the cyclic module modulo \\(\\ell^\\nu\\), weight squarefree monomials by group sums at present places and tie operators at absent places, so the shift from [BaseLevel.exists_tie] makes \\(2n!\\) times the deformed trace annihilate the ideal. Rewrite a multiple of Ribet’s relation using \\(p(b)\\equiv p(0)\\bmod b\\), then multiply the weighted lower terms by \\((c^2Ap(b))^k\\), with \\(k=|J|+1\\), and eliminate them by degree raising and averaging using their vanishing coefficients on the lifts, so divisibility gives \\(c\\,s(y)=V(l)\\) for integral \\(V\\) and \\(s=A^k f_{\\mathrm{top}}\\), with \\(v_\\ell(ms(\\pi))=v_\\ell(m\\delta)\\).",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.3.1": {
+  "core_idea": "Build comparison forms as class sums of point forms weighted by scaled line multipliers and project the unfolding stack onto its top block, so [Data.cosetKernelSum_eq_fNatural] recovers the fixed carriers with a scalar whose squared modulus is proportional to the reciprocal Hecke product, and [inner_adjoint_comparisonForm] makes the rescaled pairing twist-independent. Carrier-product detection [Data.eq_zero_of_integral_fNatural_tableTheta] rules out zero scalars because [Data.finrank_rows_eq_finrank_goodForms] transfers target nonvanishing from [Data.finrank_rows_ne_zero], allowing normalization against the trivial twist, and then gives surjectivity using tables supported on one choice. Vanishing of the adjoint table theta series in [tableTheta_adjoint_eq_zero] gives false-lift orthogonality via the untwisted pairing, while [comparisonForm_mem_integralForms] and [normSqAt_comparisonForm_le] use the scaled line multipliers to give integrality away from the twist level and untwisted size control.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.4.1.1.1.5.2.2": {
+  "core_idea": "Average over right translates by representatives for the cosets of the pulled-back lattice stabiliser in K₀, using rational transport and [Filling.isIntMatrix_middleBaseChange_mul] to put each transported class sublattice inside a single-row congruence sublattice whose index in the corresponding sublattice of uÔ^k lower-bounds the discriminant ratio. The relative-product test [Filling.inclHFin_mem_latStabilizer] separates the inverse rows of the column-level-adjusted representatives modulo π̄, so [Filling.tsum_inv_index_pow_le_of_congr] bounds the inverse-index sum per subspace and [Filling.tsum_sublatticeDisc_inv_le] bounds the remaining single-lattice sum, with [Filling.IsAdmissible.le_relIndex] supplying the level saving and [Filling.size_le], [Filling.ϱ_le_k] and [Filling.IsAdmissible.N_le] absorbing the losses into τ^{s+1}. Right-translation invariance from [classIntegral_sum] transfers the pointwise average bound to the class sum via [classIntegral_eq_classSum], with unit weights from [Filling.classSum_eq_sum].",
+  "promotions": [
+   {
+    "lean_name": "Filling.tsum_sublatticeDisc_inv_le",
+    "name": "Uniform single-lattice bound",
+    "why": "Siegel’s lemma encodes subspaces by short orthogonal vectors, and uniform lattice separation lets packing bound their weighted sum independently of u."
+   },
+   {
+    "lean_name": "Filling.size_le",
+    "name": "Single-lattice constant bound",
+    "why": "It controls the root-discriminant factor in the single-lattice count in terms of the scale."
+   },
+   {
+    "lean_name": "Filling.ϱ_le_k",
+    "name": "Rank growth bound",
+    "why": "It makes the rank large enough relative to the exponent in the level bound."
+   }
+  ],
+  "compressed": true,
+  "fallback": null,
+  "edit_notes": [
+   "[Filling.size_le] supplies the growth bound needed to absorb the single-lattice counting factor.",
+   "[Filling.ϱ_le_k] supplies the rank comparison needed to absorb the residual level factor."
+  ],
+  "verify_notes": [
+   "[Filling.size_le] bounds (200fk·rd_E)^{1000} by b, which controls the single-lattice counting factor.",
+   "[Filling.ϱ_le_k] gives 2000n ≤ k since n = ϱ + 1, which controls the level exponent relative to the tail-scale exponent."
+  ],
+  "verdict": "sufficient",
+  "source": "split_apply13/r2"
+ },
+ "U0.5.3.2.3.1.1.1": {
+  "core_idea": "Continuity [ThetaKernel.exists_clm_lift], Fock density [Space.ext_integrated], mixed-model localization [Space.name_schrodingerAct_boxIndicator], and coset spanning [IsSchwartzBruhat.mem_of_cosets] reduce vanishing to polynomial Fock vectors paired with finite coset indicators. Apply Smith normal form [AuxPair.exists_annihilator_or_congr_inclMatrix] to the center stacked over the scaled identity, weighting complementary center rows by a uniformizer at twist places, so an integral annihilating row with nonzero block residue gives rank-one coset stabilizers whose transport [pairWeil_name_of_mem] [ThetaKernel.lift_equivariant] uses the inverse determinant twist of ρ [AuxPair.smul_chosenGLRep_eq] under the reduced lower-left vanishing condition at chosen places and upper-right vanishing condition at twist places (with ι first), forcing vanishing by reflection-sum averaging or a nontrivial twist scalar. If all annihilator block residues vanish, the resulting W-basis change pulls back the auxiliary datum [pairWeil_name_on], equivariance transfers the assumed vanishing to that pullback [lift_mul_right], and its same-scale coset expansion [IsSchwartzBruhat.eq_sum_cosetIndicator] forces the target descent to vanish because its weight is nonzero and transport equates the weighted descents of all support cosets.",
+  "promotions": [
+   {
+    "lean_name": "AuxPair.smul_chosenGLRep_eq",
+    "name": "Block-triangular level action",
+    "why": "It supplies the inverse determinant action on the form for the off-diagonal compact elements used in both transport arguments."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.5.4.1.1.1": {
+  "core_idea": "From the shared steep shape of the target and unnegated grid parameters, [IsSteep.exists_isTwoFactor_restriction] supplies bounded rotations defining g and cancelling the phase against the negated grid type, and [IsTwoFactor.laplace_method] uses the gap preserved by negation to bound the local branching integrals below in magnitude. The admissible scales supply the required size bounds and grid depth, the root discriminant bound [Data.hasLogBound_rootDisc] helps control the cusp constant, and reproduction by the large-gap kernel makes y cuspidal and bounded. In [eq_zero_of_petersson_restrict_eq_zero], a cusp estimate places near-maximal values of |y| away from the cusp, where normalized conjugated restriction periods are approximated by their Poincaré identity-coset terms and reproducing-kernel averaging recovers y(x) times the branching product with an error too small to permit orthogonality for nonzero y.",
+  "promotions": [
+   {
+    "lean_name": "eq_zero_of_petersson_restrict_eq_zero",
+    "name": "Deep-level vanishing criterion",
+    "why": "The Appendix A.11 version applies directly to forms reproduced by the target kernel and derives boundedness through its cusp-kernel argument."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.3.3.3.1.2": {
+  "core_idea": "Apply a Levi-invariant class mean letter by letter to the polynomial entries of the generic Frobenius operator: the mean that sees all weights returns p^{k²o₀N²} times the value at the identity, which is the identity matrix, and subtracting a second mean that agrees with it above a weight threshold makes the values obey the excess condition, while divided-power diagonal weights b supply the missing p^{ko₀N²} and intertwine ρ(γᵀ) with ρ(γ)ᵀ. Every correction term vanishes modulo w^c, because a coefficient of the Frobenius operator is divisible by w^c as soon as the monomial's weight lies far from the excess of its row.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.3.2.2.2.2": {
+  "core_idea": "On the universal sides with opposite letter windows, for ℓ≤Q absorb thin far windows into the low window and use sparsity to bound gaps between zero-offset cuts whose next ⌊log_ℓ(h³)⌋ letters are thin, with any interior thick letter immediately after that run, while for ℓ>Q and λ≥h³ put q=⌊(b+δ)/ℓ⌋ and K=⌊2λ/Q⌋ and cut where the offset is below the far centre, using max(0,q−7K) before thick successors and zero otherwise, so a thin noncut’s centre is at most q−7K, leaving slack for its Frobenius-weighted contribution, while the threshold q+12K stays within 19K of the offset at cuts before thick successors. [Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_cut_windows] gives a rank-free exponent via [Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_points_at_cuts], which turns deep points into cup coboundaries, and [Lift.KummerChart.mem_cupOrthogonal_of_scaledCupBounds] gives orthogonality after scaling so [normLength_defect_le] yields the rank-linear length bound. For ℓ>Q and λ<h³, prime size excludes nonzero multiples of ℓ near zero and the thin centres, while a multiple near a thick centre would force λ≥h³, so [Lift.KummerChart.few_low_jumps] gives vanishing or bounds the defect through low-jump multiplicity and window width.",
+  "promotions": [
+   {
+    "lean_name": "Lift.KummerChart.mem_cupOrthogonal_of_scaledCupBounds",
+    "name": "Finite-level cup tests",
+    "why": "It connects scaled bounds for integral pairings of universal sides to the full cup-orthogonality condition."
+   },
+   {
+    "lean_name": "normLength_defect_le",
+    "name": "Crystalline defect estimate",
+    "why": "It converts the scaled cup-orthogonality inclusion into an index-weighted length bound linear in rank."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.3.1.3.1": {
+  "core_idea": "At stage zero take A=C=K(g), using [Filling.Fits.exists_besselFin_mul_mem_of_ne_zero] to absorb the cutoff’s Bessel shift into the Poincaré translate and move support into C. At positive stages take A=K_f and truncate representatives of attained profiles in the finite box from [Data.hasNearLines_of_unfoldStage_ne_zero] to Q∪Q̄, matching support valuations by [Grading.IsAdaptedBasis.ideleLogVal_eq] and the identity’s reference valuations from [Grading.hasNearLines_zero], so the resulting K_f-cosets form a compact C integral away from n and meeting support orbits by [Grading.IsAdaptedAt.exists_mem_besselFin]. Saturating one class from C per Bessel orbit by B∩A gives a finite cut whose multiplicities are stabiliser indices dividing finite normal-core quotient orders, with exponent dividing a power of n because for each c∈C a single n-power sends the c-conjugated level into A, automatically at stage zero and by [pow_pow_mem_localCongruence] at Q and conjugation symmetry at Q̄ thereafter, so [Cauchy’s theorem] gives divisibility by a power of n.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.3.3.3.1.3.1": {
+  "core_idea": "For powers m of q, pack m^{kN} excess-free forms into a Stepanov polynomial using Frobenius dilation, which commutes with Levi translation, and degree-adjusted monomial shifts covering every residue class modulo m. Iwahori triangularity makes a least-weight term among the right coset representative translates least across the Levi orbit, and obtaining the within-block cone inequalities from that minimum requires a characteristic-p version of [TwistingData.root_lemma] that remains to be justified. Shift degrees give slab membership after scaling, and excess-freeness and the bound of shift excess by total shift degree give the block-boundary bound h + N(k+1), so, given the within-block inequalities, reading coefficients in the scaled cone–slab intersection across the representatives is injective and the lattice count divided by m^{kN} tends to the volume.",
+  "promotions": [],
+  "compressed": true,
+  "fallback": null,
+  "edit_notes": [
+   "The root-lemma step remains open: w vanishes in K, and [TwistingData.root_lemma] requires a prime element. The application needs a proved characteristic-p version or a lift satisfying the full w-adic divisibility hypotheses."
+  ],
+  "verify_notes": [
+   "In K, w² = p = 0 forces w = 0, leaving the prime-element hypothesis of [TwistingData.root_lemma] unmet. A lifting argument would have to establish higher w-adic divisibility beyond the support condition supplied by the orbit minimum."
+  ],
+  "verdict": "sufficient",
+  "source": "split_apply14/r2"
+ },
+ "U0.3.1.4": {
+  "core_idea": "Odd string parity enables character cancellation via [Grading.IsGeneric.unipotent_mul_constTerm], so [Grading.integral_besselMeasure_eq_of_mean] reduces the inner integral to a fixed multiple of the integral over [U(X)]. For the outer integral, [Grading.constTerm_mul] moves n into n⁻¹T and T′n, while [theta_arrowProduct], [homHeisOp_arrowProduct], and the adjoint change of variables combine the positive-degree means into z₀⁻¹ times the value at zero of the first zero term of the ϱ(Sn)-translated arrow product of the Weil translates, with S = (T^♯, T′). Matching shifts cancel across the opposite form, making S isotropic so S(n−1) splits off without phase, and the first zero term absorbs its positive-degree part, leaving by parity and the arrow-pair condition the plane coordinates c(n−1)_{v,X′} for the outer Bessel average, which completes the zero term through which [ArrowPair.zeroTerm_splitting_tripleWeil] descends the triple Weil action of the definite inclusions fixing S.",
+  "promotions": [
+   {
+    "lean_name": "Grading.constTerm_mul",
+    "name": "Constant-term relocation",
+    "why": "The frame-stabilizer formula gives the exact relocation of the outer unipotent into both evaluation points."
+   },
+   {
+    "lean_name": "theta_arrowProduct",
+    "name": "Theta product factorisation",
+    "why": "It supplies the uniform nonzero theta normalization for the pointwise factorisation inside the two means."
+   }
+  ],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.4.1.1.1.5.1.1": {
+  "core_idea": "Choose one representative per mixed orbit, preferring near class representatives, and use the unique selecting pair per right coset to normalize the indicator weighted by the right box weight via [Filling.isBoxPartition_epsilon], with freeness following because the frame-fixing right factor forces the left to fix the image frame and nonzero discriminant supplies the frame-product inverse giving fixed vectors with identity dual-frame coordinates. [Filling.hasSum_amplitudeSum_change_of_weight] gives absolute unfolding and tail control, while boxing the left argument via [Filling.exists_classUnip_mul_mem_boxedPoints] and preserving nearness under frame-fixing factors leave only selected near class representatives. With local discriminant positivity from [Filling.gramDiscReal_realFrameGram_ratToInf], tensorize the box-scale bounds of [BesselSystem.open_cell] via [IsL2Contraction.pi] and average to choose a weight-preserving translate, writing the compactly supported cut integral as full minus error and using the discriminant norm lower bound from integrality and [Filling.IsNear.le_classSize_and_cellMass_le] to bound each norm by half the covolume times the top-level class size.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.3.2.2.1": {
+  "core_idea": "Crystalline reductions of the block obey its crystalline relations, so the defect is bounded by the relative length of the restricted cocycles modulo those reductions. The Artin–Rees graph [obeyingCocycles.exists_graph_subrepresentation] realizes each restricted cocycle as an equivariant image of a graph cocycle that is crystalline by saturation [crysCocycles.of_smul] because a nonzero multiple is a coboundary, and jointly injective columns put the graph lattice in the class [Lift.InClass.of_jointly_injective]. The graph images and the block’s crystalline reductions are continuous cocycles by equivariance and [crysCocycles.continuous_comp], and integral lifts of their equivariant maps define pairings with the Tate dual modulo ℓ^m because the divided equivariance defects are crystalline by the same saturation, so cup-orthogonality to the class supplies the cup coboundaries needed for [IsPotCrys.relIndex_dvd_of_orthogonal] to give the required index divisibility.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ },
+ "U0.4.1.1.1.5.1": {
+  "core_idea": "Unipotent character equivariance forces vanishing unless s agrees, and unitriangular invariance of the discriminant and leading minors makes the split by the dominant gauge term stable. When the discriminant norm strictly dominates the scaled minor, the terms lie in the top-level open cell, where both row indices are one and [Filling.enorm_amplitudeSum_le_classSize_top] gives the bound with the discriminant norm as the gauge. Otherwise, bound the norm by the sum of absolute amplitudes, use the Schur estimate and boxed support to retain only near terms, and use [Filling.tsum_amplitudeAbs_class_le] on each double coset through its chosen representative, which is near and has the same reduction because the frame-fixing class unipotents preserve both.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.3.2": {
+  "core_idea": "By [Data.Pair.lValueProd_eq], the target is the square of a product of inverse point ratios up to ℓ-adic units, with regularity charging 5m factors at x^999 each and [Data.Pair.ratio_eq_intAlgPart_div] converting the k/2 upper main-line factors to inverse ratios of normalised squared lift norms. Retain [Data.depth_indicator_jet]’s lower bound in a translated average via [exists_twisted_classSum_ge], absorbing its character into the splitting character and splitting it between two untwisted flat pairs via [Data.exists_factorisation_le], with [Data.Pair.norm_conj_intAlgPart_le] controlling conjugates of the common geometric-mean witness V built from their factors, the jet witness and the fixed ramified pair’s untwisted factor. Unfold [Data.exists_test_form_inner_kernelForm] and divide by the auxiliary ratio ρ, combining pairings at conjugate embeddings for the same twist to bound V·V̄·ρ²/(N³‖Ξ_ϑ‖²) via [DenominatorLe.rank_one_bound], then balance jet losses from [Data.primeSum_eq_sum_localAsk] against [Data.heightLe_norm_trivialLift_sq]’s saving and apply regularity to ρ⁻² for 6B₀−U per rank-one factor before squaring.",
+  "promotions": [
+   {
+    "lean_name": "Data.Pair.norm_conj_intAlgPart_le",
+    "name": "Flat factor size bound",
+    "why": "Supplies the independent estimate on all conjugates of the untwisted flat factors in V."
+   },
+   {
+    "lean_name": "DenominatorLe.rank_one_bound",
+    "name": "Sharp rank-one projection",
+    "why": "States the precise projection input required for the conjugate pairings, with the sharp exponent still requiring justification."
+   },
+   {
+    "lean_name": "Data.Pair.ratio_eq_intAlgPart_div",
+    "name": "Exact Rallis ratio identity",
+    "why": "It supplies the exact twist comparison for both the upper main-line pairs and the fixed ramified flat pair."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.3.2.2.2.2.1": {
+  "core_idea": "Sum Frobenius transports of both sides’ chosen points from the nearest cut at or before each letter, with ordinary exponent bound 0 and Galois depth bound 1 at newly introduced steps by [Lift.KummerChart.PairingSide.phi_pow_smul_mem_pointsOver], so the Frobenius-shifted lifts come from the strictly previous cut, and switch the auxiliary first lift to that previous cut only at cuts where the partner leads. Letter orthogonality makes the tests in [Lift.Pairing.ScaledCupBounds.of_isSafe] letterwise, and the summand differences make three tests vanish away from cuts. [Lift.KummerChart.PairingSide.smul_sub_mem_kerWithExponents] puts a Galois defect divided by zτ in the kernel with its depth bound intact, and [Lift.KummerChart.PairingSide.SidePairing.isSafe_of_exponents] uses transported third-side exponents with the transported depth inequality and Galois-stable partner exponents for the test at every letter, and with the leading side’s extra inequality or its standard exponents combined with the transported depth inequality from the previous cut for the cut tests, yielding the coboundary for E ≥ e+e′+κ.",
+  "promotions": [
+   {
+    "lean_name": "Lift.KummerChart.PairingSide.smul_sub_mem_kerWithExponents",
+    "name": "Galois defect normalization",
+    "why": "Dividing a Galois defect by zτ preserves its depth and places it in the kernel lattice required by the safe move."
+   },
+   {
+    "lean_name": "Lift.KummerChart.PairingSide.phi_pow_smul_mem_pointsOver",
+    "name": "Frobenius transport of points",
+    "why": "It supplies the ordinary exponent and Galois depth fill bounds at newly introduced steps."
+   }
+  ],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.2.1.1.1.1": {
+  "core_idea": "Prescribe the flip of y as the zero term of a datum for U⁻ on ℍ ⊕ X, then use [exists_stdExchange_top] to obtain the standard exchange with the equal-rank ratio and [exists_stdExchange_removing_planes] to descend to W, recovering the flipped datum by iterated zero terms and lowering the L-value index to rk V − rk W/2. By [exists_isEquivariantLift], the lifted difference of the theta integrals has a GL_n(F_S)-stable kernel that contains one standard column datum by the descended exchange, so [partner_mem_of_stdColDatum] extends vanishing to every locally constant Ψ with a partner by contraction and averaging. The common twist γ(det g) divides the second splitting character by γ, giving the small-side character pair (γ⁻¹υ^{rk W}, γ⁻¹υ^{rk U}) for [exists_pairTheta_flip], which returns the small-side integral to U with characters (γ, γ), with the kernel flip and the tame-unit partner law contributing only factors of modulus one.",
+  "promotions": [],
+  "compressed": true,
+  "fallback": null,
+  "edit_notes": [
+   "Specifies how the determinant twist changes the second splitting character and gives both character pairs in the application of [exists_pairTheta_flip]."
+  ],
+  "verify_notes": [
+   "The common twist also sends the large-side pair (γ, γ) to the required pair (γ, 1). The kernel flip and the tame-unit factor preserve |c|.",
+   "No promotions were proposed."
+  ],
+  "verdict": "sufficient",
+  "source": "split_apply15/r2"
+ },
+ "U0.3.2.1.1.1": {
+  "core_idea": "Apply [Parameters.exists_finitePart_of_isTightFrame] with each N-th root repeated N times, normalized weight-one sections, and marked point and denominator pairs (Ω₀,N) and (e_σΩ_σ,Ne_σ), so zero shift gives θ(F)=1. [CMLattice.complex_multiplication_theta] matches the torsion jet factors using a common global approximation to the reciprocity idele and inverse place renaming at t=σ(s₁)A/Ω_σ, whose squared modulus is 1/Ω by [CMLattice.chowla_selberg] and [Parameters.norm_gal_vacuumRoot], and local constancy and density extend the match adelically. Testing the vacuum expansion with θ and then a translated vacuum pairing expresses a nonzero vacuum multiple in integral translates with unit character coefficients, giving spanning and p-adic integrality, while compactness uniformly bounds the N²n theta factors in each conjugated jet constant on the finitely many lattices indexed by conjugates of the p-adically integral, hence algebraic, a₁, yielding exp(CN²)^n with at most N^{4fn} summands and f≤N.",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.3.2.1.1": {
+  "core_idea": "[Parameters.exists_isJetConjugate_generator] supplies spanning translated jet conjugacies and rank-one vacuum bounds, and jet injectivity [Space.eq_zero_of_jetSeries_eq_zero] gives the σ-semilinear map at the nonzero conjugate scale. Comparing standard-line jets across stabilizing shifts from local constancy [Space.isLocallyConstant_rho_finVec] forces the additive-character twist and Heisenberg covariance, so for conjugation-disjoint R, [Space.semilinear_intertwines_weil] gives invertibility of b, the Weil multiplier ratio, and the vacuum and replacement formulas. Constant terms of translated jets recover conjugated values, proving c ≠ 0 and bounding the transformed integral vacuum scalar via tensor products, [Parameters.norm_dataInner_le], and unitarity, while [multiplierRatio_sq] and [AutChar.HasWeight.norm_map_eq_one] give a unit-modulus ratio, and theta unfolding [Space.hasSum_dataInner] reduces the squared pointwise estimate to packing [tsum_le_of_separated] for Gaussian vacuum coefficients [Space.dataInner_rho_of_vacElem] on a moved support made unit-separated by scaling by N₁ using [Parameters.N₁_mul_α_mem] and [Space.one_le_firstMinimum].",
+  "promotions": [],
+  "from": "split_apply13 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply14/r1"
+ },
+ "U0.5.1.3.2.1.2": {
+  "core_idea": "Use [fittingIdeal.exists_cost_le_relLength] for two length-bounded enlargements, first absorbing the images on L and later using C-torsion forms to absorb the C-scaled basis after setting the variables to zero. For j ∈ I, the earlier φ-differences in I and the hypothesis X_i·R^s ⊆ N for earlier i outside I give the premises of the ordered ties in [HasTriangleCost], so duality via [mem_of_forall_form_eq_zero] puts the C-scaled τ-difference and hence C·X_j times the corresponding φ-difference in the current module, letting [fittingIdeal.triangle] supply the product of the C·X_j factors. The diagonal determinant times the second enlargement factor lifts with the same constant term by [fittingIdeal.sup_smul_top_le], and [HasTriangleCost] bounds the combined valuation cost of the enlargements because the specialized forms vanish on L and at every τ-point and agree on the adjoined φ-pairs.",
+  "promotions": [],
+  "from": "split_apply12 final",
+  "compressed": true,
+  "verdict": "sufficient",
+  "source": "split_apply13/r1"
+ }
+}

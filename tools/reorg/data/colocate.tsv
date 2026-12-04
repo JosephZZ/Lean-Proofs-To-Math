@@ -1,0 +1,5 @@
+# declarations kept in one file with what they use from their own original file (original file, name); filled by `reorg.py repair`
+Lib/CM/Sigma/CurveTheta.lean	CMLattice.phiThetaCube_spec
+New/Selmer/Corepresentable.lean	exists_isAnticyclotomicAt
+New/Exchange/TriangleArrows.lean	formNegEquiv
+New/Curve/JetDivisibility.lean	norm_schurJet_le

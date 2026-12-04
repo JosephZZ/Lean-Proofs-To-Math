@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "verdict": {
+          "enum": ["exact", "special_case_of_source", "generalization_of_source", "different", "unverifiable"]
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "kind": {"enum": ["mathlib", "paper", "book"]},
+            "citation": {"type": "string", "pattern": "\\S", "description": "Authors, title and year for a paper or book."},
+            "theorem_ref": {"type": "string", "description": "The theorem number in the cited work, or the fully qualified Mathlib declaration name."},
+            "url": {"type": "string", "pattern": "^https?://[^\\s]+$"}
+          },
+          "required": ["kind", "citation", "theorem_ref"],
+          "additionalProperties": false
+        },
+        "evidence": {"type": "string", "pattern": "\\S", "description": "A quotation or precise pointer establishing the statement, or what could be verified."},
+        "mismatch_notes": {"type": "string"}
+      },
+      "required": ["verdict", "source", "evidence", "mismatch_notes"],
+      "additionalProperties": false,
+      "if": {"properties": {"verdict": {"enum": ["exact", "special_case_of_source"]}}},
+      "then": {"properties": {"source": {"properties": {"theorem_ref": {"pattern": "\\S"}}}}}
+    },
+    {
+      "type": "object",
+      "properties": {
+        "nav": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "prefixItems": [{"enum": ["stmt", "def"]}],
+            "minItems": 2,
+            "items": {"type": "string", "minLength": 1}
+          }
+        }
+      },
+      "required": ["nav"],
+      "additionalProperties": false
+    }
+  ]
+}

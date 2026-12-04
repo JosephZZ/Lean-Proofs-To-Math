@@ -1,0 +1,15 @@
+#!/bin/bash
+# Make (or reuse) an immutable run checkout of COMMIT (default: the source branch tip) at $RH_HOME/v2run-<sha8>,
+# detached, with runs -> $RH_RUNS and data -> $RH_DATA. Prints the checkout path. Runs are launched from it
+# (PROCESS_RULES rule 3); a newer commit gets a new checkout, so a running pipeline's code never changes under it.
+set -e
+. "$(dirname "${BASH_SOURCE[0]}")/config.sh"
+commit=$(git -C "$CODE" rev-parse "${1:-${RH_SOURCE_BRANCH:-repro}}")
+dir="$RH_HOME/v2run-${commit:0:8}"
+if [ ! -d "$dir" ]; then
+  git -C "$CODE" worktree add --detach "$dir" "$commit" >&2
+fi
+[ -e "$dir/runs" ] || ln -s "$RH_RUNS" "$dir/runs"
+[ -e "$dir/data" ] || ln -s "$RH_DATA" "$dir/data"
+mkdir -p "$RH_RUNS"
+echo "$dir"

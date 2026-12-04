@@ -1,0 +1,155 @@
+==== U0.4.1.1.1.5.2 (TR3) plan.core_idea
+--- before
+Group the pairs by the common link T° of codimension i. Once γ is fixed, the partner γ′ moves the vectors of T° orthogonal to the frame of γ only along the isotropic frame, so its frame values there are controlled by its saturation index; counting γ′ and then γ as integral points on Gram sections therefore costs only a power of b that is small against τ. The sublattice-discriminant (zeta-type) bound, summed over classes and subspaces, gives at most |S̄|·#{classes}·N^{−kf}·τ^{i+1}; against the count weight M_i this leaves 2^{−i}τ², a geometric series in i.
++++ after
+Group the pairs by the common link T° of codimension i. Once γ is fixed, the partner γ′ moves the vectors of T° orthogonal to the frame of γ only along the isotropic frame, so its frame values there are controlled by its saturation index; counting γ′ and then γ as integral points on Gram sections therefore costs only a power of b that is small against τ. Here the lattice-point count (Theorem A, [Filling.tsum_invPowWeight_le_of_codim_le]) needs the frame-value index taken with the idele g, while the pair weight carries it taken with the idele 1; the factor [Ô^r : gÔ^r], r = min(j, ϱ), is what bridges the two: by the tower law o(γ; T°) with g divides o(γ; T°) with 1 times [M′ : gM′], M′ the span of the first ϱ conjugated frame rows, and since a term of level j has finite row index i_j ≥ 1 ([Filling.one_le_xRowsIndex_and_saturationIndex]), scaling by g gives [M′ : gM′] = [N_j : gN_j] for the span N_j of the first r rows ([Filling.submoduleIndex_gIdele_smul]), which divides [Ô^r : gÔ^r]. The sublattice-discriminant (zeta-type) bound, summed over classes and subspaces, gives at most |S̄|·#{classes}·N^{−kf}·τ^{i+1}; against the count weight M_i this leaves 2^{−i}τ², a geometric series in i.
+
+==== U0.5.1.2.3.1.1 (TR2) plan.core_idea
+--- before
+A Greenberg–Wiles count bounds the length of the tied Selmer module by the balanced local budget plus the size of a dual group of relations at split primes; at the tied primes the local terms are small because a tie makes a local class determined by a single value. The mirror condition is then used at a new Chebotarev prime whose Frobenius approximates any element of the relevant coset, together with the reciprocity relation at that prime and its conjugate. This forces every dual relation to pair conjugation-invariantly with the class having a unit entry, so the isotropy lemma bounds the dual group by the (α − χα′)-torsion of (O/a)^n, which the balance already pays for.
++++ after
+A Greenberg–Wiles count bounds the length of the tied Selmer module by the balanced local budget plus the size of a dual group of relations at split primes; at the tied primes the local terms are small because a tie makes a local class determined by a single value. The mirror condition is then used at a new Chebotarev prime whose Frobenius approximates any element of the relevant coset, together with the reciprocity relation at that prime and its conjugate. Reciprocity needs tame generators for the modulus ℓ^{M+1} that kills the module, which the chosen γ_P need not be: take a fresh tame generator δ at A ([exists_isTameGeneratorFor]); δ^{−c} is one at Ā because c inverts roots of unity; and the tame-inertia lemma ([IsTameGeneratorFor.exists_apply_eq_nsmul]) applied to the paired map g ↦ (x′(g), x′(g^{−c})), which is additive on I_A, gives a single k with x′(γ_P) = k·x′(δ) and x′(γ_P^{−c}) = k·x′(δ^{−c}), so reciprocity is applied at δ and δ^{−c} to multiples of k·x′. This forces every dual relation to pair conjugation-invariantly with the class having a unit entry, so the isotropy lemma bounds the dual group by the (α − χα′)-torsion of (O/a)^n, which the balance already pays for.
+
+==== U0.5.1.3.2.2.2.2.3 (TR2) plan.core_idea
+--- before
+Because ℓ is large compared with all the weights and avoids them, E^a kills the cokernels of every Breuil–Kisin module in sight, so the tested lattices and the Tate duals of the tensor products always have deep enough points at every letter; when there are no small negative jumps the classes of L have such points too, and the walk along cuts, with every letter a cut, makes every cup product a coboundary at no cost. In general a class of L whose constant term at each letter lifts to a sufficiently deep point of the Breuil–Kisin localisation cups to a coboundary in the same way, and the only obstruction to that lifting is a length proportional to the low jumps times a plus the total jumps times the window width, the ℓ-adic price of raising the depth line by line. In this walk every letter is a cut (l = 1): the class side T, with own exponents β = imp(ρ_{−a}, ρ_{2a+η}) and depth ρ_{2a+η}, has back-distance 0, so its point needs no Frobenius step, while the side S of L, with own exponents ω_i = imp(ρ_0, δ_i) and depth δ_i, has back-distance 1, which compares the level-1 entry of δ_i with the third-side exponent χ = imp(ρ_{−a}, ρ_a) transported by one step; T leads at the letter i exactly when ε_i = +1. With l = 1 the standard exponents are std_1(k, u) = 0 for k = 0 and −u for k ≥ 1, and the Frobenius transport φ_1^{[n]} by one step puts the fill value n at step 0 (the inequalities of the walk use fill 0), so from step 2 on every inequality reads −v − 1 < −v and only steps 0 and 1 need a case check against the jump windows.
++++ after
+Part (i) needs no construction of points of L: it is a direct citation of the rank-free cup bound at large weights, a result proved earlier that is used here as a known theorem (Theorem B: if P pairs sides T and S with third side R, ℓ^κE^a kills the cokernels of R, T and S at every letter, ℓ divides no nonzero integer within 6(a+η+W) of 0 or ±b_i, U^T_i lies in the window (η, −ε_i, b_i, W) and U^S_i in (η, ε_i, b_i, W), and either no letter jump of T or S lies in [−a, 0) or the chart is unramified with ℓ ≥ 5, η ≥ 1 and every U^S_i ⊆ [−η, 0], then the scaled cup bound with exponent H holds for all classes whenever H ≥ 3(κ + (48(a+η+W)+4)·d), d the different exponent) applied with κ = 0 at exponent H = 0, which is possible because the chart is unramified (d = 0); the hypothesis of (i) is its last alternative, since the letter jump sets add only 0, and 0 ∉ [−a, 0) while 0 ∈ [−η, 0], its condition on cokernels holds with κ = 0 by the cokernel killers at (s, t) = (0, a), and its gap and window conditions are hypothesis (3) and the windows of the statement; this covers both alternatives of (i) and every sign ε_i at once. The rest of this summary concerns part (ii), which runs the walk with every letter a cut. Because ℓ is large compared with all the weights and avoids them, E^a kills the cokernels of every Breuil–Kisin module in sight, so the tested lattices and the Tate duals of the tensor products always have deep enough points at every letter; when there are no small negative jumps the classes of L have such points too, and the walk along cuts, with every letter a cut, makes every cup product a coboundary at no cost. In general a class of L whose constant term at each letter lifts to a sufficiently deep point of the Breuil–Kisin localisation cups to a coboundary in the same way, and the only obstruction to that lifting is a length proportional to the low jumps times a plus the total jumps times the window width, the ℓ-adic price of raising the depth line by line. In this walk every letter is a cut (l = 1): the class side T, with own exponents β = imp(ρ_{−a}, ρ_{2a+η}) and depth ρ_{2a+η}, has back-distance 0, so its point needs no Frobenius step, while the side S of L, with own exponents ω_i = imp(ρ_0, δ_i) and depth δ_i, has back-distance 1, which compares the level-1 entry of δ_i with the third-side exponent χ = imp(ρ_{−a}, ρ_a) transported by one step; T leads at the letter i exactly when ε_i = +1. With l = 1 the standard exponents are std_1(k, u) = 0 for k = 0 and −u for k ≥ 1, and the Frobenius transport φ_1^{[n]} by one step puts the fill value n at step 0 (the inequalities of the walk use fill 0), so from step 2 on every inequality reads −v − 1 < −v and only steps 0 and 1 need a case check against the jump windows.
+
+==== U0.5.1.3.2.2.2.2.3.1.1 (TR3) plan.core_idea
+--- before
+Raise c towards c' one step (one line u at the factor φ^k E, one unit of depth) at a time, always at the lowest unfinished jump: a deepening operator multiplies by ℓ^{cost} modulo the kernel lattice, and the counting lemma on the graded piece of that line gives a unit combination of any f·mult + 1 elements, so each step loses length at most cost × f·mult, and these losses add up to A·r + B·n. The only extra point is that the counting lemma leaves an error that is merely one more time divisible by E; a free deepening at E across the ℓ-free gap above c_0 makes it divisible by E^{ℓ^k}, and the congruence E^{ℓ^k} ≡ φ^k(E) mod ℓ converts this into the required divisibility by φ^k E, up to ℓ times an element of the kernel lattice.
++++ after
+Raise c towards c' one step (one line u at the factor φ^k E, one unit of depth) at a time, always at the lowest unfinished jump: a deepening operator multiplies by ℓ^{cost} modulo the kernel lattice (each step is run on the lattice of deep elements, not on the deep constants: as D(o) is the projection π(N_o) of the deep elements N_o with exponents −u, [relLength_comap] and antitonicity reduce the step to the length of N_c modulo N_{c⁺} + K_c, K_c the kernel-lattice part with exponents c, and with this target a relation ℓx_j ∈ N_{c⁺} + K_c in [Lift.relLength_le_of_relations] already writes ℓx_j = x′_j + κ_j with κ_j ∈ K_c, which strictness ([Lift.KummerChart.PairingSide.exists_inclKer_eq_of_projTriv_eq_zero]) lifts to Y, so the counting lemma applies to these lifts), and the counting lemma on the graded piece of that line gives a unit combination of any f·mult + 1 elements, so each step loses length at most cost × f·mult, and these losses add up to A·r + B·n. The only extra point is that the counting lemma leaves an error that is merely one more time divisible by E; a free deepening at E across the ℓ-free gap above c_0 makes it divisible by E^{ℓ^k}, and the congruence E^{ℓ^k} ≡ φ^k(E) mod ℓ converts this into the required divisibility by φ^k E, up to ℓ times an element of the kernel lattice.
+
+==== U0.5.2.1.1.1.1.1.1 (TR3) plan.core_idea
+--- before
+Consider the difference of the large-side theta integral (against the standard row datum) and a multiple of the small-side one (against the standard column datum). This difference is equivariant under integral matrices at the tame places, and such an equivariant difference vanishes as soon as all its Fourier coefficients along the parabolic of the added hyperbolic planes vanish (Landherr–Witt reaches every full-rank index, then Freitag's principle applies).
+
+For both theta integrals, these coefficients are integrals of slices of the real data over the stabiliser of the index. At standard indices, integrating in stages from [U(V′ ⊕ W₁)] to [U(W₁)] turns the large-side coefficient into exactly the slice-wise period of the hypothesis, so the two coefficients agree with a constant proportional to l(𝔠). At all other indices both coefficients vanish: by the support condition, or, in the sign case, because a compact torus in the stabiliser acts by a non-trivial character.
++++ after
+Consider the difference of the large-side theta integral (against the standard row datum) and a multiple of the small-side one (against the standard column datum). This difference is equivariant under integral matrices at the tame places, and such an equivariant difference vanishes as soon as all its Fourier coefficients along the parabolic of the added hyperbolic planes vanish (Landherr–Witt reaches every full-rank index, then Freitag's principle applies).
+
+For both theta integrals, these coefficients are integrals of slices of the real data over the stabiliser of the index. At standard indices, integrating in stages from [U(V′ ⊕ W₁)] to [U(W₁)], with the cutoff ϑ(g) = ρ(g_∞)·𝟙(diag(l₁, m₁)·g_f ∈ K_f for some l₁ ∈ U_b(𝔸_f), m₁ ∈ U_n(𝔸_f)) (where ϑ vanishes, Witt's theorem over Ô kills the large-side term; where it does not, the finite part is moved into K_f, which fixes the standard row datum, so the p of hypothesis (4) is used only through its infinite component), turns the large-side coefficient into exactly the slice-wise period of the hypothesis, so the two coefficients agree with the constant c = R·κ·ε·ν_E(a)·l(𝔠) (R the constant of integration in stages, a = det(α·x_{V′}), κ the ratio of the vacuum factors times |a|^{n/2}, ε the frame unit). Indeed, writing the index as q = α·x_{V′}·Y and B = y⁻¹Y, with finite part x = y_f⁻¹Y_f ∈ GL_b(Ô) and infinite determinant z = (det B_w)_w, the Levi character ν_E(det q) = ν_E(a)·ν_E(det y)·ν_E(z)·ν_E(det x) cancels piece by piece: ν_E(a) goes into c, ν_E(det y) = ν(det y)² is the mismatch between the twists νυ^{n/2} and ν⁻¹υ^{n/2} of the two theta functionals, ν_E(z) cancels against hypothesis (4), and ν_E(det x) cancels χ⁻¹(det x)/χ⁻¹(det x̄), while |det y| = |det x| = 1. At all other indices both coefficients vanish: by the support condition, which on the small side is automatic, because every Gram matrix x*·diag(t′)·x is represented by t′ ([gram_map_real]), so the non-standard clause of [thetaTerm_stdDatum_spec] for the pair (X, V′) applies with T = t′, or, in the sign case, because a compact torus in the stabiliser acts by a non-trivial character.
+
+==== U0.5.2.1.1.1.1.1.1 (TR3) plan.proof_outline
+--- before
+Notation: rk X = n + 2b and rk L = n + b, so rk L − rk X/2 = n/2. Since Π_𝔠(n/2) > 0, the required relation C|c|² = Π_𝔠(n/2)·ℓ(𝔠) becomes C|c|² = |l(𝔠)|².
+
+Step 0 (integration in stages; done once, before choosing 𝔠).
+- The block-diagonal embedding U(V′)(𝔸) × U(W₁)(𝔸) → U(L)(𝔸) is a closed embedding, and U(W₁)(E) is discrete.
+- Use the cutoff function (h, g_f) ↦ ρ(h) if some l makes the block sum diag(1,l)·g_f lie in the standard maximal compact subgroup K_f, and 0 otherwise. This cutoff is ≥ 0 and non-zero near 1, because ρ is and K_f is open.
+- Integration in stages for this closed subgroup with this cutoff gives a constant R > 0 such that, for every integrable automorphic integrand F on [U(L)],
+  ∫_{[U(L)]} F = R · ∫_{h} ∫_{l ∈ [U(W₁)]} (cutoff)·F(diag(y,l)·h),
+  integrating first over [U(W₁)].
+- Put a = det(scaling idele · frame of V′) and κ = (vacuum factor of D for L)/(vacuum factor of D for V′) · |a|^{n/2}. Take C = |R·κ|^{−2}.
+- Rapid decay of v and v′ is hypothesis (2).
+
+Step 1 (standard data and the equivariant difference). Fix 𝔠.
+- The data read the tame set S of 𝔠; the small side reads the conjugate set.
+- For the adapted frame of D at S, the standard row datum of any integral ζ equals ε·(standard datum of the frame at ζ), for a unit ε independent of ζ.
+- Apply the equivariance theorem for differences of theta integrals (n is even; v and v′ are rapid) with the constant c = R·κ·ε·ν_E(a)·l(𝔠). It yields a space M of Schwartz–Bruhat functions at the tame places and an equivariant lift 𝒟 on M such that, for every partner pair (Φ, Ψ), Ψ ∈ M and
+  𝒟Ψ = (large-side theta integral of v ⊗ Φ) − c·(small-side theta integral of v′ ⊗ Ψ).
+- The standard row and column data of any integral ζ are partners and Schwartz–Bruhat. So the exchange identity for ζ is equivalent to 𝒟(standard column datum of ζ) = 0.
+- Constant check: C|c|² = |l(𝔠)|², because |ε| = 1 and |ν_E(a)| = 1 (field computation).
+
+Step 2 (reduction to Fourier coefficients).
+- By the vanishing criterion for equivariant lifts (first lemma below), applied with the splittings D and D₁, it suffices to show the following: for every integral z and every rational index c, Levi factor q, point g and t, the centre coefficient along D₁ of 𝒟(standard column datum of z) vanishes.
+- Both theta integrals are automorphic functions (their data are target-bounded), and the centre coefficient is linear. So it suffices to show coeff(large side) = c·coeff(small side) at each such argument.
+
+Step 3 (coefficients as slice integrals).
+- Apply the coefficient formula for standard data (second lemma below) to both sides:
+  - large side: the pair (X, L), datum ε·standard datum, real datum v;
+  - small side: the pair (X, V′), the conjugate reading, the identity-type standard column datum, real datum v′.
+- For the splitting, the rank twist ν⁻¹υ^{⌊rk X/2⌋} factors as ν⁻¹ times υ^{n/2 + b}.
+- On each side the coefficient equals its theta term, and one of two cases holds:
+  (a) The index is standard. That is, there are Y = (radical element)·z′ and k ∈ K_f with Y·k = (Levi part; 0) and q = 1, and the finite part of Y·k is (u;0) with u integral. Then the theta term is an integral, over h and over the stabiliser of the first block (1;0), of stdCol(1)(u·l)·ω_∞(1,h)(slice of the real datum at mat(h,l)⁻¹·Y).
+  (b) The index is non-standard. Then there is a rational b×b matrix d such that every x with x·d ≠ 0 has (x;0)*·J_{t′}·(x;0) = diag(t′). Moreover, the theta term vanishes for every sign T such that the real slices are supported on points whose Gram matrix is represented by T (with T = −1 if t′ = −1).
+
+Step 4 (non-standard indices).
+- Small side: its slices are trivially supported where the Gram matrix is represented by t′. Indeed, at each place x* diag(t′) x is c* diag(t′) c with c = x. Apply (b) with T = t′ (T = −1 when t′ = −1 is then automatic): the coefficient is 0.
+- Large side, first alternative of hypothesis (5): apply (b) with T = t′; the coefficient is 0.
+- Large side, second alternative (t′ = −1, s has a positive sign, 2·#neg(s) ≤ n):
+  - Positivity of the weight μ_w of 𝔠 at every infinite place w gives 2·#neg(s) < n + 2μ_w for all w.
+  - The negative-index lemma (third lemma below) takes exactly the output of (b): the matrix d with its property and the conditional vanishing. Under these sign and weight conditions it concludes that the theta term vanishes, with no support assumption on v.
+  - So the coefficient is 0.
+- Hence at every non-standard index both coefficients vanish.
+
+Step 5 (standard indices).
+- Small side: the stabiliser is trivial, and the quotient measure for the trivial subgroup is Haar measure. So the coefficient is directly the integral over h of the small-side slice.
+- Large side, rewriting: express the coefficient as an integral over the stabiliser of the radical element. This stabiliser is U(W₁) embedded as diag(1,·) in U(L), i.e. the matrices of U(L) whose first block of columns is that of the identity. Rewrite via Step 0 as R times the integral of the cutoff times the inner integral over [U(W₁)].
+- Where the cutoff vanishes (no l puts diag(1,l)·g_f into K_f): Witt's theorem over Ô, applied to the orthonormal integral matrix built from u, shows that the standard column datum vanishes. So the term is 0.
+- Where the cutoff equals ρ(h):
+  - Use the pair (p, l) supplied by hypothesis (4) for h. The Weil action of the integral element fixes the standard row datum.
+  - Set B = y⁻¹·Y and x = y_f⁻¹·(finite part of Y). Then det B decomposes as (infinite part)·(finite part of det x), with det x a unit at all finite places.
+  - The named finite data become scalar multiples of φ_𝔠: ε·χ⁻¹(det x) on the large side and χ⁻¹(det x̄) on the small side. This uses the box product of named vectors and the fact that the vacuum is fixed by the level projection.
+  - Hypothesis (4), applied to B and z = (det B_v)_v, turns the inner integral into ρ(h)·l(𝔠)/(ν_E(z)|z|^{n/2}) times the small-side slice functional.
+- Combine the remaining factors:
+  - χ(det x)/χ(det x̄) is ν_E(det x) at the tame places;
+  - ν_E evaluated on norm-one determinants is ν;
+  - |det x| is the product of its infinite absolute values, since det x is a unit at the finite places;
+  - ideles of norm one have absolute value 1;
+  - the vacuum factors and |a|^{n/2} give κ.
+- Altogether, by a field identity, the large-side coefficient is R·κ·ε·ν_E(a)·l(𝔠) = c times the small-side one.
+
+This proves the requirement of Step 2. Hence 𝒟(standard column datum of z) = 0 for all integral z, and the standard exchange follows.
++++ after
+Notation: rk X = n + 2b and rk L = n + b, so rk L − rk X/2 = n/2. Since Π_𝔠(n/2) > 0, the required relation C|c|² = Π_𝔠(n/2)·ℓ(𝔠) becomes C|c|² = |l(𝔠)|².
+
+Step 0 (integration in stages; done once, before choosing 𝔠).
+- The block-diagonal embedding U(V′)(𝔸) × U(W₁)(𝔸) → U(L)(𝔸) is a closed embedding, and U(W₁)(E) is discrete.
+- Use the cutoff function (h, g_f) ↦ ρ(h) if some l₁ ∈ U_b(𝔸_f) and m₁ ∈ U_n(𝔸_f) make diag(l₁, m₁)·g_f lie in the standard maximal compact subgroup K_f, and 0 otherwise. This cutoff is ≥ 0 and non-zero near 1, because ρ is and K_f is open.
+- Integration in stages for this closed subgroup with this cutoff gives a constant R > 0 such that, for every integrable automorphic integrand F on [U(L)],
+  ∫_{[U(L)]} F = R · ∫_{h} ∫_{l ∈ [U(W₁)]} (cutoff)·F(diag(y,l)·h),
+  integrating first over [U(W₁)].
+- Put a = det(scaling idele · frame of V′) and κ = (vacuum factor of D for L)/(vacuum factor of D for V′) · |a|^{n/2}. Take C = |R·κ|^{−2}.
+- Rapid decay of v and v′ is hypothesis (2).
+
+Step 1 (standard data and the equivariant difference). Fix 𝔠.
+- The data read the tame set S of 𝔠; the small side reads the conjugate set.
+- For the adapted frame of D at S, the standard row datum of any integral ζ equals ε·(standard datum of the frame at ζ), for a unit ε independent of ζ.
+- Apply the equivariance theorem for differences of theta integrals (n is even; v and v′ are rapid) with the constant c = R·κ·ε·ν_E(a)·l(𝔠). It yields a space M of Schwartz–Bruhat functions at the tame places and an equivariant lift 𝒟 on M such that, for every partner pair (Φ, Ψ), Ψ ∈ M and
+  𝒟Ψ = (large-side theta integral of v ⊗ Φ) − c·(small-side theta integral of v′ ⊗ Ψ).
+- The standard row and column data of any integral ζ are partners and Schwartz–Bruhat. So the exchange identity for ζ is equivalent to 𝒟(standard column datum of ζ) = 0.
+- Constant check: C|c|² = |l(𝔠)|², because |ε| = 1 and |ν_E(a)| = 1 (field computation).
+
+Step 2 (reduction to Fourier coefficients).
+- By the vanishing criterion for equivariant lifts (first lemma below), applied with the splittings D and D₁, it suffices to show the following: for every integral z and every rational index c, Levi factor q, point g and t, the centre coefficient along D₁ of 𝒟(standard column datum of z) vanishes.
+- Both theta integrals are automorphic functions (their data are target-bounded), and the centre coefficient is linear. So it suffices to show coeff(large side) = c·coeff(small side) at each such argument.
+
+Step 3 (coefficients as slice integrals).
+- Apply the coefficient formula for standard data (second lemma below) to both sides:
+  - large side: the pair (X, L), datum ε·standard datum, real datum v;
+  - small side: the pair (X, V′), the conjugate reading, the identity-type standard column datum, real datum v′.
+- For the splitting, the rank twist ν⁻¹υ^{⌊rk X/2⌋} factors as ν⁻¹ times υ^{n/2 + b}.
+- On each side the coefficient equals its theta term, and one of two cases holds:
+  (a) The index is standard. That is, there are Y = (radical element)·z′ and k ∈ K_f with Y·k = (Levi part; 0) and q = 1, and the finite part of Y·k is (u;0) with u integral. Then the theta term is an integral, over h and over the stabiliser of the first block (1;0), of stdCol(1)(u·l)·ω_∞(1,h)(slice of the real datum at mat(h,l)⁻¹·Y).
+  (b) The index is non-standard. Then there is a rational b×b matrix d such that every x with x·d ≠ 0 has (x;0)*·J_{t′}·(x;0) = diag(t′). Moreover, the theta term vanishes for every sign T such that the real slices are supported on points whose Gram matrix is represented by T (with T = −1 if t′ = −1).
+
+Step 4 (non-standard indices).
+- Small side: its slices are trivially supported where the Gram matrix is represented by t′. Indeed, at each place x* diag(t′) x is c* diag(t′) c with c = x. Apply (b) with T = t′ (T = −1 when t′ = −1 is then automatic): the coefficient is 0.
+- Large side, first alternative of hypothesis (5): apply (b) with T = t′; the coefficient is 0.
+- Large side, second alternative (t′ = −1, s has a positive sign, 2·#neg(s) ≤ n):
+  - Positivity of the weight μ_w of 𝔠 at every infinite place w gives 2·#neg(s) < n + 2μ_w for all w.
+  - The negative-index lemma (third lemma below) takes exactly the output of (b): the matrix d with its property and the conditional vanishing. Under these sign and weight conditions it concludes that the theta term vanishes, with no support assumption on v.
+  - So the coefficient is 0.
+- Hence at every non-standard index both coefficients vanish.
+
+Step 5 (standard indices).
+- Small side: the stabiliser is trivial, and the quotient measure for the trivial subgroup is Haar measure. So the coefficient is directly the integral over h of the small-side slice.
+- Large side, rewriting: express the coefficient as an integral over the stabiliser of the radical element. This stabiliser is U(W₁) embedded as diag(1,·) in U(L), i.e. the matrices of U(L) whose first block of columns is that of the identity. Rewrite via Step 0 as R times the integral of the cutoff times the inner integral over [U(W₁)].
+- Where the cutoff vanishes (no l₁, m₁ put diag(l₁, m₁)·g_f into K_f): Witt's theorem over Ô, applied to the orthonormal integral matrix built from u, shows that the standard column datum vanishes. So the term is 0.
+- Where the cutoff equals ρ(h):
+  - Use the pair (p, l) supplied by hypothesis (4) for h. The Weil action of the integral element fixes the standard row datum.
+  - Set B = y⁻¹·Y and x = y_f⁻¹·(finite part of Y). Then det B decomposes as (infinite part)·(finite part of det x), with det x a unit at all finite places.
+  - The named finite data become scalar multiples of φ_𝔠: ε·χ⁻¹(det x) on the large side and χ⁻¹(det x̄) on the small side. This uses the box product of named vectors and the fact that the vacuum is fixed by the level projection.
+  - Hypothesis (4), applied to B and z = (det B_v)_v, turns the inner integral into ρ(h)·l(𝔠)/(ν_E(z)|z|^{n/2}) times the small-side slice functional.
+- Combine the remaining factors:
+  - χ(det x)/χ(det x̄) is ν_E(det x) at the tame places;
+  - for a norm-one determinant u, ν_E(u) = ν(u/ū) = ν(u)²;
+  - |det x| is the product of its infinite absolute values, since det x is a unit at the finite places;
+  - ideles of norm one have absolute value 1;
+  - the vacuum factors and |a|^{n/2} give κ.
+- Altogether, by a field identity, the large-side coefficient is R·κ·ε·ν_E(a)·l(𝔠) = c times the small-side one.
+
+This proves the requirement of Step 2. Hence 𝒟(standard column datum of z) = 0 for all integral z, and the standard exchange follows.

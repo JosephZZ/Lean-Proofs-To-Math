@@ -1,0 +1,24 @@
+{
+ "fixes": [
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1.1 (exists_stdExchange_top): section variable [WeilData E]; Weil data require a primitive 5040th root of unity",
+   "old": "Let E be a CM field with its fixed CM type and Weil data. Let X be a hermitian space over E with an adapted splitting D",
+   "new": "Let E be a CM field with its fixed CM type and Weil data (so E contains a primitive 5040th root of unity). Let X be a hermitian space over E with an adapted splitting D"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.3.1 (exists_relLength_deepConstants_le): Lean has no hypothesis W ≤ 2a + η (section hypotheses hk hp ha hb hs hU hn hr only)",
+   "old": "(H3) narrow far window: W ≤ 2a + η;\n",
+   "new": ""
+  },
+  {
+   "unit_of_origin": "U0.3.1.3 (Data.exists_isAdmissibleComb_unfolding): Lean l : k ≤ 2ϱ+2 = m (seesaw applies it at k = m); string length 2ϱ+1−k truncated (0 at k = m)",
+   "old": "Let k ≤ m − 1 = 2ϱ + 1. For fixed admissible data D",
+   "new": "Let k ≤ m = 2ϱ + 2. For fixed admissible data D"
+  },
+  {
+   "unit_of_origin": "U0.3.1.3 (Data.exists_isAdmissibleComb_unfolding): string length 2ϱ+1−k in ℕ, empty when k = m",
+   "old": "as a space X plus a string of length m − 1 − k, and",
+   "new": "as a space X plus a string of length max(m − 1 − k, 0) (empty when k = m), and"
+  }
+ ]
+}

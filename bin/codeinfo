@@ -1,0 +1,15 @@
+#!/bin/bash
+# Print the code identity of the checkout this script lives in, for run logs (PROCESS_RULES rule 3):
+#   code=<commit> repro=yes|no dirty=<files changed under py prompts schemas tools lean_stage bin run_*.sh> checkout=<dir>
+# With --require: exit 1 (message on stderr) unless the commit is in the source branch and the tree is clean.
+. "$(dirname "${BASH_SOURCE[0]}")/config.sh"
+cd "$CODE"
+sha=$(git rev-parse --short=7 HEAD)
+br=${RH_SOURCE_BRANCH:-repro}
+if git merge-base --is-ancestor HEAD "$br" 2>/dev/null; then inrepro=yes; else inrepro=no; fi
+dirty=$(git status --porcelain --untracked-files=no -- py prompts schemas tools lean_stage/*.py lean_stage/*.sh bin 'run_*.sh' config.env targets | wc -l)
+echo "code=$sha $br=$inrepro dirty=$dirty checkout=$CODE"
+if [ "$1" = --require ] && { [ $inrepro != yes ] || [ $dirty != 0 ]; }; then
+  echo "REFUSED: code $sha is not in branch $br or the checkout is dirty ($dirty); commit and merge first (PROCESS_RULES rule 2)" >&2
+  exit 1
+fi

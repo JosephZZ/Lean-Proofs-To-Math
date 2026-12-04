@@ -1,0 +1,24 @@
+diff --git a/REPL/JSON.lean b/REPL/JSON.lean
+index aaeec55..90e2350 100644
+--- a/REPL/JSON.lean
++++ b/REPL/JSON.lean
+@@ -60,6 +60,7 @@ structure Message where
+   endPos : Option Pos
+   severity : Severity
+   data : String
++  kind : String := ""
+ deriving ToJson, FromJson
+ 
+ /-- Construct the JSON representation of a Lean message. -/
+@@ -70,7 +71,8 @@ def Message.of (m : Lean.Message) : IO Message := do pure <|
+     | .information => .info
+     | .warning => .warning
+     | .error => .error,
+-    data := (← m.data.toString).trimAscii.toString }
++    data := (← m.data.toString).trimAscii.toString,
++    kind := toString m.kind }
+ 
+ /-- A Lean `sorry`. -/
+ structure Sorry where
+# Applied to leanprover-community/repl tag v4.35.0 (58bdde1): adds the message `kind` (e.g. "trace")
+# so py/lean_repl.py can return `lean --json`-shaped messages. Build: lake build repl.

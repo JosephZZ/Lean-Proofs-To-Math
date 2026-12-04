@@ -1,0 +1,14 @@
+{
+ "fixes": [
+  {
+   "unit_of_origin": "exchange_of_partners: Lean V : Space E r t, no positivity (used with rank 0 in exists_equalRankThetaRatio_value)",
+   "old": "V a hermitian space of positive rank r with signs t",
+   "new": "V a hermitian space of rank r ≥ 0 (possibly zero) with signs t"
+  },
+  {
+   "unit_of_origin": "IsEquivariantLift.apply_stdColDatum_eq_zero: Lean D : X.Splitting W₁ b, D₁ : W₁.Splitting W Unit, both adapted; h₀ = two-case centre-coefficient test along D at the frame datum",
+   "old": "let D and D₁ be splittings of X into a space V and b hyperbolic planes, with D₁ adapted, and let V′ be a space of rank b. Suppose that, for every rational splitting index c, every integral matrix z, every Levi factor q, every point g and every t, the centre coefficient along D₁ of 𝒟(standard column datum of z for χ) at (c, q, g, t) is zero.",
+   "new": "let D be an adapted splitting of X into W₁ and b hyperbolic planes, D₁ an adapted splitting of W₁ into W and one hyperbolic plane, and V′ a space of rank b with signs t′. Let Ψ₀ be the standard column datum of the frame of D, and assume Ψ₀ ∈ M. Suppose the ȷT-centre coefficient of 𝒟Ψ₀ along D vanishes at n(c, z)·m(q, g) whenever (i) T = J_{V′} and q = αx_{V′}Y with Y_f·k unitary for some k ∈ GL_b(Ô), or (ii) T is invertible and not represented by t′."
+  }
+ ]
+}

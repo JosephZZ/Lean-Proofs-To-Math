@@ -1,0 +1,516 @@
+{
+ "Data.IsGoodDatum.gaugeLe_markOperator_pow": {
+  "english": "Let p be a prime, ι : ℂ → ℂ_p an embedding, and Λ a marked set of primes of E above p (so p < x₁, p does not split in K, every l ∈ Λ is induced by a top, Λ contains no conjugate of its elements, and Λ is non-empty only if p is served). Let ϑ be a twist whose modulus has norm prime to p and let Ψ be a good chain datum for ϑ. Let 𝔯 be the Hecke depth (least natural number with m ≤ p^𝔯), δ_p = 𝔯·f·(n_m + 𝔯), and let Y be the product, in any order, of the scaled Hecke operators Y_l = p^{A_l}·T_{l,𝔯} for l ∈ Λ. Then for every integral source form v, the composite lift B^Ψ_ϑ(Y^m v) on Y_m has ι-gauge at most p^c at every point, where c = Σ_{j=0}^{m−1} (#Λ·δ_p + loss(Λ, j)) and loss(Λ, j) = 𝔯·Σ_{σ ∈ ev(Λ)} lowColumns(j, σ) − J_p(j, ev(Λ)) is the loss of the j-th lift (J_p the jet exponent, ev(Λ) the places inducing a prime of Λ).",
+  "corrected": "Let p be a prime, ι : ℂ → ℂ_p an embedding, and Λ a marked set of primes of E above p (so p < x₁, p does not split in K, every l ∈ Λ is induced by a top, Λ contains no conjugate of its elements, and Λ is non-empty only if p is served). Let ϑ be a twist whose modulus has norm prime to p and let Ψ be a good chain datum for ϑ. Let 𝔯 be the Hecke depth (least natural number with m ≤ p^𝔯), δ_p = 𝔯·f·(n_m + 𝔯), and let Y be the product, in any order, of the scaled Hecke operators Y_l = p^{A_l}·T_{l,𝔯} for l ∈ Λ. Then for every integral source form v, the composite lift B^Ψ_ϑ(Y^m v) on Y_m has ι-gauge at most p^c at every point, where c = Σ_{j=0}^{m−1} (#Λ·δ_p + loss(Λ, j)) and loss(Λ, j) = 𝔯·Σ_{σ ∈ ev(Λ)} lowColumns(j, σ) − J_p(j, ev(Λ)) is the loss of the j-th lift (J_p the jet exponent, ev(Λ) the places inducing a prime of Λ).",
+  "verdict": "match",
+  "confirmed": []
+ },
+ "Data.Pair.exists_isIntegralMeasure": {
+  "english": "Let p = (z, ν) be a ramified pair. There are a complex-valued function F on tame characters, a subset K ⊆ {0, 1} and an integer m ≥ 0 such that: (1) F(1) ≠ 0; (2) for every tame character ϑ of modulus Q there are finitely many points u_a of U(1)(𝔸) and coefficients c_a, integral at every prime not dividing N(Q), with F(ϑ') = Σ_a c_a·ϑ'(u_a) for every tame character ϑ' of modulus Q; (3) if ϑ' has the same infinity type and the same tame parts as ϑ at the places of Q, and modulus Q ∪ {v} with v ∉ Q, then F(ϑ') = F(ϑ)·∏_{k∈K} ∏_{ε=±1} (1 − y_v^ε / q_v^{z−k}), where y_v is the value at a uniformiser of v of the base change of νϑ and q_v = Nv; (4) for every twist ϑ of modulus Q, F(ϑ) = F(1)·N(Q)^m·ρ_p(ϑ)^{m+1}, ρ_p(ϑ) the ratio of the twisted to the untwisted L-value of p.",
+  "corrected": "Let p = (z, ν) be a ramified pair. There are a complex-valued function F on tame characters, a subset K ⊆ {0, 1} and an integer m ≥ 0 such that: (1) F(1) ≠ 0; (2) for every tame character ϑ of modulus Q there are finitely many points u_a of U(1)(𝔸) and coefficients c_a, integral at every prime not dividing N(Q), with F(ϑ') = Σ_a c_a·ϑ'(u_a) for every tame character ϑ' of modulus Q; (3) if ϑ' has the same underlying automorphic character and the same full tame part as ϑ, and modulus Q ∪ {v} with v ∉ Q, then F(ϑ') = F(ϑ)·∏_{k∈K} ∏_{ε=±1} (1 − y_v^ε / q_v^{z−k}), where y_v is the value at a uniformiser of v of the base change of νϑ and q_v = Nv; (4) for every twist ϑ of modulus Q, F(ϑ) = F(1)·N(Q)^m·ρ_p(ϑ)^{m+1}, ρ_p(ϑ) the ratio of the twisted to the untwisted L-value of p.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "Clause (3) requires equality of the full automorphic characters and of the tame parts at every finite place.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "Data.TameChar fixes both infinity types at zero. The English conditions allow a nontrivial tame part for ϑ' at the added place v. Lean requires ϑ'.ψ v = ϑ.ψ v = 1 and equality of the underlying automorphic characters.",
+    "fix_old": "the same infinity type and the same tame parts as ϑ at the places of Q",
+    "fix_new": "the same underlying automorphic character and the same full tame part as ϑ"
+   }
+  ]
+ },
+ "Data.exists_isAdmissibleComb_reducedVacuum": {
+  "english": "There is a complex number C such that for every twist ϑ (q = ∏_{w∈Q} Nw) and every tuple y whose entries lie in the local levels at the places not dividing q, the pure tensor over i ≤ ϱ of the evaluated data of pair i at y is Σ_t r(t)·C·V(t), t running over the admissible translations for q, V(t) the reduced vacuum of t, with B_cut^{2m}·r(t) integral away from q and, if Q is empty, Σ|r(t)| ≤ 1.",
+  "corrected": "There is a complex number C such that for every twist ϑ (q = ∏_{w∈Q} Nw) and every tuple y whose entries lie in the local levels at the places not dividing q, the pure tensor over i ≤ ϱ of the evaluated data of pair i at y is Σ_t r(t)·C·V(t), t running over the admissible translations for q, V(t) the reduced vacuum of t, with B_cut^{2m}·r(t) integral away from q and, if Q is empty, Σ|r(t)| ≤ 1.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "When Q is empty, the English gives only the identity-automorphism case of Lean’s coefficient bound.",
+    "status": "confirmed",
+    "severity": "C_special_case",
+    "reason": "The declaration passes Q = ∅ and bound 1 to IsAdmissibleComb, whose IsAdmissibleCoeffs.size_le quantifies over every field automorphism of ℂ. Integrality does not make the identity case equivalent: the algebraic integer 1 − √2 has modulus below 1 and a conjugate with modulus above 1.",
+    "fix_old": "Σ|r(t)| ≤ 1",
+    "fix_new": "Σ_t |σ(r(t))| ≤ 1 for every field automorphism σ of ℂ"
+   }
+  ]
+ },
+ "Data.exists_mul_endPeriod_mem_embValRing": {
+  "english": "There is an integer N with 0 < N ≤ exp(x⁹⁹b²) such that for every m-fold twist ϑ, every n, every grid datum Λ for ϑ that is tidy of order n on the last path m, every pair y of forms at the nodes (0, m) of the two grids fixed by the end levels, every prime p prime to the product of the norms of the places of Q(ϑ) and every embedding ℂ → ℂ_p: if both algebraic forms attached to y have gauge at most 1 at every point, then N·E(Λ; y) is integral in ℂ_p.",
+  "corrected": "There is an integer N with 0 < N ≤ exp(x⁹⁹b²) such that for every m-fold twist ϑ, every n, every grid datum Λ for ϑ that is tidy of order n on the last path m, every pair y of forms at the nodes (0, m) of the two grids fixed by the end levels, every prime p prime to the product of the norms of the places of Q(ϑ) and every embedding ℂ → ℂ_p: if both algebraic forms attached to y have gauge at most 1 at every point, then N·E(Λ; y) is integral in ℂ_p.",
+  "verdict": "mismatch",
+  "confirmed": []
+ },
+ "Data.finrank_rows_le_mass": {
+  "english": "For admissible data D, D_r ≤ |𝖦|·deg·mass_r. Here D_r is the complex dimension of the space of target forms, and 𝖦 = ∏_w GL_r(𝔽_w) over the chosen places. deg is the product over the relevant real places of the local degrees of the Bessel systems of the filling data, which are the formal degrees of the discrete series at the target parameter. mass_r is the mass of the genus of the standard unimodular hermitian lattice O_E^r over E.",
+  "corrected": "For admissible data D, D_r ≤ |𝖦|·deg·mass_r. Here D_r is the complex dimension of the space of target forms, and 𝖦 = ∏_w GL_r(𝔽_w) over the chosen places. deg is the product over the relevant real places of the local degrees of the Bessel systems of the filling data, which are the formal degrees of the discrete series at the target parameter. mass_r is the mass of the genus of the standard unimodular hermitian lattice O_E^r over E.",
+  "verdict": "mismatch",
+  "confirmed": []
+ },
+ "Data.finrank_rows_ne_zero": {
+  "english": "For admissible data, the complex vector space of target forms (good forms on U(Y₀) with the target parameter at infinity and principal level at the chosen places) has nonzero finite dimension.",
+  "corrected": "For admissible data, the complex vector space of target forms (good forms on U(Y₀) with the target parameter at infinity and principal level at the chosen places) has nonzero finite dimension.",
+  "verdict": "match",
+  "confirmed": []
+ },
+ "Data.gaugeLe_Bmu_at_N": {
+  "english": "Fix admissible data and an embedding ι_N : ℂ → ℂ_N. Let F be the Fourier operator at the non-induced split places above N, attached to the non-induced representation of stage 0. Let ϑ be any twist and Ψ a good chain datum for ϑ. Let φ be a ramified source form such that F^{ϱ+1}φ is a source form integral at the diagonal point d_N, i.e. all values of F^{ϱ+1}φ at points g·d_N have ι_N-gauge at most 1. Then every value of B^Ψ_ϑ(φ) has ι_N-gauge at most N^{3mfb}, where m is the number of lifts, f the number of infinite places of E and b the weight at the b-places.",
+  "corrected": "Fix admissible data and an embedding ι_N : ℂ → ℂ_N. Let F be the Fourier operator at the non-induced split places above N, attached to the non-induced representation of stage 0. Let ϑ be any twist and Ψ a good chain datum for ϑ. Let φ be a ramified source form such that F^{ϱ+1}φ is a source form integral at the diagonal point d_N, i.e. for every finite adelic unitary point g on X₀, the value (F^{ϱ+1}φ)(g) has ι_N-gauge at most 1 when measured at g·d_N. Then every value of B^Ψ_ϑ(φ) has ι_N-gauge at most N^{3mfb}, where m is the number of lifts, f the number of infinite places of E and b the real scale exp(logB) from the admissible data.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "The diagonal shift applies to the point used to measure the gauge.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "`integralFormsAt` imposes `GaugeLe d_N 1`, and `GaugeLe` in `ClassReps.lean` measures the gauge of the value at g using the point g·d_N.",
+    "fix_old": "all values of F^{ϱ+1}φ at points g·d_N have ι_N-gauge at most 1",
+    "fix_new": "for every finite adelic unitary point g on X₀, the value (F^{ϱ+1}φ)(g) has ι_N-gauge at most 1 when measured at g·d_N"
+   },
+   {
+    "what": "The exponent uses the real scale b from the admissible data.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "The exponent uses `D.b`, which `AdmissibleData.lean` defines as `D.logB.exp`, and the place weights are defined separately by `Data.w`.",
+    "fix_old": "b the weight at the b-places",
+    "fix_new": "b the real scale exp(logB) from the admissible data"
+   }
+  ]
+ },
+ "Data.heightLe_norm_trivialLift_sq": {
+  "english": "Let p = (ν, z) be a critical pair of rank one for some 1 ≤ j ≤ m, and let Ξ_1 be the theta lift of the trivial character from the definite U(1) to the definite U(2z) attached to ν (at the standard scale). Then the constant family ι ↦ ‖Ξ_1‖² has height at most B₀ − Σ_τ st(w₀(τ)), the sum over the infinite places τ, where w₀(τ) is the base weight at τ and st(n) = log n! − n·log(Ω/g₀g₁) is the jet size.",
+  "corrected": "Let p = (ν, z) be a critical pair of rank one for some 1 ≤ j ≤ m, and let Ξ_1 be the theta lift of the trivial character from the definite U(1) to the definite U(2z) attached to ν (with jets taken at scale π̄·per and the resulting lift multiplied by the vacuum factor κ₀^{2z}). Then the constant family ι ↦ ‖Ξ_1‖² has height at most B₀ − Σ_τ st(w₀(τ)), the sum over the infinite places τ, where w₀(τ) is the base weight at τ and st(n) = log n! − n·log(Ω/g₀g₁) is the jet size.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "Lean uses the jet scale π̄·per and includes the vacuum factor κ₀^{2z}.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "The lemma uses Data.Pair.trivialLift at the trivial twist, and its definition multiplies the scale-one lift by κ₀^{2z}(π̄·per)^{Σ_τ(c(τ)−z)}, with the exponent 2z supplied by HasLiftRank.",
+    "fix_old": "(at the standard scale)",
+    "fix_new": "(with jets taken at scale π̄·per and the resulting lift multiplied by the vacuum factor κ₀^{2z})"
+   }
+  ]
+ },
+ "Data.heightLe_volume_rows": {
+  "english": "Let y_1, …, y_n be linearly independent target forms with n ≥ (1 − 4/b²)·D_r, of index at most δ, whose untwisted lifts Θ_1(y) have squared covolume at most e^V at every automorphism σ of ℂ. Then for every regular family θ of m-fold twists the family ι ↦ Z(θ_ι)/Z(1) has height at most V + 2δ + b·D_r, where Z(ϑ) = det(u*u) for u the chain of lifts Θ_ϑ restricted to the target forms.",
+  "corrected": "Let y_1, …, y_n be linearly independent target forms with n ≥ (1 − 4/b²)·D_r, of index at most δ, whose untwisted lifts Θ_1(y) have squared covolume at most e^V at every automorphism σ of ℂ. Then for every regular family θ of m-fold twists the family ι ↦ Z(θ_ι)/Z(1) has height at most V + 2δ + b·D_r, where Z(ϑ) = det(u*u) for u the chain of lifts Θ_ϑ restricted to the target forms.",
+  "verdict": "match",
+  "confirmed": []
+ },
+ "Data.unfoldStage_even": {
+  "english": "Let D be admissible data with m = 2ϱ + 2 lifts, and let i be an integer with 0 ≤ i ≤ ϱ. Let Y be a grading of the space Y_{2i+2} as a definite hermitian space X plus a string of length s. Let R be an arrow pair Y_{2i} → Y_{2i+1} → Y, with q hyperbolic planes, built on the fixed gradings of Y_{2i} and Y_{2i+1}, and let ι : U(X)(𝔸) → U(X_{2i+2})(𝔸) be its embedding of definite groups. Assume that the finite evaluation of R equals the fixed finite evaluation of the i-th pair of arrows. Fix the real points ξ = (ξ_k) used in the unfolding and a real point x of U(Y_{2i+2}). Then there is a linear functional t on the space of the weight-κ representation of U(X_{2i+2})(ℝ) with the following property. Take any twist ϑ, any source form φ on X₀, any family y = (y_0, …, y_{2i+2}) of finite adelic points with y_0 in the principal congruence subgroup of level 1 at the chosen places, and any g ∈ U(X)(𝔸). Then the unfolded function of stage 2i + 2, built from ϑ, φ, ξ and y and taken for the grading Y, satisfies\nP_{2i+2}( incl_X(g) · (x, y_{2i+2}) ) = t( (ιg)_∞^{-1} · (Θ_{i+1} φ)((ιg)_f) ).\nHere Θ_{i+1} : forms on X₀ → forms on X_{2i+2} is the chain of i + 1 paired theta lifts, whose j-th lift uses the theta kernel twisted by ϑ and whose j-th pair carries the evaluated datum of pair j at y (j = 0, …, i). The functional t does not depend on ϑ, φ, y or g.",
+  "corrected": "Let D be admissible data with m = 2ϱ + 2 lifts, and let i be an integer with 0 ≤ i ≤ ϱ. Let Y be a grading of the space Y_{2i+2} as a definite hermitian space X plus a string of length s. Let R be an arrow pair Y_{2i} → Y_{2i+1} → Y, with q hyperbolic planes, built on the fixed gradings of Y_{2i} and Y_{2i+1}, and let ι : U(X)(𝔸) → U(X_{2i+2})(𝔸) be its embedding of definite groups. Assume that the finite evaluation of R equals the fixed finite evaluation of the i-th pair of arrows. Fix the real points ξ = (ξ_k) used in the unfolding and a real point x of U(Y_{2i+2}). Then there is a linear functional t on the space of the weight-κ representation of U(X_{2i+2})(ℝ) with the following property. Take any twist ϑ, any source form φ on X₀, any family y = (y_0, …, y_{2i+2}) of finite adelic points with y_0 in the principal congruence subgroup of level 1 at the chosen places, and any g ∈ U(X)(𝔸). Then the unfolded function of stage 2i + 2, built from ϑ, φ, ξ and y and taken for the grading Y, satisfies\nP_{2i+2}( incl_X(g) · (x, y_{2i+2}) ) = t( (ιg)_∞^{-1} · (Θ_{i+1} φ)((ιg)_f) ).\nHere Θ_{i+1} : forms on X₀ → forms on X_{2i+2} is the chain of i + 1 paired theta lifts, whose ℓ-th individual lift (ℓ = 1, …, 2i + 2) uses the theta kernel twisted by ϑ^ℓ and whose j-th pair carries the evaluated datum of pair j at y (j = 0, …, i). The functional t does not depend on ϑ, φ, y or g.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "Individual lift ℓ uses the twist ϑ^ℓ, so pair j uses the powers 2j + 1 and 2j + 2.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "`chain₂` composes the pairs of kernels at indices 2j and 2j + 1, and `Data.liftKernel` at index k uses `Data.chainChar ϑ (k + 1)`, which applies the twist ϑ^(k + 1).",
+    "fix_old": "whose j-th lift uses the theta kernel twisted by ϑ",
+    "fix_new": "whose ℓ-th individual lift (ℓ = 1, …, 2i + 2) uses the theta kernel twisted by ϑ^ℓ"
+   }
+  ]
+ },
+ "Filling.IsFillingLevel.exists_finite_sieveSystem": {
+  "english": "Let E be a CM field with a CM type and Weil data. Let S be an admissible filling datum over E of shape (ϱ, κ), with k = |κ|, n = ϱ + 1, scale b, g = q₀q₁, and f the number of infinite places of E. Let T be a finite set of finite places of E that is stable under complex conjugation. Write A = ∏_{w∈T} E_w, R ⊂ A for the product of the local rings of integers, and ψ for the character x ↦ ψ_f(−x/ϖ) of A, where elements of A are extended by zero off T. Let F be a filling level on T, that is, a standard level on A of modulus g whose place carries the character ψ. Write K for its integral unitary group, K(g) for its principal congruence subgroup and M for its Haar measure. Let Σ be a set of chosen places above q₀, and let d assign to each w ∈ Σ a side and a nonzero coordinate vector over the residue field k_w. Assume that 1/g is integral at every finite place outside T.\nThen there is a group Z with K(g) ≤ Z ≤ K with the following two properties.\n(i) Let k be an element of the integral lattice stabiliser whose reduction lies in the fixing set of (Σ, d). Then the T-component of k lies in Z.\n(ii) Let L be a compact open additive subgroup of A. Let W_Z be the Bessel vector of Z, μ(Z) the mass ratio of Z, 𝓘_j (j ≤ ϱ) the floor forms and 𝒯_L the top kernel. On pairs (p, q) of sequences of units of A, put\n- J_j(p, q) = 𝓘_j(p, q; W_Z, 1)/μ(Z) for j ≤ ϱ, and\n- J_{ϱ+1}(p, q) = 𝒯_L(p, q)/(vol(L)·μ(Z)).\nUse the unit map u(c) = c if c is a unit and u(c) = 1 otherwise, and the frequency map ι(x) = g⁻¹x⁻¹. Put E₀ = (1 + b⁻⁶)/b^{6k|Σ|}. Let Λ_i(p) = ∏_{l<i} [R : p_0⋯p_l R]^{n⁶/2}, taken to be 0 as soon as some p_0⋯p_l is not in R. Let β(ξ) = [R : ξR]^{(k−n⁷)/2}·den(ξ)^{−6}·b^{n⁹f}, where den(ξ) = [R : R ∩ ξ⁻¹R].\nThen these forms make up a sieve system:\n(1) ψ(0) = 1.\n(2) Let i ≤ ϱ, let p, q be sequences of units and let ξ ∈ A. The function c ↦ ψ(ξc)·J_{i+1}(p[i ← u(c)], q[i ← u(c)]) is integrable on A. If ξ = 0, its integral is J_i(p, q). If ξ is a unit, its integral has absolute value at most β(ξ)Λ_i(p)Λ_i(q).\n(3) Let a_1, …, a_m be sequences of units with the same entry at position ϱ. Then the matrix (J_{ϱ+1}(a_r, a_s))_{r,s} is positive semidefinite.\n(4) J_{ϱ+1} is jointly continuous.\n(5) |J_0(p, q)| ≤ E₀ for all p, q.\n(6) Let i < ϱ and let p, q be such that ξ = ι(p_i) − ι(q_i) is a unit. Then |J_{i+1}(p, q)| ≤ β(ξ)Λ_{i+1}(p)Λ_{i+1}(q).",
+  "corrected": "Let E be a CM field with a CM type and Weil data. Let S be an admissible filling datum over E of shape (ϱ, κ), with k = |κ|, n = ϱ + 1, scale b, g = q₀q₁, and f the number of infinite places of E. Let T be a finite set of finite places of E that is stable under complex conjugation. Write A = ∏_{w∈T} E_w, R ⊂ A for the product of the local rings of integers, and ψ for the character x ↦ ψ_f(−x/ϖ) of A, where elements of A are extended by zero off T. Let F be a filling level on T, that is, a standard level of modulus g for S’s lattice-basis Hermitian form over A, equipped with an integral basis of the middle space consisting of 3ϱ + 7 hyperbolic pairs and an orthonormal part of rank k − 6ϱ − 13, whose integral place carries the character ψ. Write K for its integral unitary group, K(g) for its principal congruence subgroup and M for its Haar measure. Let Σ be a set of chosen places above q₀, and let d assign to each w ∈ Σ a side and a nonzero coordinate vector over the residue field k_w. Assume that 1/g is integral at every finite place outside T.\nThen there is a group Z with K(g) ≤ Z ≤ K with the following two properties.\n(i) Let k be an element of the integral lattice stabiliser whose reduction lies in the fixing set of (Σ, d). Then the T-component of k lies in Z.\n(ii) Let L be a compact open additive subgroup of A. Let W_Z be the Bessel vector of Z, μ(Z) the mass ratio of Z, 𝓘_j (j ≤ ϱ) the floor forms and 𝒯_L the top kernel. On pairs (p, q) of sequences of units of A, put\n- J_j(p, q) = 𝓘_j(p, q; W_Z, 1)/μ(Z) for j ≤ ϱ, and\n- J_{ϱ+1}(p, q) = 𝒯_L(p, q)/(vol(L)·μ(Z)).\nUse the unit map u(c) = c if c is a unit and u(c) = 1 otherwise, and the frequency map ι(x) = g⁻¹x⁻¹. Put E₀ = (1 + b⁻⁶)/b^{6k|Σ|}. Let Λ_i(p) = ∏_{l<i} [R : p_0⋯p_l R]^{n⁶/2}, taken to be 0 as soon as some p_0⋯p_l is not in R. Let β(ξ) = [R : ξR]^{(k−n⁷)/2}·den(ξ)^{−6}·b^{n⁹f}, where den(ξ) = [R : R ∩ ξ⁻¹R].\nThen these forms make up a sieve system:\n(1) ψ(0) = 1.\n(2) Let i ≤ ϱ, let p, q be sequences of units and let ξ ∈ A. The function c ↦ ψ(ξc)·J_{i+1}(p[i ← u(c)], q[i ← u(c)]) is integrable on A. If ξ = 0, its integral is J_i(p, q). If ξ is a unit, its integral has absolute value at most β(ξ)Λ_i(p)Λ_i(q).\n(3) Let a_1, …, a_m be sequences of units with the same entry at position ϱ. Then the matrix (J_{ϱ+1}(a_r, a_s))_{r,s} is positive semidefinite.\n(4) J_{ϱ+1} is jointly continuous.\n(5) |J_0(p, q)| ≤ E₀ for all p, q.\n(6) Let i < ϱ and let p, q be such that ξ = ι(p_i) − ι(q_i) is a unit. Then |J_{i+1}(p, q)| ≤ β(ξ)Λ_{i+1}(p)Λ_{i+1}(q).",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "The English definition of a filling level omits the required Hermitian form and middle-space basis.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "GlobalToLocal.lean:194–197 fixes the form to S.latMiddle over A and the basis parameter to m = 3ϱ + 6, while BigCell.lean:234–240 gives m + 1 hyperbolic pairs and an orthonormal part indexed by Fin (k − 6ϱ − 13).",
+    "fix_old": "a standard level on A of modulus g whose place carries the character ψ",
+    "fix_new": "a standard level of modulus g for S’s lattice-basis Hermitian form over A, equipped with an integral basis of the middle space consisting of 3ϱ + 7 hyperbolic pairs and an orthonormal part of rank k − 6ϱ − 13, whose integral place carries the character ψ"
+   }
+  ]
+ },
+ "Filling.energy_le_of_linkEnergy_le": {
+  "english": "Let the filling datum be admissible, with scale b (so b ≥ 1000), unipotent covolume ν, main energy 𝖽, Bessel energy 𝖽₁, tail scale τ = b^{kf/4} (k = |κ| the rank of X₀, f the number of infinite places), and term discriminant 𝗀. Let T be a stable set of rational elements (u⁻¹γu′ ∈ T if and only if γ ∈ T, for all rational points u, u′ of the Bessel unipotent group 𝖴). Let Ω ⊆ 𝖦 be a set of reductions each satisfying the fixing condition with norm at least X, where X ≥ 1: for some finite set of chosen primes above g whose norms multiply to at least X, s fixes modulo each of them a nonzero vector of the span of the frame. Let R be a set of links and C a real number with (i) C ≥ 𝖽₁; (ii) C ≥ τ²⁰𝖽₁ if some element of T is in normal form from index 0; (iii) C ≥ τ¹²𝖽/X^k if R misses at least one link. Let w be a real number such that the total link energy over Ω and R of the cut amplitude sums of the nondegenerate elements T ∩ {𝗀 ≠ 0} is at most w·ν². Then the energy over Ω of the amplitude sums of T built from the full (uncut) Bessel functions is at most (1 + b⁻⁴)²·w + b⁻¹²·C.",
+  "corrected": "Let the filling datum be admissible over a CM field E containing a primitive 5040th root of unity, with scale b (so b ≥ 1000), unipotent covolume ν, main energy 𝖽, Bessel energy 𝖽₁, tail scale τ = b^{kf/4} (k = |κ| the rank of X₀, f the number of infinite places), and term discriminant 𝗀. Let T be a stable set of rational elements (u⁻¹γu′ ∈ T if and only if γ ∈ T, for all rational points u, u′ of the Bessel unipotent group 𝖴). Let Ω ⊆ 𝖦 be a set of reductions each satisfying the fixing condition with norm at least X, where X ≥ 1: for some finite set of chosen primes above g whose norms multiply to at least X, s fixes modulo each of them a nonzero vector of the span of the frame. Let R be a set of links and C a real number with (i) C ≥ 𝖽₁; (ii) C ≥ τ²⁰𝖽₁ if some element of T is in normal form from index 0; (iii) C ≥ τ¹²𝖽/X^k if R misses at least one link. Let w be a real number such that the total link energy over Ω and R of the cut amplitude sums of the nondegenerate elements T ∩ {𝗀 ≠ 0} is at most w·ν². Then the energy over Ω of the amplitude sums of T built from the full (uncut) Bessel functions is at most (1 + b⁻⁴)²·w + b⁻¹²·C.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "The English omits the requirement that the base field E contain a primitive 5040th root of unity.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "The proof uses energy_sub_cut_le with the separate [StablyUnram E] instance declared in CrudeEnergy_2.lean:170. CoprimeValuation.lean:231 defines that class by the existence of a primitive 5040th root of unity in E, and Setup.lean:375–392 defines admissibility without that condition.",
+    "fix_old": "Let the filling datum be admissible",
+    "fix_new": "Let the filling datum be admissible over a CM field E containing a primitive 5040th root of unity"
+   }
+  ]
+ },
+ "Filling.tsum_amplitudeAbs_class_le": {
+  "english": "Let the filling datum be admissible and use cut Bessel functions. Let γ be a rational element of level j which is a term over (c, s, c′) and satisfies ∏_v |𝗀(γ)|_v ≤ N^f·Δ_j(γ). Then\nΣ_{δ ∈ 𝖴⁰_c(g)γ𝖴⁰_{c′}(g)} ∫ β_c(y) β_{c′}(δ⁻¹y) ‖W(y) ⊗ W(δ⁻¹y)*‖ dy ≤ ν · cs_j(G_j(γ)),\nwhere β_c, β_{c′} are the class cut-offs, W the cut Bessel functions, ν the unipotent covolume, cs_j the class size at level j and G_j(γ) the class gauge of γ for (c, c′).",
+  "corrected": "Let the filling datum over a CM field E containing a primitive 5040th root of unity be admissible and use cut Bessel functions. Let γ be a rational element of level j which is a term over (c, s, c′) and satisfies ∏_v |𝗀(γ)|_v ≤ N^f·Δ_j(γ). Then\nΣ_{δ ∈ 𝖴⁰_c(g)γ𝖴⁰_{c′}(g)} ∫ β_c(y) β_{c′}(δ⁻¹y) ‖W(y) ⊗ W(δ⁻¹y)*‖ dy ≤ ν · cs_j(G_j(γ)),\nwhere β_c, β_{c′} are the class cut-offs, W the cut Bessel functions, ν the unipotent covolume, cs_j the class size at level j and G_j(γ) the class gauge of γ for (c, c′).",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "The ambient CM field E must contain a primitive 5040th root of unity.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "The lemma uses the separate section instance [StablyUnram E] through tsum_schurIntegral_le. CoprimeValuation.lean defines that instance by the existence of a primitive 5040th root, and Setup.lean defines Filling.IsAdmissible without it.",
+    "fix_old": "the filling datum",
+    "fix_new": "the filling datum over a CM field E containing a primitive 5040th root of unity"
+   }
+  ]
+ },
+ "IsPencil.length_le_of_drop_ties": {
+  "english": "Let (P₀, J, (γ_v, φ_v, h_v, t_{v,·})) satisfy conditions (1)–(5) of the tied-auxiliary-primes theorem for an integer N, where in (5) the condition is that a given ρ is ≡ 1 modulo ℓ^M at φ_v and φ_v^{−c}. Fix an index i and assume: ρ : Gal(Ω/E) → M_n(O) modulo ℓ^M is trivial on the inertia groups at all places outside S₀; k is a natural number with k + 2M ≤ N; whenever t_{v,i} ≠ 0, ρ(φ_v^{(b)}) ≡ 1 mod ℓ^M. Let O' be a discrete valuation ring with a ring map e : O → O', let u ∈ O' with u^{ℓ^k} = 1, let I ⊆ J with u = 1 if P₀ ∈ I, and for v ∈ I and b ∈ {id, conj} let w_{v,b} ∈ Gal(Ω/E) with ρ(w_{v,b}) ≡ ρ(φ_v^{(b)}) mod ℓ^M. Put y_{P₀} = u and y_j = 1 + e(t_{j,i})(u − 1) for j ≠ P₀, and let r be the twist g ↦ (∏_j y_j^{h_j(g)})·e(ρ(g)) (exponents in [0, ℓ^N); modulo ℓ^M this is a character twist since y_j^{ℓ^N} ≡ 1 mod ℓ^M). Then for every finite set of places S' and every set of relations L, the length over O' of the Selmer module of r with values in (O'/ℓ^M)^n, unramified outside S' and obeying L, is at most the length of the same module with the ties c(γ_v^{(b)}) = t_{v,i}·c(φ_v^{(b)}) (v ∈ I) added, plus Σ_{v∈I, b} v_{O'}(det(u·e(ρ(w_{v,b})) − 1)).",
+  "corrected": "Let (P₀, J, (γ_v, φ_v, h_v, t_{v,·})) satisfy conditions (1)–(5) of the tied-auxiliary-primes theorem for S₀ and level N, with condition (5) requiring φ_{P₀} ∈ W for the prescribed set W. Fix an index i and assume: the reduction modulo ℓ^M of the unital multiplicative homomorphism ρ : Gal(Ω/E) → M_n(O) is trivial on the inertia groups at all places outside S₀; k is a natural number with k + 2M ≤ N; whenever t_{v,i} ≠ 0, ρ(φ_v^{(b)}) ≡ 1 mod ℓ^M. Let O' be a discrete valuation ring with a ring map e : O → O', let u ∈ O' with u^{ℓ^k} = 1, let I ⊆ J with u = 1 if P₀ ∈ I, and for v ∈ I and b ∈ {1, −c}, with g^{(1)} = g and g^{(−c)} = (g^c)⁻¹ let w_{v,b} ∈ Gal(Ω/E) with ρ(w_{v,b}) ≡ ρ(φ_v^{(b)}) mod ℓ^M. Put y_{P₀} = u and y_j = 1 + e(t_{j,i})(u − 1) for j ≠ P₀, and let r be the twist g ↦ (∏_j y_j^{h_j(g)})·e(ρ(g)) (exponents in [0, ℓ^N); modulo ℓ^M this is a character twist since y_j^{ℓ^N} ≡ 1 mod ℓ^M). Then for every finite set of places S' and every set of relations L, the length over O' of the Selmer module of r with values in (O'/ℓ^M)^n, unramified outside S' and obeying L, is at most the length of the same module with the ties c(γ_v^{(b)}) = t_{v,i}·c(φ_v^{(b)}) (v ∈ I) added, plus Σ_{v∈I, b} v_{O'}(det(u·e(ρ(w_{v,b})) − 1)).",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "The second branch uses the inverse of the complex conjugate in both the Frobenius comparison and the ties.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "Both hF and tieRelations use idOrConjInv, whose second branch evaluates at (g^c)⁻¹.",
+    "fix_old": "b ∈ {id, conj}",
+    "fix_new": "b ∈ {1, −c}, with g^{(1)} = g and g^{(−c)} = (g^c)⁻¹"
+   },
+   {
+    "what": "Condition (5) requires the helper Frobenius to belong to the prescribed set W, and condition (6) governs the slopes.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "The IsPencil hypothesis includes helper_near, which requires φ_{P₀} ∈ W, and its separate frob_trivial field applies the row predicate at both Frobenius branches when the slope is nonzero.",
+    "fix_old": "conditions (1)–(5) of the tied-auxiliary-primes theorem for an integer N, where in (5) the condition is that a given ρ is ≡ 1 modulo ℓ^M at φ_v and φ_v^{−c}",
+    "fix_new": "conditions (1)–(5) of the tied-auxiliary-primes theorem for S₀ and level N, with condition (5) requiring φ_{P₀} ∈ W for the prescribed set W"
+   },
+   {
+    "what": "The matrix-valued map ρ must preserve multiplication and the identity.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "The section binds ρ as a MonoidHom over O before reduction, while the English inertia condition specifies only where its reduction equals the identity.",
+    "fix_old": "ρ : Gal(Ω/E) → M_n(O) modulo ℓ^M is trivial",
+    "fix_new": "the reduction modulo ℓ^M of the unital multiplicative homomorphism ρ : Gal(Ω/E) → M_n(O) is trivial"
+   }
+  ]
+ },
+ "IsRow.eventually_isBalanced": {
+  "english": "Let R be a row for D of rank n, let w be a chosen place of E lying above g₀g₁ and not above ℓ, with σ_w a tame generator of inertia at a place over w, and let M ≥ 0. Let S be the finite set of places above ℓ and above g₀g₁ (contained in the bad places for ℓ). Then for every sufficiently large coefficient ring O (finite extension of ℤ_ℓ inside ℚ̄_ℓ) there exist a lattice u of R over O (a homomorphism Gal(Ω/E) → GL_n(O) whose base change is R), an element γ and a number β ≥ 0 such that u is balanced up to β for S, with the crystalline relations of u above ℓ as local conditions, distinguished element γ and exponent M, and the normalised length of β + v(det(u(σ_w) − 1)) + v(det(u(σ_w^{−c}) − 1)) is at most 10·f·n·cr_ℓ, f the number of infinite places of E.",
+  "corrected": "Let R be a row for D of rank n, let w be a chosen place of E lying above g₀g₁ and not above ℓ, with σ_w a tame generator of inertia at a place over w, and let M ≥ 0. Let S be the finite set of places above ℓ and above g₀g₁ (contained in the bad places for ℓ). Then for every sufficiently large coefficient ring O (ring of integers of a finite Galois extension of ℚ_ℓ inside ℚ̄_ℓ) there exist a lattice u of R over O (a homomorphism Gal(Ω/E) → GL_n(O) whose base change is R), an element γ and a number β ≥ 0 such that u is balanced up to β for S, with the crystalline relations of u above ℓ as local conditions, distinguished element γ and exponent M, and the normalised length of β + v(det(u(σ_w) − 1)) + v(det(u(σ_w^{−c}) − 1)) is at most 10·f·n·cr_ℓ, f the number of infinite places of E.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "The English omits the Galois restriction on the coefficient rings.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "IsRow.eventually_isBalanced quantifies over CoeffRing ℓ, which StableLattice.lean defines as rings of integers of finite Galois extensions of ℚ_ℓ, so the English also claims existence over rings of integers of non-Galois extensions.",
+    "fix_old": "finite extension of ℤ_ℓ inside ℚ̄_ℓ",
+    "fix_new": "ring of integers of a finite Galois extension of ℚ_ℓ inside ℚ̄_ℓ"
+   }
+  ]
+ },
+ "Parameters.norm_jet_le_of_isAdmissibleComb": {
+  "english": "Setting. Let s be a tower exponent, E = K(ζ_{N₁(s)}), and n, n′ finite index sets. Let ψ, ψ′ be automorphic characters of weights a, b used as Weil data for the unitary dual pair (U(E^n), U(E^{n′})). Let f be an admissible combination, with coefficient bound B at every conjugate, of translates of the integral vacuum by finite Heisenberg operators. Let σ be a field automorphism of ℂ, c ∈ ℂ, g a finite adelic point of U(E^n) and h one of U(E^{n′}).\n\nDefinitions.\n- Ω = Ω(s) is the Chowla–Selberg period and u = log(|σc|²/Ω).\n- F is the Taylor series at 0 of the theta function of the Weil-representation translate ω((1, g), (1, h)) f, in the holomorphic coordinates of Hom(E^n, E^{n′}) at the CM infinite places, rescaled by c times the jet scale.\n- M(L, w) = B·exp( C·(N₁(s)·|n|·|n′| + 1)² + |Φ|·|n′|·|n|·log(2L + 2) + w ), where C is the constant of the parameters and |Φ| the number of infinite places of E.\n\nThen:\n(a) Let Q be a polynomial in the coordinates, L ∈ ℕ, w real and A ≥ 0. Suppose |σ(Q(z))| ≤ A·e^{w + L·R} for all z and R ≥ 0 with Σ_i |σ z_i|² ≤ e^u·(2L + 2)·R. Then |σ(Q(∂)F(0))| ≤ M(L, w)·A.\n(b) Let L ≥ 1 be an integer and κ a lift weight from n to n′ (with some last entry). Let λ_{τ,i} be the length of row i at the place τ of the diagram of κ for the rank of n′. For every vector ξ, the Schur jet operator J_κ(F), the matrix of jets of F along the highest-weight polynomials of κ, satisfies\n‖σ(J_κ(F)ξ)‖ ≤ M( L, ½·Σ_τ Σ_{i<|n|} (λ_{τ,i}/L + log λ_{τ,i}! + λ_{τ,i}·u) )·‖σ ξ‖,\nwhere ‖·‖ is the Weyl norm.",
+  "corrected": "Setting. Let s be a tower exponent, E = K(ζ_{N₁(s)}), and n, n′ finite index sets. Let a, b be automorphic characters of adelic U(1) of respective weights e_a, e_b and tame parts ψ, ψ′, used as the character inputs to the pair Weil representation for the unitary dual pair (U(E^n), U(E^{n′})). Let f be an admissible combination, with coefficient bound B at every conjugate, of translates of the integral vacuum by finite Heisenberg operators. Let σ be a field automorphism of ℂ, c ∈ ℂ, g a finite adelic point of U(E^n) and h one of U(E^{n′}).\n\nDefinitions.\n- Ω = Ω(s) is the Chowla–Selberg period and u = log(|σc|²/Ω).\n- F is the Taylor series at 0 of the theta function of the Weil-representation translate ω((1, g), (1, h)) f, in the holomorphic coordinates of Hom(E^n, E^{n′}) at the CM infinite places, rescaled by c times the jet scale.\n- M(L, w) = B·exp( C·(N₁(s)·|n|·|n′| + 1)² + |Φ|·|n′|·|n|·log(2L + 2) + w ), where C is the constant of the parameters and |Φ| the number of infinite places of E.\n\nThen:\n(a) Let Q be a polynomial in the coordinates, L ∈ ℕ, w real and A ≥ 0. Suppose |σ(Q(z))| ≤ A·e^{w + L·R} for all z and R ≥ 0 with Σ_i |σ z_i|² ≤ e^u·(2L + 2)·R. Then |σ(Q(∂)F(0))| ≤ M(L, w)·A.\n(b) Let L ≥ 1 be an integer and κ a lift weight from n to n′ (with some last entry). Let λ_{τ,i} be the length of row i at the place τ of the diagram of κ for the rank of n′. For every vector ξ, the Schur jet operator J_κ(F), the matrix of jets of F along the entries of the Schur matrix S_κ(z) of the |n′| × |n| coordinate matrices z_τ, satisfies\n‖σ(J_κ(F)ξ)‖ ≤ M( L, ½·Σ_τ Σ_{i<|n|} (λ_{τ,i}/L + log λ_{τ,i}! + λ_{τ,i}·u) )·‖σ ξ‖,\nwhere ‖·‖ is the Weyl norm.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "The character hypothesis includes tame parts as well as archimedean weights.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "The variable names can be relabeled. The substantive omission is that `AutChar.HasWeight` also requires a formula in terms of tame residue characters on elements with integral finite part (`CharacterDefs.lean:54–59`).",
+    "fix_old": "Let ψ, ψ′ be automorphic characters of weights a, b used as Weil data",
+    "fix_new": "Let a, b be automorphic characters of adelic U(1) of respective weights e_a, e_b and tame parts ψ, ψ′, used as the character inputs to the pair Weil representation"
+   },
+   {
+    "what": "The jet matrix is formed from the entries of the Schur matrix on the rectangular coordinate matrices.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "`schurJet` applies the jet pairing entrywise to the Schur matrix, whose entries are expansion coefficients of substituted basis polynomials (`DataProduct.lean:45–48`, `SchurMatrix.lean:145–150`).",
+    "fix_old": "the matrix of jets of F along the highest-weight polynomials of κ",
+    "fix_new": "the matrix of jets of F along the entries of the Schur matrix S_κ(z) of the |n′| × |n| coordinate matrices z_τ"
+   }
+  ]
+ },
+ "comparisonForm_mem_integralForms": {
+  "english": "Fix admissible data, 1 ≤ j ≤ m and a twist ϑ. Let l be a prime coprime to the level norm N(Q_ϑ) = ∏_{w∈Q_ϑ} Nw and φ : ℂ → ℂ_l a ring homomorphism. Let ζ be a table such that for every index a = (i, c) the conjugate vector ζ̄_a has gauge at most 1 at the chosen representative of the class c for the place φ∘(complex conjugation). Then the comparison form Ξ_ϑ ζ is φ-integral: each of its values has gauge at most 1 for φ.",
+  "corrected": "Fix admissible data, 1 ≤ j ≤ m and a twist ϑ. Let l be a prime coprime to the level norm N(Q_ϑ) = ∏_{w∈Q_ϑ} Nw and φ : ℂ → ℂ_l a ring homomorphism. Let ζ be a table such that for every index a = (i, c) the conjugate vector ζ̄_a has gauge at most 1 at the chosen representative of the class c for the place φ∘(complex conjugation). Then the comparison form Ξ_ϑ ζ is φ-integral: each of its values has gauge at most 1 for φ.",
+  "verdict": "match",
+  "confirmed": []
+ },
+ "exchange_theorem": {
+  "english": "Let E be the CM field with its fixed CM type and Weil data. Let W be a hermitian space over E of rank n, identified (by an isometry σ) with the orthogonal sum V ⊕ V′ of hermitian spaces of ranks r and r′, with r = r′ + 2e (so n = 2r′ + 2e is even). Suppose the number of negative signs satisfies q_W = q_V + q_{V′}, that n ≥ 2q_W + 2, and let μ be integer weights at the places of the CM type with n ≤ 2μ_v + 2q_W for every v. Let v be a rapidly decreasing Fock vector (a real datum for the pair (V′, W)). Then there are a real number C and a rapidly decreasing Fock vector x (a real datum for the pair (W, V)) with the following property. For every modulus 𝔪 (supported on a non-empty set of finite places disjoint from its complex conjugate), every automorphic character ν of U(1) that is tame for 𝔪 with weight μ and finite character χ on (O_E/𝔪)^×, put γ = ν^{-1}·υ^{n/2}. Then there is c ∈ ℂ, c ≠ 0, with |c|² = C·Λ(𝔪, ν, e), where Λ(𝔪, ν, e) = (∏_{w | 𝔪} Nw)^{e²}·∏_{z=1}^{e} |L^{𝔪}(z, ν)|² (partial Hecke L-function without the Euler factors at 𝔪), such that for all partner functions Φ, Ψ for χ on matrices modulo 𝔪 and all g ∈ U(W)(𝔸): ∫_{[U(V)]} θ^{W,V}_{γ,1}(x ⊗ Φ ⊗ vac)(g, h) dh = c·∫_{[U(V′)]} θ^{V′,W}_{γ,γ}(v ⊗ Ψ ⊗ vac)(h, g) dh, the finite data being the lifts of Φ, Ψ at the places dividing 𝔪 and the vacuum elsewhere.",
+  "corrected": "Let E be the CM field with its fixed CM type and Weil data. Let W, V, V′ be hermitian spaces over E of ranks n, r, r′, with a bijection σ from the disjoint union of the basis index sets of V′ and V, in that order, to the basis index set of W, used in the partner condition below, with r = r′ + 2e for a nonnegative integer e (so n = 2r′ + 2e is even). For each space, fix an adelic frame in which its form is the identity at every finite place and is given by a single diagonal matrix with entries ±1 at every infinite place. Suppose the number of negative signs satisfies q_W = q_V + q_{V′}, that n ≥ 2q_W + 2, and let μ be integer weights at the places of the CM type with n ≤ 2μ_v + 2q_W for every v. Let v be a rapidly decreasing Fock vector (a real datum for the pair (V′, W)). Then there are a real number C and a rapidly decreasing Fock vector x (a real datum for the pair (W, V)) with the following property. For every modulus 𝔪 (supported on a non-empty set of finite places disjoint from its complex conjugate), every automorphic character ν of U(1) that is tame for 𝔪 with weight μ and finite character χ on (O_E/𝔪)^×, put γ = ν^{-1}·υ^{n/2}. Then there is c ∈ ℂ, c ≠ 0, with |c|² = C·Λ(𝔪, ν, e), where Λ(𝔪, ν, e) = (∏_{w | 𝔪} Nw)^{e²}·∏_{z=1}^{e} |L^{𝔪}(z, ν)|² (partial Hecke L-function without the Euler factors at 𝔪), such that for all partner functions Φ, Ψ for χ on matrices modulo 𝔪 and all g ∈ U(W)(𝔸): ∫_{[U(V)]} θ^{W,V}_{γ,1}(x ⊗ Φ ⊗ vac)(g, h) dh = c·∫_{[U(V′)]} θ^{V′,W}_{γ,γ}(v ⊗ Ψ ⊗ vac)(h, g) dh, the finite data being the lifts of Φ, Ψ at the places dividing 𝔪 and the vacuum elsewhere.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "The English treats σ as an isometry. Lean uses σ to match basis indices for the partner condition.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "`IsPartner` uses σ to select rows and columns, and `exchange_theorem` allows σ to send a negative-sign index to a positive-sign index.",
+    "fix_old": "Let W be a hermitian space over E of rank n, identified (by an isometry σ) with the orthogonal sum V ⊕ V′ of hermitian spaces of ranks r and r′,",
+    "fix_new": "Let W, V, V′ be hermitian spaces over E of ranks n, r, r′, with a bijection σ from the disjoint union of the basis index sets of V′ and V, in that order, to the basis index set of W, used in the partner condition below,"
+   },
+   {
+    "what": "Each of the three spaces comes with a chosen adelic frame satisfying a prescribed Gram identity.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "`Space.gram_point` requires the chosen frame to give `stdForm`, which is the identity on the finite adeles and a fixed diagonal sign matrix at every infinite place.",
+    "fix_old": "Suppose the number of negative signs satisfies",
+    "fix_new": "For each space, fix an adelic frame in which its form is the identity at every finite place and is given by a single diagonal matrix with entries ±1 at every infinite place. Suppose the number of negative signs satisfies"
+   },
+   {
+    "what": "The rank parameter e must be a nonnegative integer.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "`lValueProd` takes e in ℕ, while the English rank and signature conditions allow, for example, r = 1, r′ = 3, and e = −1 for positive definite spaces.",
+    "fix_old": "with r = r′ + 2e",
+    "fix_new": "with r = r′ + 2e for a nonnegative integer e"
+   }
+  ]
+ },
+ "exists_data": {
+  "english": "Let (N₀, d) be parameters (18480 | N₀, d prime, N₀ | 2(d + 1), N₀ ∤ d + 1) and 0 < ε < 1/100. Then for all sufficiently large real x there are admissible data D for (N₀, d) (in the sense of the definition of admissible data, including the scale inequalities, m ∈ [√x, 2√x] a power of 2, r ∈ [x⁵, 3x⁵] a power of 3, the three-term-free set of b-places, the two level primes and the primes in short windows) such that the scale of D is x, log x₁ = x^{ε/6}, (10⁶ log x)² ≤ log x₁, log log b = ε log x, and the number of b-places is at least T/log b, where T = 3^c 2^s (c = ⌊log₃ s⌋ + 5) is the number of a-places.",
+  "corrected": "Let (N₀, d) be parameters (18480 | N₀, d prime, N₀ | 2(d + 1), N₀ ∤ d + 1) and 0 < ε < 1/100. Then for all sufficiently large real x there are admissible data D for (N₀, d) (in the sense of the definition of admissible data, including the scale inequalities, m ∈ [√x, 2√x] a power of 2, r ∈ [x⁵, 3x⁵] a power of 3, the three-term-free set of b-places, the two level primes and the primes in short windows) such that the scale of D is x, log x₁ = x^{ε/6}, (10⁶ log x)² ≤ log x₁, log log b = ε log x, and the number of b-places is at least T/log b, where T = 3^c 2^s (c = ⌊log₃ s⌋ + 5) is the number of a-places.",
+  "verdict": "match",
+  "confirmed": []
+ },
+ "exists_roots_of_unity_ellVal_le": {
+  "english": "Fix δ > 0, natural numbers m, L, a, q, a finite set κ and bounds B_k ≥ 0 (k ∈ κ). Then for all sufficiently large N, and then for all sufficiently large coefficient rings O (rings of integers of finite Galois extensions of ℚ_ℓ in ℚ̄_ℓ, ordered by inclusion), the following holds. Let σ be a finite set with |σ| ≤ q, let D_n (n in a finite set) be monic one-variable polynomials over O with Σ_n deg D_n ≤ L, let F_{k,d} (k ∈ κ, 1 ≤ d ≤ m) be polynomials over O in the variables σ, and let u_{k,d} ∈ O^σ be points with ℓ ∣ (u_{k,d,j} − 1)^a for every coordinate j and v_ℓ(F_{k,d}(u_{k,d})) ≤ B_k. Then there is a tuple ζ ∈ O^σ of ℓ^N-th roots of unity with v_ℓ(F_{k,d}(ζ_1^d, …)) ≤ δ + B_k for all k and d, and v_ℓ(D_n(ζ_j)) ≤ δ for all n and j.",
+  "corrected": "Fix δ > 0, natural numbers m, L, a, q, a finite set κ and bounds B_k ≥ 0 (k ∈ κ). Then for all sufficiently large N, and then for all sufficiently large coefficient rings O (rings of integers of finite Galois extensions of ℚ_ℓ in ℚ̄_ℓ, ordered by inclusion), the following holds. Let σ be a finite set with |σ| ≤ q, let D_n (n in a finite set) be monic one-variable polynomials over O with Σ_n deg D_n ≤ L, let F_{k,d} (k ∈ κ, 1 ≤ d ≤ m) be polynomials over O in the variables σ, and let u_{k,d} ∈ O^σ be points with ℓ ∣ (u_{k,d,j} − 1)^a for every coordinate j and v_ℓ(F_{k,d}(u_{k,d})) ≤ B_k. Then there is a tuple ζ ∈ O^σ of ℓ^N-th roots of unity with v_ℓ(F_{k,d}(ζ_1^d, …)) ≤ δ + B_k for all k and d, and v_ℓ(D_n(ζ_j)) ≤ δ for all n and j.",
+  "verdict": "match",
+  "confirmed": []
+ },
+ "exists_row_for_all_twists": {
+  "english": "Let ℓ be a prime and ι : ℂ ≃ ℚ̄_ℓ. Let O be a descent pair (a theta lift from a definite space W of rank r to a definite space V, with character μ and rank difference t), c a choice of labels at the chosen places that is apt for O at the trivial twist, b a system of Hecke eigenvalues at the split places away from the level, and R a continuous ℓ-adic representation of Gal(Ω/E) of rank r that is a labelled column for O with Hodge–Tate jumps J and labels c (unramified outside the bad places, with local behaviour at the chosen places given by the labels c, and with the required properties at ℓ). Assume that the traces of R at Frobenius elements are the limits, along most Frobenius data, of the ι-images of the corresponding Hecke eigenvalues of b, and that the jumps J, shifted at each infinite place σ by (r − t)/2 − sgn(σ)·weight_O(σ), are of row type. Then there is a row T (an ℓ-adic representation with the properties of a row: a column with no extra places, jumps of row type, bounded valuations of det(T(γ) − 1) at the places above g₀g₁, lattices spanning all matrices, and two elements acting by scalars, one inertial and of large residual order) such that for every tame character ϑ, every descent pair V' with character μ·ϑ, every eigenform y on V' lifting b, and every Galois representation S attached to the Hecke eigensystem of y, the normalised representation of S satisfies tr = ψ·tr T + Σ_{0≤e<t} cyc^{−e} on all of Gal(Ω/E), where ψ is the ℓ-adic avatar of ϑ⁻¹ and cyc the ℓ-adic cyclotomic character.",
+  "corrected": "Let ℓ be a prime and ι : ℂ ≃ ℚ̄_ℓ. Fix parameters P and admissible data D : Data P, and set E = D.E. Let O be a descent pair over E (data for theta lifting from a definite space W of rank r to a definite space V, with character μ and rank difference t), c a choice of labels at the chosen places that is apt for O at the trivial twist, b a system of Hecke eigenvalues at the split places away from the level, and R a continuous ℓ-adic representation of Gal(Ω/E) of rank r that is a labelled column for O with Hodge–Tate jumps J and labels c (with no extra places, hence unramified away from ℓg₀g₁, with local behaviour at the chosen places given by the labels c, and with the required properties at ℓ). Assume that the traces of R at Frobenius elements are the limits, along most Frobenius data, of the ι-images of the corresponding Hecke eigenvalues of b, and that the jumps J, shifted at each complex embedding σ of E (with weight_O(σ) taken at its underlying infinite place) by subtracting ((r − t)/2 − sgn(σ)·weight_O(σ)) from each jump, are of row type. Then there is a row T (an ℓ-adic representation with the properties of a row: a column with no extra places, jumps of row type, valuations of det(T(γ) − 1) bounded by r times crudeUnit ℓ D for a suitable γ at each place above g₀g₁ away from ℓ, lattices spanning all matrices, and two elements acting by scalars, one inertial and of large residual order) such that for every tame character ϑ of weight zero whose tame part is supported on a finite set Q disjoint from its conjugate and with norm product coprime to g₀g₁N, every descent pair V' over E with source rank r, target rank r + t, and character μ·ϑ, every eigenform y on V' lifting b, and every Galois representation S attached to the Hecke eigensystem of y, the normalised representation of S satisfies tr = ψ·tr T + Σ_{0≤e<t} cyc^{−e} on all of Gal(Ω/E), where ψ is the ℓ-adic avatar of ϑ⁻¹ and cyc the ℓ-adic cyclotomic character.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "The lemma requires admissible data D and uses its CM field E = D.E.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "The section fixes D : Data P, types O over D.E, and uses the same D in IsApt, IsRowType, and HasRow.",
+    "fix_old": "Let O be a descent pair",
+    "fix_new": "Fix parameters P and admissible data D : Data P, and set E = D.E. Let O be a descent pair over E"
+   },
+   {
+    "what": "O specifies data for theta lifting.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "AuxPair packages W, level places, weights, and the character, and pairThetaKernel uses those data to construct the theta kernel.",
+    "fix_old": "a theta lift from",
+    "fix_new": "data for theta lifting from"
+   },
+   {
+    "what": "The labelled column has empty extra level.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "IsLabelledColumn with S = ∅ requires unramifiedness away from ℓg₀g₁ through IsColumn and IsGoodAt, whereas badPlaces D ℓ also includes places above N.",
+    "fix_old": "unramified outside the bad places",
+    "fix_new": "with no extra places, hence unramified away from ℓg₀g₁"
+   },
+   {
+    "what": "The jumps are indexed by complex embeddings of E.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "J is indexed by ring embeddings E →+* ℂ, and cmSign distinguishes the two conjugate embeddings over the same infinite place.",
+    "fix_old": "at each infinite place σ",
+    "fix_new": "at each complex embedding σ of E (with weight_O(σ) taken at its underlying infinite place)"
+   },
+   {
+    "what": "Lean subtracts the displayed quantity from each jump.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "The multiset map in hJ sends each jump u to u minus the displayed quantity, while a shift by that quantity ordinarily adds it.",
+    "fix_old": "by (r − t)/2 − sgn(σ)·weight_O(σ)",
+    "fix_new": "by subtracting ((r − t)/2 − sgn(σ)·weight_O(σ)) from each jump"
+   },
+   {
+    "what": "The determinant valuation bound applies at places above g₀g₁ away from ℓ.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "IsRow.inertia_above_g excludes places dividing ℓ and bounds the valuations by r times crudeUnit ℓ D for its chosen γ and its conjugate inverse.",
+    "fix_old": "bounded valuations of det(T(γ) − 1) at the places above g₀g₁",
+    "fix_new": "valuations of det(T(γ) − 1) bounded by r times crudeUnit ℓ D for a suitable γ at each place above g₀g₁ away from ℓ"
+   },
+   {
+    "what": "The twist must satisfy the restrictions of D.TameChar.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "HasRow ranges over D.TameChar, whose definition requires weight zero and a support set disjoint from its conjugate with norm product coprime to g₀g₁N.",
+    "fix_old": "every tame character ϑ",
+    "fix_new": "every tame character ϑ of weight zero whose tame part is supported on a finite set Q disjoint from its conjugate and with norm product coprime to g₀g₁N"
+   },
+   {
+    "what": "The descent pairs V' have the same source and target ranks as O.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "HasRow binds V' as AuxPair D.E r n using O's two index types, so V' has source rank r and target rank r + t before the lifting condition is imposed.",
+    "fix_old": "every descent pair V' with character μ·ϑ",
+    "fix_new": "every descent pair V' over E with source rank r, target rank r + t, and character μ·ϑ"
+   }
+  ]
+ },
+ "hasTriangleCost_tateTwist": {
+  "english": "Let E be the CM field of the data, Ω its algebraic closure with complex conjugation c acting on Gal(Ω/E) by g ↦ g^c, ℓ a prime, O a coefficient ring (the ring of integers of a finite extension of ℚ_ℓ), ν ≥ 1, t ≥ 1 and 0 ≤ e < t. Write cyc for the ℓ-adic cyclotomic character, ρ = cyc^{−e} for the action on the Tate twist (O/ℓ^ν)(−e), and d(g) = cyc(g)^{−e} − 1. Let (w_j, τ_j, φ_j)_{j ∈ J}, a ∈ Gal(Ω/E), types ty_j and constants h, c form a prime triangle at level ℓ^ν (J finite and totally ordered). Let Z be an O-submodule of the Selmer module of locally constant cocycles Gal(Ω/E) → (O/ℓ^ν)(−e) that are unramified outside the places above ℓ and the places w_j and their conjugates w̄_j (no further local conditions). Assume that every element z of Z that is a coboundary, i.e. z(g) = d(g)·m for some m and all g, satisfies d(a)·z(g) = 0 for all g. Let b be a number with length(Z / (Z ∩ Z_crys)) + length(odd classes of (O/ℓ^ν)(−e)) ≤ b, where Z_crys is the module of functions obeying the crystalline relations of the twist at the chosen decomposition groups above ℓ. Then Z has triangle cost b for the doubled families (τ_{j,±}), (φ_{j,±}) (with τ_{j,+} = τ_j and τ_{j,−} = (τ_j^{−1})^c, likewise for φ), the index set I = {j : ty_j = e} and the constant C = ℓ^h; the witnessing subset may be taken to be the local set L_e above ℓ at which the odd classes are asked to vanish.",
+  "corrected": "Let E be the CM field of the data, Ω its algebraic closure with complex conjugation c acting on Gal(Ω/E) by g ↦ g^c, ℓ a prime, O a coefficient ring (the ring of integers of a finite Galois extension of ℚ_ℓ inside ℚ̄_ℓ), ν ≥ 1, t ≥ 1 and 0 ≤ e < t. Write cyc for the ℓ-adic cyclotomic character, ρ = cyc^{−e} for the action on the Tate twist (O/ℓ^ν)(−e), and d(g) = cyc(g)^{−e} − 1. Let (w_j, τ_j, φ_j)_{j ∈ J}, a ∈ Gal(Ω/E), types ty_j and constants h, c form a prime triangle at level ℓ^ν (J finite and totally ordered). Let Z be an O-submodule of the Selmer module of locally constant cocycles Gal(Ω/E) → (O/ℓ^ν)(−e) that are unramified outside the places above ℓ and the places w_j and their conjugates w̄_j (no further local conditions). Assume that every element z of Z that is a coboundary, i.e. z(g) = d(g)·m for some m and all g, satisfies d(a)·z(g) = 0 for all g. Let b be a number with length(Z / (Z ∩ Z_crys)) + length(locally constant (O/ℓ^ν)(−e)-valued cocycles unramified outside ℓ and vanishing on L_e, with z(g^c) = −z(g) required only for e > 0) ≤ b, where Z_crys is the module of functions obeying the crystalline relations of the twist at the chosen decomposition groups above ℓ. Then Z has triangle cost b for the doubled families (τ_{j,±}), (φ_{j,±}) (with τ_{j,+} = τ_j and τ_{j,−} = (τ_j^{−1})^c, likewise for φ), the index set I = {j : ty_j = e} and the constant C = ℓ^h; the witnessing subset may be taken to be the local set L_e above ℓ at which the odd classes are asked to vanish.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "The coefficient field must be Galois over ℚ_ℓ.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "The theorem's section fixes O : CoeffRing ℓ, whose definition in StableLattice.lean:38 ranges over finite Galois intermediate fields of ℚ̄_ℓ over ℚ_ℓ.",
+    "fix_old": "finite extension of ℚ_ℓ",
+    "fix_new": "finite Galois extension of ℚ_ℓ inside ℚ̄_ℓ"
+   },
+   {
+    "what": "The phrase “odd classes” applies a parity condition even at e = 0.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "The bound uses shaOdd, and its intersection imposing z(g^c) = −z(g) is indexed by proofs of e ≠ 0, so at e = 0 every cocycle satisfying the ramification and vanishing conditions is included (SelmerDefs.lean:89–97).",
+    "fix_old": "length(odd classes of (O/ℓ^ν)(−e))",
+    "fix_new": "length(locally constant (O/ℓ^ν)(−e)-valued cocycles unramified outside ℓ and vanishing on L_e, with z(g^c) = −z(g) required only for e > 0)"
+   }
+  ]
+ },
+ "inner_adjoint_comparisonForm": {
+  "english": "Fix admissible data, 1 ≤ j ≤ m, a twist ϑ and κ ∈ ℂ. Suppose that for every choice i and every g ∈ U(W_j)(𝔸_f), F♮_i(g) = κ·K^ϑ_i(g), where K^ϑ_i is the coset kernel sum of the twisted auxiliary pair (W_j, V_j) for ϑ with the big character of (ϑ, j), the stacked matrix of the splitting of V_j for ϑ over the generic scalar for i, the standard inclusion, and the line multipliers of (ϑ, j, i) as coefficients. Then for every good form F on U(W_j) and every table ζ, conj(κ)·⟨F, u_ϑ*(Ξ_ϑ ζ)⟩ = #Γ·g^{loss}·conj(β₁)·∑_i conj(β_{L_i})·∫_{[U(W_j)]} conj(F(g)F♮_i(g))·θ°(ζ(i,·))(g) dg, where Γ is the congruence group of the untwisted splitting (r×r matrices modulo ϖ² congruent to 1 modulo ϖ), g = g₀g₁ and 'loss' is the loss exponent of the untwisted splitting, β₁ is the line scale, β_{L_i} is the Weil scalar of the glued lattice of i at the trivial twist, and the integral is for the quotient measure of U(W_j).",
+  "corrected": "Fix admissible data, 1 ≤ j ≤ m, a twist ϑ and κ ∈ ℂ. Suppose that for every choice i and every g ∈ U(W_j)(𝔸_f), F♮_i(g) = κ·K^ϑ_i(g), where K^ϑ_i is the coset kernel sum for (W_j, V″), formed from the ϑ-twisted auxiliary pair (W_j, V_j) using the large summand V″ of V_j with the big character of (ϑ, j), the stacked matrix of the splitting of V_j for ϑ over the generic scalar for i, the standard inclusion, and the line multipliers of (ϑ, j, i) as coefficients. Then for every good form F on U(W_j) and every table ζ, conj(κ)·⟨F, u_ϑ*(Ξ_ϑ ζ)⟩ = #Γ·g^{loss}·conj(β₁)·∑_i conj(β_{L_i})·∫_{[U(W_j)]} conj(F(g)F♮_i(g))·θ°(ζ(i,·))(g) dg, where Γ is the congruence group of the untwisted splitting (r×r matrices modulo ϖ² congruent to 1 modulo ϖ), g = g₀g₁ and 'loss' is the loss exponent of the untwisted splitting, β₁ is the line scale, β_{L_i} is the Weil scalar of the glued lattice of i at the trivial twist, and the integral is for the quotient measure of U(W_j).",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "The summed kernels pair W_j with V″, the large summand of V_j.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "`cosetKernelSum` obtains its second space from `modKernelI` and the column index of `stackOverGenScalar`, which is `BigIndex j` for V″. The full `D.auxPair ϑ j` supplies the auxiliary data.",
+    "fix_old": "the coset kernel sum of the twisted auxiliary pair (W_j, V_j) for ϑ",
+    "fix_new": "the coset kernel sum for (W_j, V″), formed from the ϑ-twisted auxiliary pair (W_j, V_j) using the large summand V″ of V_j"
+   }
+  ]
+ },
+ "normSqAt_comparisonForm_le": {
+  "english": "Fix admissible data and 1 ≤ j ≤ m. For every table ζ and every automorphism σ of ℂ, h_j·‖Ξ_1 ζ‖²_σ ≤ exp(2rB₀)·∑_a ‖σ(ζ_a)‖², where Ξ_1 is the comparison map at the trivial twist, h_j the small hook number, B₀ the budget per direction, ‖·‖² on vectors the Gram norm of Weyl's lattice, and ‖Φ‖²_σ the class sum of the Gram norms of the conjugated values of Φ.",
+  "corrected": "Fix admissible data and 1 ≤ j ≤ m. For every table ζ and every automorphism σ of ℂ, h_j·‖Ξ_1 ζ‖²_σ ≤ exp(2rB₀)·∑_a ‖σ(ζ_a)‖², where Ξ_1 is the comparison map at the trivial twist, h_j the small hook number, B₀ the budget per direction, ‖·‖² on vectors the squared Gram norm of Weyl's lattice, and ‖Φ‖²_σ the class sum of the squared Gram norms of the conjugated values of Φ.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "The English gloss identifies the squared vector norm with the Gram norm itself.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "The right-hand side sums weylNormSq, the quadratic form Re(ξ*Gξ). The superscript ² matches Lean, but the prose identifies that quantity with its square root.",
+    "fix_old": "the Gram norm of Weyl's lattice",
+    "fix_new": "the squared Gram norm of Weyl's lattice"
+   },
+   {
+    "what": "The English describes the left-hand side as a class sum of unsquared Gram norms.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "LevelForm.normSqAt applies classSum to weylNormSq (σ ∘ φ g), so each conjugated value contributes its squared Gram norm.",
+    "fix_old": "the class sum of the Gram norms",
+    "fix_new": "the class sum of the squared Gram norms"
+   }
+  ]
+ },
+ "prod_mul_volume_inter_slab": {
+  "english": "Let P > 1 be real, N ≥ 1, q = P^N, k ≥ 0, and let a parity (even/odd) be given for each letter j ∈ ℤ/N. Let Φ be the linear map on ℝ^{{0,…,k−1} × ℤ/N} given by Φ(ν)(b, j) = P ν(b, j+1) − ν(b, j) for even j and −(P ν(b, j+1) − ν(b, j)) for odd j. The interlacing cone consists of the ν such that, for every letter j and every consecutive pair (b, b+1), Φ(ν)(b+1, j) ≤ ν(b, j) − ν(b+1, j) if j is even and Φ(ν)(b, j) ≤ ν(b, j) − ν(b+1, j) if j is odd. Let Ω be any set with Φ(ν) ∈ Ω ⟺ ν in the interlacing cone, for all ν. Then for every D: ℤ/N → ℝ, writing Σ_D for the set of β ≥ 0 with ∑_b β(b, j) ∈ [D_j − 1, D_j] for every j, we have ∏_{l=1}^{k} (q^l − 1)/(q − 1) · vol(Ω ∩ Σ_D) = vol(Σ_D).",
+  "corrected": "Let P > 1 be real, N ≥ 1, q = P^N, k ≥ 0, and let a parity (even/odd) be given for each letter j ∈ ℤ/N. Let Φ be the linear map on ℝ^{{0,…,k−1} × ℤ/N} given by Φ(ν)(b, j) = P ν(b, j+1) − ν(b, j) for even j and −(P ν(b, j+1) − ν(b, j)) for odd j. The interlacing cone consists of the ν such that, for every letter j and every consecutive pair (b, b+1), Φ(ν)(b+1, j) ≤ ν(b, j) − ν(b+1, j) if j is even and Φ(ν)(b, j) ≤ ν(b, j) − ν(b+1, j) if j is odd. Let Ω be any set with Φ(ν) ∈ Ω ⟺ ν in the interlacing cone, for all ν. Then for every D: ℤ/N → ℝ, writing Σ_D for the set of β ≥ 0 with ∑_b β(b, j) ∈ [D_j − 1, D_j] for every j, we have ∏_{l=1}^{k} (q^l − 1)/(q − 1) · vol(Ω ∩ Σ_D) = vol(Σ_D).",
+  "verdict": "match",
+  "confirmed": []
+ },
+ "sum_blockLoss_le": {
+  "english": "Let V be an auxiliary pair with labels c apt for a twist ϑ, R a row of rank r and type t, and for x ∈ Y let R'_x be labelled columns for V with labels the twisted labels times (X − 1)^t (with common jumps and ramification set). Fix an identification of the index set with one block of size r and t blocks of size 1, and π ∈ Y. Then for every sufficiently large coefficient ring O the following holds. Let T be a lattice representation of rank r and T₀ a stable lattice in R such that T and T₀ agree on the decomposition groups at the places above ℓ; let u_x be stable lattices in R'_x with u_π block diagonal with blocks T, cyc^0, …, cyc^{−(t−1)}; and let M_i be any natural numbers, one for each block i. For a block i, its loss is the length of the module of cocycles of block i modulo ℓ^{M_i} which obey every linear relation among the u_x(g) − 1 valid for all x, modulo those obeying the crystalline relations at the places above ℓ. Then the sum over the t + 1 blocks of the normalised lengths of these losses is at most 4·r·f·loss_ℓ.",
+  "corrected": "Let V be an auxiliary pair of ranks r and r + t with labels c apt for a twist ϑ, R a row of rank r and type t, and for x in a finite set Y let R'_x be labelled columns for V with labels the twisted labels times (X − 1)^t (with common jumps and ramification set). Fix an identification of the index set with one block of size r and t blocks of size 1, and π ∈ Y. Then for every sufficiently large coefficient ring O the following holds. Let T be a lattice representation of rank r and T₀ a stable lattice in R such that T and T₀ agree on the decomposition groups at the places above ℓ; let u_x be stable lattices in R'_x with u_π block diagonal with blocks T, cyc^0, …, cyc^{−(t−1)}; and let M_i be any natural numbers, one for each block i. For a block i, its loss is the length of the module of cocycles of block i modulo ℓ^{M_i} which obey every linear relation among the u_x(g) − 1 valid for all x, modulo those obeying the crystalline relations at the places above ℓ. Then the sum over the t + 1 blocks of the normalised lengths of these losses is at most 4·r·f·loss_ℓ.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "Lean requires the column index set Y to be finite.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "The section declares `[Fintype Y]`, which `sum_blockLoss_le` uses through `relLength_obeyingCocycles_le`, and the English places no finiteness condition on Y.",
+    "fix_old": "for x ∈ Y",
+    "fix_new": "for x in a finite set Y"
+   },
+   {
+    "what": "The two ranks of the auxiliary pair must equal the row and column ranks, respectively.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "The declaration shares the row index r and column index n with `AuxPair D.E r n`, and the `RowBlockIndex` equivalence gives `card n = card r + t`. `IsLabelledColumn` alone allows the representation to have a separate rank.",
+    "fix_old": "an auxiliary pair",
+    "fix_new": "an auxiliary pair of ranks r and r + t"
+   }
+  ]
+ },
+ "tableTheta_adjoint_eq_zero": {
+  "english": "Fix admissible data, 1 ≤ j ≤ m and a twist ϑ. Let w be a split place different from the places excluded for the auxiliary pair (w off the chosen places, the places of ϑ and their conjugates), and let Ξ be a form on V_j for ϑ that lies in the image of e₀, is killed by the Hecke polynomial operator H_w evaluated at the test value X_w, and is orthogonal to the image of the good lift u_ϑ. Let ζ = Ξ_ϑ*Ξ be the image of Ξ under the adjoint of the comparison map. Then for every choice i and every g ∈ U(W_j)(𝔸_f), θ°(ζ(i,·))(g) = 0.",
+  "corrected": "Fix admissible data, 1 ≤ j ≤ m and a twist ϑ. Let w be a split place different from the places excluded for the auxiliary pair (w off the chosen places, the places of ϑ and their conjugates), and let Ξ be a form on V_j for ϑ that lies in the image of e₀, is killed by the Hecke polynomial operator H_w evaluated at the test value X_w, and is orthogonal to the image of the good lift u_ϑ. Let ζ = Ξ_ϑ*Ξ be the image of Ξ under the adjoint of the comparison map. Then for every choice i and every g ∈ U(W_j)(𝔸_f), θ°(ζ(i,·))(g) = 0.",
+  "verdict": "mismatch",
+  "confirmed": []
+ },
+ "thetaTerm_stdDatum_spec": {
+  "english": "Let E be a CM field, A a set of finite places of E disjoint from its conjugate, F the product of the completions of E at a finite set P of places, and π: 𝔸_{E,f} → F a ring map that reads the components at A (π is continuous with a continuous additive section σ satisfying σ(π x) = 1_A·x, and π(x) is integral iff x is integral at A). Let X be a hermitian space with an adapted splitting X = V′-part ⊕ b hyperbolic planes, with associated integral frame (K, I) over F, and let V be the second space of the dual pair (X, V). Let χ be a character of the units of the integers of F, ε ∈ ℂ, N a matrix over F, and let Φ be the Schwartz–Bruhat function on matrices y over F given by Φ(y) = ε·χ⁻¹(det(y·(K|I)·N)) if y is integral and det(y·(K|I)·N) is a unit, and Φ(y) = 0 otherwise. Let v be a rapidly decreasing Fock vector, f = v ⊗ Φ ⊗ vac the datum at the finite set of places, β a character and β′ = β·υ_{U(1)}^b, where υ_{U(1)} is the restriction of the splitting character υ to the norm-one ideles. Fix c, z, q ∈ GL_b(𝔸_E), g, and put p = n(c,z)·m(q,g). Then: (1) the theta terms of the theta integral of f (with characters β′, γ) at p are integrable over the stabiliser quotient, with absolutely summable integrals; (2) for every rational point x, writing x′ for its adelic coordinate vector, and Y with x′·q = s·Y (s the scaling idele), for every k in the stabiliser group, with y = (finite part of k)⁻¹·(finite part of Y), the theta term at x and k equals ψ(½·tr(z·x*Jx)) · γ_V(det q)⁻¹ · |det q|^{(rk)/2} · [1_{y integral} · (vacuum factor) · θ_{W₁}(finite slice y′ ↦ 1_O(y′)·ε·χ⁻¹(det((π(y) | y′)·N)), point x′·c*·(standard form), (g,k), real slice of v at k⁻¹·Y)]; (3) for every sign vector t′ and hermitian b×b matrix T over E such that T is not represented by the diagonal sign form t′ at some real place, if the real slices of v are supported on points x′ whose Gram matrix x′*·diag(t)·x′ is represented by t′, then the Fourier coefficient of index j·T of the theta integral of f at p vanishes.",
+  "corrected": "Let E be a CM field equipped with Weil data, including the requirement that E contain a primitive 5040th root of unity, A a set of finite places of E disjoint from its conjugate, F the product of the completions of E at a nonempty finite set P of finite places, and π: 𝔸_{E,f} → F a ring map that reads the components at A (π is continuous with a continuous additive section σ satisfying σ(π x) = 1_A·x, and π(x) is integral iff x is integral at A). Let X be a hermitian space with an adapted splitting X = V′-part ⊕ b hyperbolic planes, with associated integral frame (K, I) over F, and let V be the second space of the dual pair (X, V), with a chosen adelic frame in which its form is diag(t) at every archimedean place and the identity at every finite place. Let χ be a character of the units of the integers of F, ε ∈ ℂ, N a matrix over F, and let Φ be the Schwartz–Bruhat function on matrices y over F given by Φ(y) = ε·χ⁻¹(det(y·(K|I)·N)) if y is integral and det(y·(K|I)·N) is a unit, and Φ(y) = 0 otherwise. Let v be a rapidly decreasing Fock vector, f = v ⊗ Φ ⊗ vac the datum at the finite set of places, β and γ continuous unitary characters of the norm-one ideles trivial on rational norm-one elements, and β′ = β·υ_{U(1)}^b, where υ_{U(1)} is the restriction of the splitting character υ to the norm-one ideles. Fix an adelic rk(W₁)×b matrix c, an adelic b×b matrix z, q ∈ GL_b(𝔸_E), and g in the adelic unitary group of the complementary space W₁, and put p = n(c,z)·m(q,g). Then: (1) the theta terms of the theta integral of f (with characters β′, γ) at p have a sum of absolute values over all rational matrices x with finite integral on [U(V)] = U(V)(E)∖U(V)(𝔸_E); (2) for every rational point x, writing x′ for its adelic coordinate vector, and Y with x′·q = s·Y (s the scaling idele), for every k in the stabiliser group, with y = (finite part of k)⁻¹·(finite part of Y), the theta term at x and k equals ψ(½·tr(z·x*Jx)) · γ_V(det q)⁻¹ · |det q|^{(rk)/2} · [1_{y integral} · (vacuum factor) · θ_{W₁}(finite slice y′ ↦ 1_O(y′)·ε·χ⁻¹(det((π(y) | y′)·N)), point x′·c*·(standard form), (g,k), real slice of v at k⁻¹·Y)]; (3) for every sign vector t′ and hermitian b×b matrix T over E such that T is not represented by the diagonal sign form t′ at some real place, if the real slices of v are supported on points x′ whose Gram matrix x′*·diag(t)·x′ is represented by t′, then the Fourier coefficient of index j·T of the theta integral of f at p vanishes.",
+  "verdict": "mismatch",
+  "confirmed": [
+   {
+    "what": "Lean requires Weil data on E, including the stably unramified condition.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "The section requires `[WeilData E]`, which extends `StablyUnram E` and therefore requires E to contain a primitive 5040th root of unity.",
+    "fix_old": "Let E be a CM field",
+    "fix_new": "Let E be a CM field equipped with Weil data, including the requirement that E contain a primitive 5040th root of unity"
+   },
+   {
+    "what": "The local product must be nontrivial, so P must be nonempty.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "The lemma explicitly requires `Nontrivial (LocProd P)`, and `LocProd` is a product of fields indexed by the finite places in P, so an empty P gives a one-element ring.",
+    "fix_old": "a finite set P of places",
+    "fix_new": "a nonempty finite set P of finite places"
+   },
+   {
+    "what": "V comes with an adelic frame that puts its form in standard form at every place.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "`Space.gram_point` requires the chosen adelic frame of V to carry its Gram matrix to `stdForm E t`, which is diag(t) at infinity and the identity at finite places.",
+    "fix_old": "let V be the second space of the dual pair (X, V)",
+    "fix_new": "let V be the second space of the dual pair (X, V), with a chosen adelic frame in which its form is diag(t) at every archimedean place and the identity at every finite place"
+   },
+   {
+    "what": "Both β and γ are continuous unitary characters of the norm-one ideles that are trivial on rational points.",
+    "status": "confirmed",
+    "severity": "B_missing_hypothesis",
+    "reason": "`thetaIntegral` takes both character arguments in `AutChar E`, the continuous circle-valued characters of the norm-one ideles that are trivial on rational points.",
+    "fix_old": "β a character and β′",
+    "fix_new": "β and γ continuous unitary characters of the norm-one ideles trivial on rational norm-one elements, and β′"
+   },
+   {
+    "what": "The radical parameter c is a rectangular adelic matrix.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "`radicalElt` takes c of size rk(W₁)×b and z of size b×b, both without an invertibility condition, while `levi` takes q in GL_b and g in the adelic unitary group of W₁.",
+    "fix_old": "Fix c, z, q ∈ GL_b(𝔸_E), g, and put",
+    "fix_new": "Fix an adelic rk(W₁)×b matrix c, an adelic b×b matrix z, q ∈ GL_b(𝔸_E), and g in the adelic unitary group of the complementary space W₁, and put"
+   },
+   {
+    "what": "Clause (1) integrates the sum of the absolute values of the rationally indexed terms over the full rational unitary quotient of V.",
+    "status": "confirmed",
+    "severity": "A_wrong",
+    "reason": "`HasIntegrableTerms` integrates the sum of the norms over `V.quotMeasure` for U(V)(E)∖U(V)(𝔸_E), and the stabiliser quotient enters in the separate unfolding lemma `centreCoeff_eq_integral_stabilizer`.",
+    "fix_old": "are integrable over the stabiliser quotient, with absolutely summable integrals",
+    "fix_new": "have a sum of absolute values over all rational matrices x with finite integral on [U(V)] = U(V)(E)∖U(V)(𝔸_E)"
+   },
+   {
+    "what": "Clause (2) uses the full adelic unitary group of V as the domain of k.",
+    "status": "confirmed",
+    "severity": "C_special_case",
+    "reason": "`thetaTerm` takes k in the full adelic unitary group, so a stabiliser restriction gives a valid specialization but leaves out the values at general coset representatives used in the integrals.",
+    "fix_old": "the stabiliser group",
+    "fix_new": "the adelic unitary group of V"
+   },
+   {
+    "what": "The finite slice uses the inverse character extended by zero outside the integral units.",
+    "status": "confirmed",
+    "severity": "D_underspecified",
+    "reason": "`invOnUnits` supplies the zero value at nonunit determinants, which can occur even for integral y′, and the earlier zero clause defines Φ without defining χ⁻¹ on those arguments.",
+    "fix_old": "χ⁻¹(det((π(y) | y′)·N))",
+    "fix_new": "(χ⁻¹ extended by zero off O_F^×)(det((π(y) | y′)·N))"
+   }
+  ]
+ }
+}

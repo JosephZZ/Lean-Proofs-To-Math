@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "paper": {
+      "type": "string",
+      "minLength": 1
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {"enum": ["structural", "detail"]},
+          "text": {"type": "string", "minLength": 1}
+        },
+        "required": ["kind", "text"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "paper",
+    "gaps"
+  ],
+  "additionalProperties": false
+}

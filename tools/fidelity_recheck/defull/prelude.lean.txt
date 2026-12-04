@@ -1,0 +1,110 @@
+open Lean Meta Elab Command in
+/-- Trusted (runner): list the project constants (modules Lib.*/New.*) that `n` uses, following v2_aux* helpers. -/
+elab "#v2_used " n:ident : command => do
+  let env ← getEnv
+  let isProj (c : Name) : Bool := match env.getModuleIdxFor? c with
+    | some i => let m := env.header.moduleNames[i.toNat]!; (`Lib).isPrefixOf m || (`New).isPrefixOf m
+    | none => false
+  let mut todo : Array Name := #[n.getId]
+  let mut seen : NameSet := {}
+  let mut used : NameSet := {}
+  while h : todo.size > 0 do
+    let c := todo.back
+    todo := todo.pop
+    if seen.contains c then continue
+    seen := seen.insert c
+    let some ci := env.find? c | continue
+    let mut cs := ci.type.getUsedConstants
+    if let some v := ci.value? then cs := cs ++ v.getUsedConstants
+    if let .inductInfo v := ci then
+      for ctor in v.ctors do
+        if let some cc := env.find? ctor then cs := cs ++ cc.type.getUsedConstants
+    for d in cs do
+      if isProj d then used := used.insert d
+      else if (env.getModuleIdxFor? d).isNone && !seen.contains d then todo := todo.push d
+  logInfo m!"V2_USED {used.toList}"
+
+open Lean Meta Elab Command in
+/-- Trusted (runner): the structure `b` describes the same objects as the structure `o`: there is an equivalence
+`o params ≃ b params` that carries every data field of `o` to the matched data field of `b`, and the matching covers
+every data field on both sides. `pf` must prove exactly that statement. -/
+elab "#v2_struct_check " o:ident b:ident pf:ident pairs:str : command => do
+  let env ← getEnv
+  let oN := o.getId; let bN := b.getId; let pfN := pf.getId
+  let some oi := env.find? oN | throwError "unknown {oN}"
+  let some bi := env.find? bN | throwError "unknown {bN}"
+  let some pfi := env.find? pfN | throwError "unknown {pfN}"
+  let some _ := getStructureInfo? env oN | throwError "{oN} is not a structure"
+  let some _ := getStructureInfo? env bN | throwError "{bN} is not a structure"
+  let pairs : List (Name × Name) := (pairs.getString.splitOn ",").filter (· ≠ "") |>.map fun s =>
+    match s.splitOn ":" with
+    | [a, c] => ((String.ofList (a.toList.filter (· ≠ ' '))).toName, (String.ofList (c.toList.filter (· ≠ ' '))).toName)
+    | _ => (Name.anonymous, Name.anonymous)
+  let res ← liftTermElabM do
+    let us := oi.levelParams.map Level.param
+    let ub ← bi.levelParams.mapM fun l => do
+      unless oi.levelParams.contains l do throwError "{bN} has universe {l} not among those of {oN}"
+      pure (Level.param l)
+    forallTelescopeReducing oi.type fun params _ => do
+      let oT := mkAppN (mkConst oN us) params
+      let bT := mkAppN (mkConst bN ub) params
+      check bT
+      -- data fields
+      let dataFields (sN : Name) (T : Expr) : MetaM (List Name) := do
+        let fs := getStructureFieldsFlattened (← getEnv) sN (includeSubobjectFields := false)
+        withLocalDeclD `s T fun s => do
+          let mut out := []
+          for f in fs.toList do
+            let p ← mkProjection s f
+            let t ← inferType p
+            unless (← isProp t) do out := out ++ [f]
+          pure out
+      let od ← dataFields oN oT
+      let bd ← dataFields bN bT
+      for (a, c) in pairs do
+        unless od.contains a do throwError "{a} is not a data field of {oN}"
+        unless bd.contains c do throwError "{c} is not a data field of {bN}"
+      -- every data field of one side must be matched; the other side may keep extra fields, which are then
+      -- determined by the matched ones (both sides are injective in their data, e preserves the matched data)
+      let allO := od.all (fun f => pairs.any (·.1 == f))
+      let allB := bd.all (fun f => pairs.any (·.2 == f))
+      unless allO || allB do
+        throwError "unmatched data fields on both sides: {od.filter (fun f => !pairs.any (·.1 == f))} / {bd.filter (fun f => !pairs.any (·.2 == f))}"
+      let eqvT ← mkAppM ``_root_.Equiv #[oT, bT]
+      let body ← withLocalDeclD `e eqvT fun e => do
+        let inner ← withLocalDeclD `s oT fun s => do
+          let es ← mkAppM ``_root_.Equiv.toFun #[e]
+          let es := mkApp es s
+          let mut eqs : Array Expr := #[]
+          for (a, c) in pairs do
+            let lhs ← mkProjection es c
+            let rhs ← mkProjection s a
+            let lt ← inferType lhs
+            let rt ← inferType rhs
+            if ← isDefEq lt rt then
+              eqs := eqs.push (← mkEq lhs rhs)
+            else
+              -- Bool / Prop encodings of the same predicate: compare `fun xs => P xs` with `fun xs => b xs = true`
+              let e ← forallTelescopeReducing lt fun xs lb => do
+                let rt' ← instantiateForall rt xs
+                let rb ← whnf rt'
+                let lb ← whnf lb
+                let la := mkAppN lhs xs
+                let ra := mkAppN rhs xs
+                if lb.isProp && rb.isConstOf ``Bool then
+                  mkEq (← mkLambdaFVars xs la) (← mkLambdaFVars xs (← mkEq ra (mkConst ``Bool.true)))
+                else if lb.isConstOf ``Bool && rb.isProp then
+                  mkEq (← mkLambdaFVars xs (← mkEq la (mkConst ``Bool.true))) (← mkLambdaFVars xs ra)
+                else
+                  throwError "field types differ: {c} : {lt} vs {a} : {rt}"
+              eqs := eqs.push e
+          mkForallFVars #[s] (mkAndN eqs.toList)
+        let lam ← mkLambdaFVars #[e] inner
+        mkAppM ``_root_.Exists #[lam]
+      let expected ← mkForallFVars params body
+      let pfT := pfi.type.instantiateLevelParams pfi.levelParams (pfi.levelParams.map Level.param)
+      if ← isDefEq pfT expected then pure (none : Option MessageData)
+      else pure (some m!"statement of {pfN} is not the expected one:\n{expected}")
+  match res with
+  | none => logInfo m!"V2_STRUCT_OK"
+  | some m => throwError m

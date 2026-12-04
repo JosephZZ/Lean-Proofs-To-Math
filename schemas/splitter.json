@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "known_claim": {
+      "type": "object",
+      "properties": {
+        "kind": {"enum": ["mathlib", "paper", "book"]},
+        "citation": {"type": "string", "pattern": "\\S"},
+        "mathlib_name": {"type": "string", "pattern": "\\S"},
+        "theorem_ref": {"type": "string", "pattern": "\\S"}
+      },
+      "required": ["kind", "citation"],
+      "if": {"properties": {"kind": {"const": "mathlib"}}},
+      "then": {"required": ["mathlib_name"]},
+      "else": {"required": ["theorem_ref"]},
+      "additionalProperties": false
+    }
+  },
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "precise_statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "core_idea": {
+          "type": "string",
+          "minLength": 1
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1
+              },
+              "precise_statement": {
+                "type": "string",
+                "minLength": 1
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1
+              },
+              "importance": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "known_claim": {
+                "$ref": "#/$defs/known_claim"
+              }
+            },
+            "required": [
+              "name",
+              "statement",
+              "precise_statement",
+              "role",
+              "importance"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "existing": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "name",
+              "role"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "destination": {
+                "enum": [
+                  "child_unit",
+                  "existing_unit",
+                  "theorem_library",
+                  "definition_library",
+                  "bookkeeping",
+                  "mathlib",
+                  "shell"
+                ]
+              },
+              "target": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "name",
+              "destination"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "library": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "library": {
+                "enum": [
+                  "theorems",
+                  "definitions",
+                  "bookkeeping"
+                ]
+              },
+              "text": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "version": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "human_name": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "name",
+              "library",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "proof_outline": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "statement",
+        "precise_statement",
+        "core_idea",
+        "children",
+        "existing",
+        "references",
+        "rows",
+        "library",
+        "proof_outline"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "self_known_claim": {"$ref": "#/$defs/known_claim"},
+        "reason": {"type": "string", "pattern": "\\S"}
+      },
+      "required": ["self_known_claim", "reason"],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "nav": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "required": [
+        "nav"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

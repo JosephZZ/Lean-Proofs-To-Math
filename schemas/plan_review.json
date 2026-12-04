@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "decision": {"enum": ["approve", "revise"]},
+        "feedback": {"type": "string"}
+      },
+      "required": ["decision", "feedback"],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "nav": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "items": {"type": "string", "minLength": 1}
+          }
+        }
+      },
+      "required": ["nav"],
+      "additionalProperties": false
+    }
+  ]
+}

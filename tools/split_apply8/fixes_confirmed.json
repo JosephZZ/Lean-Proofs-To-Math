@@ -1,0 +1,1064 @@
+{
+ "fixes": [
+  {
+   "unit_of_origin": "U0.3 (Data.short_forms): The index bound requires the twist to be m-fold.",
+   "old": "every twist ϑ of modulus prime to ℓ",
+   "new": "every m-fold twist ϑ of modulus prime to ℓ"
+  },
+  {
+   "unit_of_origin": "U0.3.1.3 (Data.exists_isAdmissibleComb_unfolding): The period hypothesis integrates over the full adelic group modulo the rational Bessel subgroup.",
+   "old": "over the rational points of the Bessel subgroup of the grading",
+   "new": "over the quotient of U(Y_k)(𝔸) under the left action of the rational points of the Bessel subgroup of the grading"
+  },
+  {
+   "unit_of_origin": "U0.3.1.3 (Data.exists_isAdmissibleComb_unfolding): The tower comes from fixed admissible data D, and the grading uses their prescribed Gram parameter N.",
+   "old": "Fix a grading of the hermitian space Y_k",
+   "new": "For fixed admissible data D with tower (Y_i)_i and level prime N, fix a grading of the hermitian space Y_k with Gram parameter N"
+  },
+  {
+   "unit_of_origin": "U0.3.1.3.1 (Data.exists_stage_cut): The stage index must precede the final stage.",
+   "old": "a stage k of the chain of lifts",
+   "new": "a stage k of the chain of lifts with 0 ≤ k < m, where m is the number of lifts"
+  },
+  {
+   "unit_of_origin": "U0.3.1.3.1.1 (Data.hasNearLines_of_unfoldStage_ne_zero): The denominator of the reference idele is conjugated.",
+   "old": "𝔞 = α/π̄_g",
+   "new": "𝔞 = α/χ̄ (where χ is the chosen finite idele generating (π̄_g) and has component 1 at every place away from that ideal)"
+  },
+  {
+   "unit_of_origin": "U0.3.1.3.1.1 (Data.hasNearLines_of_unfoldStage_ne_zero): The adapted basis spans the full finite lattice at g.",
+   "old": "an adapted basis (b, β) of the string at g",
+   "new": "an adapted basis b of the full finite lattice at g (with β_i its diagonal entry at string index i)"
+  },
+  {
+   "unit_of_origin": "U0.3.1.4 (ArrowPair.integral_constTermAtT_mul): The declaration assumes a common CM field with a fixed CM type and Weil data.",
+   "old": "hermitian spaces with gradings",
+   "new": "hermitian spaces over a common CM field E containing a primitive 5040th root of unity and equipped with a fixed CM type and fixed Weil data, with gradings"
+  },
+  {
+   "unit_of_origin": "U0.3.2.1.1 (Parameters.exists_semilinear_isJetConjugate): The English omits the arithmetic conditions and cyclotomic tower that determine E and K.",
+   "old": "Let V be a standard hermitian space over E",
+   "new": "Fix natural numbers N₀, d and s with 18480 ∣ N₀, d prime, N₀ ∣ 2(d + 1), and N₀ ∤ d + 1. Set K = ℚ(√−d) and E = K(ζ_{N₁}), where ζ_{N₁} is a primitive N₁-th root of unity and N₁ = N₀ · 3^{ℓ+5} · 2^s with ℓ = ⌊log₃ s⌋ for s ≥ 1 and ℓ = 0 for s = 0. Let V be a standard hermitian space over E"
+  },
+  {
+   "unit_of_origin": "U0.3.2.1.1 (Parameters.exists_semilinear_isJetConjugate): The rank-one integrality and conjugate bounds require evaluation at points with zero archimedean component.",
+   "old": "the values of κ₀·vac on the standard line",
+   "new": "the values of κ₀·vac at finite adelic points of the standard line (embedded with zero archimedean component)"
+  },
+  {
+   "unit_of_origin": "U0.3.2.1.1.1 (Parameters.exists_isJetConjugate_generator): The English omits the divisibility, primality, and congruence conditions on N₀ and d.",
+   "old": "Fix parameters (N₀, d)",
+   "new": "Fix natural numbers N₀ and d with 18480 ∣ N₀, d prime, N₀ ∣ 2(d + 1), and N₀ ∤ d + 1"
+  },
+  {
+   "unit_of_origin": "U0.3.2.1.1.1.1 (Parameters.exists_finitePart_of_isTightFrame): The monomial sections require a normalized CM lattice for K.",
+   "old": "a CM lattice C",
+   "new": "a normalized CM lattice C for K (of Lean type CMLattice d)"
+  },
+  {
+   "unit_of_origin": "U0.3.3.1.1 (Data.chain₂_pairTranslates_eq_smul_chain): Places included in the vacuum projection",
+   "old": "the vacuum at the places dividing π",
+   "new": "the vacuum at all places above N"
+  },
+  {
+   "unit_of_origin": "U0.3.3.1.1 (Data.chain₂_pairTranslates_eq_smul_chain): Operators in the paired translates",
+   "old": "ω(last-column translate by −y/N, last-row translate by −conj(y/N))",
+   "new": "(ϱ_f(−y/N in the last column) ⊗ ϱ_f(−conj(y/N) in the last row))"
+  },
+  {
+   "unit_of_origin": "U0.3.3.1.1 (Data.chain₂_pairTranslates_eq_smul_chain): Stage-dependent power of the twist",
+   "old": "the theta kernel twisted by ϑ",
+   "new": "the theta kernel twisted by ϑ^{j+1}, as in the paired chain"
+  },
+  {
+   "unit_of_origin": "U0.3.3.1.1 (Data.chain₂_pairTranslates_eq_smul_chain): Places at which the last-column indicator is evaluated",
+   "old": "at the split places above N",
+   "new": "at the places in S"
+  },
+  {
+   "unit_of_origin": "U0.3.3.2.1 (Data.IsGoodDatum.mem_raises): The pointwise kernel bound takes a vector in the source weight representation as input.",
+   "old": "every form ξ on X_j",
+   "new": "every vector ξ in the source weight representation of U(X_j), with the pointwise kernel acting by its jet matrix"
+  },
+  {
+   "unit_of_origin": "U0.3.3.2.1 (Data.IsGoodDatum.mem_raises): The character for lift j+1 uses the (j+1)-st power of the twist.",
+   "old": "twisted by ϑ",
+   "new": "twisted by the character ϑ^{j+1}"
+  },
+  {
+   "unit_of_origin": "U0.3.3.2.1.1 (norm_schurJet_le): The target family must consist of chosen standard fillings.",
+   "old": "a family over the places of fillings",
+   "new": "a family over the places of chosen standard fillings"
+  },
+  {
+   "unit_of_origin": "U0.3.3.2.1.1 (norm_schurJet_le): The filling diagrams use heights strictly below the corresponding rank, with cutoff N for the target and |n| for the source.",
+   "old": "of the diagrams κ_τ with entries in n′ (the target filling). Let i be a family of standard fillings with entries in n (the source filling).",
+   "new": "of the diagrams κ_τ truncated to heights h < N, with entries in n′ (the target filling). Let i be a family of standard fillings of the diagrams κ_τ truncated to heights h < |n|, with entries in n (the source filling)."
+  },
+  {
+   "unit_of_origin": "U0.3.3.2.2 (Data.IsGoodDatum.exists_hecke_transfer): The step from X_e to X_{e+1} uses the twist ϑ^{e+1}.",
+   "old": "the e-th lift with the theta kernel twisted by ϑ",
+   "new": "the lift from X_e to X_{e+1} using the theta kernel for the character μ⁰_{e+1}·ϑ^{e+1}"
+  },
+  {
+   "unit_of_origin": "U0.3.3.3.1 (TwistingData.hasType_twisted_hecke): The list of twisting-data axioms omits the lower bound P ≥ 5.",
+   "old": "P = p^{o₀}",
+   "new": "P = p^{o₀} ≥ 5"
+  },
+  {
+   "unit_of_origin": "U0.3.3.3.1.1 (TwistingData.exists_depth_factorization): The upper bound r < k is missing.",
+   "old": "with a < r",
+   "new": "with a < r < k"
+  },
+  {
+   "unit_of_origin": "U0.3.3.3.1.1 (TwistingData.exists_depth_factorization): The twisting data’s parity assignment selects the direct or inverse-transpose action.",
+   "old": "for even s and g_s = ι_s((g⁻¹)ᵀ) for odd s",
+   "new": "when the twisting data mark s as even and g_s = ι_s((g⁻¹)ᵀ) when they mark s as odd"
+  },
+  {
+   "unit_of_origin": "U0.3.3.3.1.2 (TwistingData.exists_projector): The successor a′ must also be a valid coordinate index, so a cannot be the last index.",
+   "old": "Fix an index a and set a' = a + 1.",
+   "new": "Fix a coordinate index a with 0 ≤ a < k − 1 and set a′ = a + 1."
+  },
+  {
+   "unit_of_origin": "U0.3.3.3.1.3 (TwistingData.index_mul_finrank_excessCond_le): The twisting data must take values in the same field K used for the forms.",
+   "old": "and let K be a coefficient field of characteristic p.",
+   "new": "and let K be the coefficient field of the twisting data, of characteristic p."
+  },
+  {
+   "unit_of_origin": "U0.3.3.3.1.3.1.1 (TwistingData.root_lemma): The letter maps must be unital ring homomorphisms.",
+   "old": "letters ι_s : W → R",
+   "new": "unital ring homomorphisms ι_s : W → R"
+  },
+  {
+   "unit_of_origin": "U0.4.1.1.1.3 (Filling.IsFillingLevel.sum_blocks_le_topKernel): Lean separately assumes Weil data on E.",
+   "old": "Let S be an admissible filling datum",
+   "new": "Let S be an admissible filling datum over E, where E is equipped with Weil data"
+  },
+  {
+   "unit_of_origin": "U0.4.1.1.1.3 (Filling.IsFillingLevel.sum_blocks_le_topKernel): Lean requires integrality outside T for 1/g, 1/N, and the lattice-basis matrix and its inverse.",
+   "old": "Let T₀ be a finite set of units of E and t ∈ Eˣ.",
+   "new": "Assume that 1/g, 1/N, and every entry of the lattice-basis matrix and its inverse are integral at every finite place outside T. Let T₀ be a finite set of units of E and t ∈ Eˣ."
+  },
+  {
+   "unit_of_origin": "U0.4.1.1.1.4 (Filling.CharsAgree.exists_hasLevel): The English omits the filling datum that supplies N and the finite unipotent character.",
+   "old": "E is the CM field,",
+   "new": "For a fixed filling datum S of shape 𝔰 over the CM field E, with N and the finite unipotent character taken from S,"
+  },
+  {
+   "unit_of_origin": "U0.4.1.1.1.4 (Filling.CharsAgree.exists_hasLevel): The English leaves out the full orthogonal decomposition and the identity form on X₀.",
+   "old": "Let γ be a rational point of the unitary group.",
+   "new": "Let γ be a rational point of the unitary group of the orthogonal sum of the indicated hyperbolic planes, X₀, and Ez, with X₀ having the identity Gram matrix in its chosen E-basis."
+  },
+  {
+   "unit_of_origin": "U0.4.1.1.1.5 (Filling.energy_le_of_level_pairs): The English omits the requirement that E contain a primitive 5040th root of unity.",
+   "old": "Let the filling datum be admissible",
+   "new": "Let the filling datum over a CM field E containing a primitive 5040th root of unity be admissible"
+  },
+  {
+   "unit_of_origin": "U0.4.1.1.1.5.1 (Filling.enorm_amplitudeSum_le_classSize): The English omits the requirement that the ambient CM field E be stably unramified.",
+   "old": "Let the filling datum be admissible",
+   "new": "Let the filling datum be admissible over a stably unramified CM field E (that is, E contains a primitive 5040th root of unity)"
+  },
+  {
+   "unit_of_origin": "U0.4.1.1.1.5.1.1 (Filling.enorm_amplitudeSum_le_classSize_top): Lean separately assumes that the CM field E contains a primitive 5040th root of unity.",
+   "old": "Let S be an admissible filling datum",
+   "new": "Let E be a CM field containing a primitive 5040th root of unity, and let S be an admissible filling datum over E"
+  },
+  {
+   "unit_of_origin": "U0.4.1.1.1.5.1.3 (Filling.tsum_schurIntegral_le): The English omits the requirement that the CM field E contain a primitive 5040th root of unity.",
+   "old": "Let the filling datum be admissible",
+   "new": "Let E be a CM field containing a primitive 5040th root of unity, and let the filling datum over E be admissible"
+  },
+  {
+   "unit_of_origin": "U0.4.1.1.1.5.1.3.1 (exists_kernel_frameVolume_le): Lean requires X₀ to have positive rank because Shape includes a distinguished basis index k₀.",
+   "old": "the definite part X₀ of rank k with orthonormal basis",
+   "new": "the definite part X₀ of rank k ≥ 1 with orthonormal basis"
+  },
+  {
+   "unit_of_origin": "U0.4.1.1.1.5.2 (Filling.sum_pairWeight_le): The English omits the requirement that E contain a primitive 5040th root of unity.",
+   "old": "with E/E⁺ unramified at all finite places",
+   "new": "containing a primitive 5040th root of unity"
+  },
+  {
+   "unit_of_origin": "U0.5 (Data.integral_forms_long): The index condition ranges over all field embeddings into the completed algebraic closure of ℚ_ℓ.",
+   "old": "isomorphism ι : ℂ ≃ ℚ̄_ℓ",
+   "new": "field embedding ι : ℂ → ℂ_ℓ into the completed algebraic closure of ℚ_ℓ"
+  },
+  {
+   "unit_of_origin": "U0.5.1 (exists_isFitFamily): Clause (c) describes s as an L-value evaluation point.",
+   "old": "every point s",
+   "new": "each sign s ∈ {+1, −1}"
+  },
+  {
+   "unit_of_origin": "U0.5.1.2.3 (exists_anticyclotomic_twist): The field E must contain a primitive 5040-th root of unity.",
+   "old": "the CM field E with algebraic closure Ω",
+   "new": "the CM field E containing a primitive 5040-th root of unity, with algebraic closure Ω"
+  },
+  {
+   "unit_of_origin": "U0.5.1.2.3 (exists_anticyclotomic_twist): Lean requires z to belong to an individual inertia group. The normal subgroup generated by those groups can also contain products of their elements.",
+   "old": "lie in the normal subgroup generated by the inertia groups at the places of S₀ not dividing ℓ",
+   "new": "lie in the inertia group at some place of Ω over a place of S₀ not dividing ℓ"
+  },
+  {
+   "unit_of_origin": "U0.5.1.2.3 (exists_anticyclotomic_twist): Lean rescales the entire budget sum, so both determinant terms are measured in ℓ-adic valuation units.",
+   "old": "v_O(det(ρ_i(z) − 1)) + v_O(det(ρ_i(z^{−c}) − 1))",
+   "new": "v_ℓ(det(ρ_i(z) − 1)) + v_ℓ(det(ρ_i(z^{−c}) − 1))"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3 (denominatorLe_rowBudget): The pair V must have the same two ranks as O.",
+   "old": "a descent pair V with",
+   "new": "a descent pair V over E of the same ranks as O with"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2 (ribet_columns): Lean requires the index set Y to be finite.",
+   "old": "Let Y be a set",
+   "new": "Let Y be a finite set"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2 (ribet_columns): Lean requires every column u_x to have the same Hodge–Tate jump assignment J'.",
+   "old": "let u_x be a labelled column for V whose labels",
+   "new": "let u_x be a labelled column for V that shares a common Hodge–Tate jump assignment with all columns in the family and whose labels"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.1 (ribet_first_order): Lean requires L to be commutative.",
+   "old": "L an O-algebra",
+   "new": "L a commutative O-algebra"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.1 (ribet_first_order): The scaled-trace condition must hold for every g even when J is empty.",
+   "old": "𝒥 contains x ↦ p·tr u_x(g) and",
+   "new": "𝒥 contains x ↦ p·tr u_x(g) for every g. It also contains"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.1 (Lift.tame_types_exponent): The theorem quantifies over Lift.Pairing data at every finite level.",
+   "old": "every pairing Y × L → O(1)",
+   "new": "every Lift.Pairing of Y and L at every level m ≥ 0 (an O-linear form ψ : Y ⊗_O L → O(1), a ℤ_p-linear functional f : O → ℤ_p, and a crystalline cocycle d with values in (Y ⊗_O L)^∨(1) satisfying g·ψ − ψ = p^m d(g) for all g ∈ Γ)"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.1 (Lift.tame_types_exponent): The cup product takes values in the p^m-th roots of unity and bounds in discrete Q̄_p^×.",
+   "old": "under the pairing is a continuous coboundary",
+   "new": "under the pairing obtained by reducing f ∘ ψ modulo p^m and identifying (ℤ_p/p^m)(1) with the p^m-th roots of unity is the coboundary of a continuous 1-cochain Γ → Q̄_p^×, with discrete target and Galois action through j"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.1.1 (Lift.Pairing.ScaledCupBounds.of_isSafe): Lean requires an integral Tate-twisted form, a crystalline cocycle giving its divided equivariance defect, and a functional defining the reduced pairing.",
+   "old": "a pairing of Y and L modulo ℓ^m, with reduction",
+   "new": "a pairing of Y and L modulo ℓ^m consisting of an O-linear map ψ : Y ⊗_O L → O(1) over their common coefficient ring O, a crystalline cocycle β valued in Hom_O(Y ⊗_O L, O(1)) satisfying g·ψ − ψ = ℓ^m β(g) for every g ∈ Γ, and a ℤ_ℓ-linear functional f : O → ℤ_ℓ, with f(ψ(y ⊗ l)) taken modulo ℓ^m to give the reduction"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.1.2 (Lift.KummerChart.PairingSide.SidePairing.isSafe_of_exponents): The inequality must hold for every pair from the prescribed jump sets, which may include integers that are not actual Hodge–Tate jumps.",
+   "old": "all jumps u of Y and u′ of L at the letter σ^{−a}i",
+   "new": "all u and u′ in the respective prescribed jump sets of Y and L at the letter σ^{−a}i"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.2 (Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_cut_windows): The window-width inequality uses 4η in the sum with V.",
+   "old": "V + 3η ≤ W",
+   "new": "V + 4η ≤ W"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.2 (Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_cut_windows): The explicit size assumptions omit W ≤ n, W ≤ G, and G ≤ (ℓ − 1)·n.",
+   "old": "η ≤ G",
+   "new": "W ≤ n, W ≤ G, G ≤ (ℓ − 1)·n"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.2 (Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_cut_windows): For every chart with ℓ ≥ 5, Lean bounds β_i + W at each letter.",
+   "old": "over an unramified chart with ℓ ≥ 5, every jump of either side is at most (ℓ − 3)s₀",
+   "new": "if ℓ ≥ 5, then β_i + W ≤ (ℓ − 3)s₀ for every letter i"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.2 (Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_cut_windows): The bound on 2b includes the chart’s ramification index on the left and uses X on the right.",
+   "old": "2b ≤ ℓ^{J+1}·δ",
+   "new": "r·(2b) ≤ ℓ^{J+1}·X, where r is the chart’s ramification index"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.2.1 (Lift.KummerChart.PairingSide.pointsOver_nonempty_of_long_gap): The point lies in the localisation of S's extension lattice, and c specifies its projected image.",
+   "old": "the extension lattice of c",
+   "new": "the extension lattice of S"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.2.1 (Lift.KummerChart.PairingSide.pointsOver_nonempty_of_long_gap): Each difference g·x − x must itself have the stated exponent profile.",
+   "old": ", modulo invariants,",
+   "new": ""
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.3 (Lift.KummerChart.few_low_jumps): The structural homomorphism from Γ to the local Galois group must be an open embedding.",
+   "old": "a group over the local Galois group G_{ℚ_ℓ}",
+   "new": "a topological group equipped with an open embedding of groups into the local Galois group G_{ℚ_ℓ}"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.3 (Lift.KummerChart.few_low_jumps): The English uses integral Γ-equivariant pairings in place of Lean's reduced pairings.",
+   "old": "under every Γ-equivariant pairing Y × L → O(1)",
+   "new": "computed for every n ≥ 0 using every O-linear form ψ : Y ⊗_O L → O(1) whose Γ-equivariance defect is ℓ^n times a crystalline cocycle with values in Hom_O(Y ⊗_O L, O(1)), by applying any ℤ_ℓ-linear functional O → ℤ_ℓ, reducing modulo ℓ^n, and embedding the result via the ℓ^n-th roots of unity into discrete ℚ̄_ℓ^×, with coboundaries taken from continuous 1-cochains"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.3.1 (Lift.KummerChart.PairingSide.exists_relLength_deepConstants_le): The divisibility gap uses a larger radius in Lean.",
+   "old": "R = 4a + 2η",
+   "new": "R = 6(a + η + W)"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.3.1 (Lift.KummerChart.PairingSide.exists_relLength_deepConstants_le): Lean requires each far window to start strictly beyond the gap radius.",
+   "old": "2a + η ≤ b_j",
+   "new": "R < b_j"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.3.1 (Lift.KummerChart.PairingSide.exists_relLength_deepConstants_le): Lean adds η to the far-weight upper bound.",
+   "old": "b_j + W ≤ (ℓ − 3)·a",
+   "new": "b_j + W + η ≤ (ℓ − 3)·a"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.2.2.2.2.3.1 (Lift.KummerChart.PairingSide.exists_relLength_deepConstants_le): Lean tests each Galois difference directly in the exponent submodule.",
+   "old": "(letter-i part with exponents c*, modulo invariants) for every g in the group of the chart",
+   "new": "the letter-i exponent submodule with exponents c* for every g in the chart subgroup Γ′"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3 (BaseLevel.exists_diagOp_mem_ellIntegralForms): The forms must have fixed weight on the standard positive definite Hermitian space of positive rank over a CM field with Weil data.",
+   "old": "a space of forms of rank n",
+   "new": "a space of fixed-weight algebraic modular forms on the unitary group of the standard positive definite Hermitian space of rank n ≥ 1 over a CM field E with fixed CM type, Weil data and an embedding into Q̄"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3 (BaseLevel.exists_diagOp_mem_ellIntegralForms): The base-level subspace must lie in a character eigenspace for an open subgroup and satisfy a stability condition at the base places.",
+   "old": "with its integral structure (the base level)",
+   "new": "with its ℓ-integral structure. Fix a finite set S of places and a subspace Y contained in a character eigenspace for an open subgroup of the finite adelic unitary group acting through the components at S and their conjugates. Require Y to be stable under every endomorphism commuting with the action of the standard maximal compact K₀ through those components. The base-level forms are the forms in Y fixed by K₀ through the components outside S and its conjugates"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3 (BaseLevel.exists_diagOp_mem_ellIntegralForms): The auxiliary places form a finite family of distinct, pairwise nonconjugate split places with prime residue cardinalities.",
+   "old": "Taylor–Wiles places w_j, j ∈ J, with residue cardinalities",
+   "new": "a finite family of distinct, pairwise nonconjugate split Taylor–Wiles places w_j, j ∈ J, with prime residue cardinalities"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3 (BaseLevel.exists_diagOp_mem_ellIntegralForms): Every auxiliary place must satisfy the off-level condition for the base level.",
+   "old": "q_j ≡ 1 mod ℓ^ν,",
+   "new": "q_j ≡ 1 mod ℓ^ν. Require each w_j and its conjugate to lie outside the base-level set S, each w_j to lie away from ℓ, and each base-level isotypic form to be spherical at every w_j with the chosen Hecke eigenvalues of its eigensystem. Fix"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3 (BaseLevel.exists_diagOp_mem_ellIntegralForms): The twisting character must be trivial on every chosen tame inertia generator.",
+   "old": "Fix an O-valued Galois character a.",
+   "new": "Fix an O-valued Galois character a with a(τ_j) = 1 for every j."
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3 (BaseLevel.exists_diagOp_mem_ellIntegralForms): The constant c must be a natural-number multiple of every stabilizer order for K₀.",
+   "old": "Fix the integer c for which Higman's averaging relation holds for the auxiliary groups.",
+   "new": "Fix a natural number c divisible by the order of every stabilizer Γ_f ∩ gK₀g⁻¹, where Γ_f is the image of the rational unitary group in the finite adelic unitary group and g ranges over the latter group."
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3.1 (BaseLevel.exists_tie): E must carry a CM type and Weil data, which include stable unramifiedness.",
+   "old": "E is the CM field",
+   "new": "E is a CM field equipped with a CM type and Weil data, so in particular E contains a primitive 5040th root of unity"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3.1 (BaseLevel.exists_tie): The forms are taken in fixed base-level data and weight for the standard positive-definite Hermitian space of positive dimension.",
+   "old": "𝒮 is the space of forms of principal level at the auxiliary places.",
+   "new": "Fix a weight and base-level data for the standard positive-definite Hermitian space of dimension n ≥ 1 over E. Let 𝒮 be the space of forms in the subspace specified by those data that are fixed by the principal-level subgroup at the auxiliary places, acting away from the base-level support and its conjugate."
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3.1 (BaseLevel.exists_tie): The auxiliary places are pairwise distinct, and the family contains no conjugate pair.",
+   "old": "are split places",
+   "new": "are pairwise distinct, pairwise nonconjugate split places"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3.1 (BaseLevel.exists_tie): Each auxiliary place has prime residue-field cardinality.",
+   "old": "with q_i = |k_{w_i}| ≡ 1 mod ℓ^ν",
+   "new": "with prime residue-field cardinality q_i = |k_{w_i}| satisfying q_i ≡ 1 mod ℓ^ν"
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3.1 (BaseLevel.exists_tie): Every auxiliary place must satisfy the off-base-level condition, including compatibility with the chosen Hecke eigenvalues.",
+   "old": "Hypotheses. Let e ∈ O[X] and t ≥ 1.",
+   "new": "Hypotheses. Assume every w_i and its conjugate lie outside the base-level support, every w_i lies away from ℓ, and the base-level forms in each eigensystem are spherical at every w_i with that eigensystem’s chosen Hecke eigenvalues. Let e ∈ O[X] and t ≥ 1."
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3.1 (BaseLevel.exists_tie): The twisting character must be trivial on every chosen tame generator.",
+   "old": "Let a be the fixed twisting character and α = a(φ), a unit of O.",
+   "new": "Let a be the fixed twisting character with a(τ_i) = 1 for every i, and put α = a(φ), a unit of O."
+  },
+  {
+   "unit_of_origin": "U0.5.1.3.3.1 (BaseLevel.exists_tie): The base data require c to be divisible by all stabilizer orders for the standard integral compact subgroup.",
+   "old": "c is the fixed Higman constant of the auxiliary level.",
+   "new": "c is the fixed Higman constant in the base-level data, divisible by the order of Γ_f ∩ uK₀u⁻¹ for every finite adelic unitary element u, where Γ_f is the image of the rational unitary group in the finite adelic group and K₀ is the standard integral compact subgroup."
+  },
+  {
+   "unit_of_origin": "U0.5.2.1 (Data.exists_isTriangle): The grids contain spaces of mixed archimedean signature, including Y₀.",
+   "old": "definite hermitian spaces over E",
+   "new": "hermitian spaces over the associated CM field E"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1 (Data.exists_isTriangle): F(i, n) consists of scalar automorphic forms of a prescribed archimedean type on the adelic unitary group.",
+   "old": "algebraic modular forms on the definite unitary group",
+   "new": "complex-valued automorphic forms of the prescribed archimedean type on the adelic unitary group"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1 (Data.exists_isTriangle): The triangle row index i is a grid offset, and the underlying grid node is (0, n).",
+   "old": "the grid space in row i and column n",
+   "new": "the space at grid node (0, n) with offset i"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1 (Data.exists_isTriangle): The passage to the opposite Hermitian space applies at column 0, and adjacent triangle rows have equal rank at every column.",
+   "old": "Row i + 1 consists of the opposite hermitian spaces of row i, so",
+   "new": "At column 0, the space in row i + 1 is the opposite of the space in row i. For every n,"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1 (Data.exists_isTriangle): The twist domain is D.MFoldTwist, with a nontriviality condition on powers of the tame components.",
+   "old": "for all twists ϑ",
+   "new": "for all m-fold twists ϑ, whose tame components at each place in Q stay nontrivial in powers 1 through m"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1 (one_square): Each hermitian space comes with an adelic frame whose Gram matrix is a fixed sign diagonal at every infinite place and the identity at every finite place.",
+   "old": "hermitian spaces over E of ranks n₁, n₂, r, r′",
+   "new": "hermitian spaces over E of ranks n₁, n₂, r, r′, each with a chosen adelic frame in which its Gram matrix is the same sign diagonal at every infinite place and the identity at every finite place"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1 (one_square): Each modulus must be prime to its complex conjugate.",
+   "old": "a modulus 𝔪_i",
+   "new": "a modulus 𝔪_i prime to its complex conjugate"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1 (one_square): The edge families share a conjugate pair of cuspidal kernels at each vertex, with matching types in the stated lift and descent directions.",
+   "old": "each with a polynomial at infinity independent of i",
+   "new": "with one shared pair of mutually conjugate cuspidal kernels at each vertex, with all stated lifts and descents using the same member of the pair at a given vertex, and each with a polynomial at infinity independent of i"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1 (exchange_of_partners): The four hermitian spaces require chosen adelic frames with prescribed Gram matrices.",
+   "old": "(so rk U + rk V = rk W).",
+   "new": "(so rk U + rk V = rk W). Equip each of W, X, U, and V with a chosen adelic frame in which its Gram matrix is the diagonal matrix of its own signs at every infinite place and the identity at every finite place."
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1 (exchange_of_partners): γ is a character of the norm-one ideles U(1)(𝔸), used through determinants in the theta kernels.",
+   "old": "writing γ for the twist of U(W) by ν⁻¹ attached to rank n",
+   "new": "writing γ for the character ν⁻¹(υ|_{U(1)(𝔸)})^{n/2} of the norm-one ideles U(1)(𝔸), with υ the splitting character"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1.1 (exists_stdExchange_top): The hermitian spaces require fixed adelic frames with normalized Gram matrices.",
+   "old": "Let V′ be a hermitian space of rank b with real signs t′",
+   "new": "Let V′ be a hermitian space of rank b with real signs t′ (each of X, W₁, W, and V′ comes with a fixed adelic frame in which its Gram matrix is the diagonal matrix of its signs at every infinite place and the identity at every finite place)"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1.1.1.1 (IsEquivariantLift.apply_stdColDatum_eq_zero): Lean requires the images of M to be right invariant under integral finite adelic unitary elements trivial at S.",
+   "old": "equivariant at S up to a character ρ of the determinant",
+   "new": "equivariant at S up to a character ρ of the determinant and with 𝒟Ψ right invariant for every Ψ ∈ M under the integral finite adelic elements of U(X) in the standard adelic coordinates whose components at S are the identity"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1.1.1.1 (IsEquivariantLift.apply_stdColDatum_eq_zero): Lean requires the adelic point of V′ to normalize its Gram form.",
+   "old": "adelic point x_{V′}",
+   "new": "adelic frame x_{V′} ∈ GL_b(𝔸) such that x_{V′}* J_{V′} x_{V′} equals diag(t′) at each infinite place and the identity at the finite places"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1.1.1.3 (centreCoeff_eq_zero_of_not_negative): The Fourier coefficient is taken along the centre of the unipotent radical for the stabiliser of the span of k.",
+   "old": "the unipotent radical of the parabolic subgroup stabilising the added isotropic subspace",
+   "new": "the centre of the unipotent radical of the parabolic subgroup stabilising the span of k"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1.1.1.3 (centreCoeff_eq_zero_of_not_negative): X, Y and Z carry adelic frames with identity Gram matrices at every finite place.",
+   "old": "with sign vector s.",
+   "new": "with sign vector s. Equip X, Y and Z with adelic frames whose Gram matrices are their diagonal sign forms at every infinite place and the identity at every finite place. Write x_Y for the frame of Y."
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1.1.2 (thetaLarge_eq_apply_one_of_even_rank): E must have a fixed CM type and Weil data, which require a primitive 5040th root of unity in E.",
+   "old": "Let X be a hermitian space over the CM field E",
+   "new": "Fix a CM field E containing a primitive 5040th root of unity, and fix a CM type and Weil data on E. Let X be a hermitian space over E"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1.1.2 (thetaLarge_eq_apply_one_of_even_rank): X and X₀ must carry normalized adelic frames, and adaptedness is tested in those frames.",
+   "old": "Adapted means the adelic frame of this splitting",
+   "new": "Equip X and X₀ with adelic frames in which each Hermitian Gram matrix is the same fixed diagonal matrix of signs at all infinite places and the identity at all finite places. Adapted means that, in these frames, the matrix formed by the two isotropic basis columns of ℍ and the columns of the inclusion X₀ → X"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1.2 (exists_stdExchange_removing_planes): All five hermitian spaces must have specified adelic points identifying their forms with their respective standard forms.",
+   "old": "(with adelic point)",
+   "new": "(equipped, like each hermitian space below, with a specified adelic point identifying its form with the standard form for its signs)"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1.2 (exists_stdExchange_removing_planes): Lean takes k to be a single nonnegative integer and j to be a family of nonnegative integers indexed by the infinite places.",
+   "old": "integers k and j (one for each infinite place)",
+   "new": "a nonnegative integer k and a family j of nonnegative integers indexed by the infinite places"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.2 (exists_equalRankThetaRatio_value): Lean assumes fixed Weil data, which require E to contain a primitive 5040th root of unity.",
+   "old": "the CM field of the data",
+   "new": "a CM field equipped with a fixed CM type and fixed Weil data, which require E to contain a primitive 5040th root of unity"
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.2 (exists_equalRankThetaRatio_value): The bare determinant character can be nonzero outside the integral general linear group, where Lean's tame datum vanishes.",
+   "old": "χ⁻¹∘det at the tame places of 𝔠",
+   "new": "χ⁻¹∘det on integral matrices whose determinants are units in the local integer rings at the tame places of 𝔠, extended by zero off that support"
+  },
+  {
+   "unit_of_origin": "U0.5.2.2 (Data.occurringLabels_subsingleton): The source forms have the data’s prescribed archimedean type in the definition of the p-part and throughout the hypotheses on L.",
+   "old": "The p-part of V is the space of forms on V of principal level at the chosen places",
+   "new": "Throughout, the principal-level forms on V have the data’s prescribed archimedean type and principal level at the chosen places. The p-part of V consists of those forms"
+  },
+  {
+   "unit_of_origin": "U0.5.2.2 (Data.occurringLabels_subsingleton): The target group is the standard definite unitary group of the identity hermitian form over the data’s CM field.",
+   "old": "a definite unitary group of rank n ≥ 1",
+   "new": "the definite unitary group of the identity hermitian form of rank n ≥ 1 over the data’s CM field"
+  },
+  {
+   "unit_of_origin": "U0.5.2.2 (Data.occurringLabels_subsingleton): The target level is cut out by reduction at a finite family of distinct, pairwise nonconjugate split places and can carry a level character.",
+   "old": "some weight and level",
+   "new": "some weight and a level obtained by pulling back a subgroup under reduction of the standard maximal compact at finitely many distinct, pairwise nonconjugate split places, with an optional character pulled back from that subgroup"
+  },
+  {
+   "unit_of_origin": "U0.5.2.3 (Data.trace_heckeOnGood_eq): Both spaces must satisfy an archimedean gap bound at every infinite place.",
+   "old": "are finite-dimensional",
+   "new": "are finite-dimensional, with the additional requirement that for each space at every infinite place, any two entries of ς assigned opposite signs differ in absolute value by at least 2r⁸"
+  },
+  {
+   "unit_of_origin": "U0.5.2.3 (Data.trace_heckeOnGood_eq): Both spaces must have adelic frames giving the same standard Gram matrix at the finite places.",
+   "old": "hermitian spaces of rank r over E",
+   "new": "hermitian spaces of rank r over E, each equipped with an adelic frame giving the identity Gram matrix at all finite places"
+  },
+  {
+   "unit_of_origin": "U0.5.2.3 (Data.trace_heckeOnGood_eq): Each space must use a single sign vector across all infinite places.",
+   "old": "with arbitrary signs at the infinite places",
+   "new": "with a single sign vector for each space, giving the diagonal Gram matrix in its frame at every infinite place"
+  },
+  {
+   "unit_of_origin": "U0.5.3.1 (exists_comparison_forms): W_j has signature (r − m + j, m − j) at infinity and is indefinite for j < m. V_j is definite.",
+   "old": "the definite hermitian spaces of the j-th lift",
+   "new": "the hermitian spaces of the j-th lift, with W_j of signature (r − m + j, m − j) at infinity and V_j definite"
+  },
+  {
+   "unit_of_origin": "U0.5.3.1.1 (Data.cosetKernelSum_eq_fNatural): The English identifies the auxiliary pair with the pair whose kernel is summed.",
+   "old": "the coset kernel sum of the j-th auxiliary pair for ϑ (the pair (W_j, I_{r+t}) with character μ_j⁰ϑ)",
+   "new": "the coset kernel sum for (W_j, I_{r+9m+1}), using data from the j-th auxiliary pair (W_j, I_{r+t}) with character μ_j⁰ϑ"
+  },
+  {
+   "unit_of_origin": "U0.5.3.1.7.1 (Data.lineMultiplier_integral_and_small): Q may contain places where the tame part is trivial, and their norms still enter N(Q).",
+   "old": "the set of ramified places of ϑ",
+   "new": "the designated finite set of places containing the support of the tame part of ϑ"
+  },
+  {
+   "unit_of_origin": "U0.5.3.1.7.1 (Data.lineMultiplier_integral_and_small): The coprimality condition automatically includes g₀ and g₁, but a prime dividing N₁(s) can divide N(Q).",
+   "old": "and the primes dividing N₁(s)",
+   "new": "and any primes dividing N₁(s) that do not divide N(Q)"
+  },
+  {
+   "unit_of_origin": "U0.5.3.1.7.1 (Data.lineMultiplier_integral_and_small): An everywhere unramified character can be supplied with a nonempty Q.",
+   "old": "if Q = ∅, that is, ϑ is unramified everywhere, then",
+   "new": "if Q = ∅, then"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.2 (Data.depth_indicator_jet): The residue matrix has 12 rows indexed by the target and one column indexed by the source.",
+   "old": "1 × 12",
+   "new": "12 × 1"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.2.3 (exists_hasLargeSplit_of_pairs): The arithmetic restrictions on d and the cyclotomic level are omitted.",
+   "old": "Let p be a prime that does not split in K = ℚ(√−d)",
+   "new": "Fix a positive integer N₀ divisible by 18480, a prime d with N₀ ∣ 2(d + 1) and N₀ ∤ d + 1, and a level s ∈ ℕ. Set E = K(ζ), where ζ is a primitive root of unity of order N₀·3^{⌊log₃ s⌋+5}·2^s, with ⌊log₃ 0⌋ interpreted as 0. Let p be a prime that does not split in K = ℚ(√−d)"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.2.3.1 (Parameters.thetaProducts_normal_form): The declaration assumes the arithmetic restrictions on d and N₀ carried by Parameters.",
+   "old": "Let p be a prime",
+   "new": "Fix a positive multiple N₀ of 18480 and a prime d ≡ N₀/2 − 1 (mod N₀). Let p be a prime"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.2.3.1 (Parameters.thetaProducts_normal_form): The frame vectors must lie in the prescribed lattice of E_s.",
+   "old": "a tight frame of length M",
+   "new": "a finite tight frame of length M in the lattice E_s ∩ αÔ(E_s), where α is the finite idele from the Weil data of E_s"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3 (Data.exists_test_form_inner_kernelForm): All four pairs must belong to the same admissible data D and satisfy its rank, weight, and tame ramification restrictions.",
+   "old": "Let (ν, z) be a pair of rank one for the lift index j",
+   "new": "Fix admissible data D with CM field E. For each of the four pairs, require an automorphic character of U(1) over E of weight −c whose tame part is trivial outside the chosen places of D, with 1 ≤ z ≤ t and z ≤ c(τ) ≤ 4b_D at every infinite place τ, where b_D is the scale of D. Let (ν, z) be a pair of rank one for the lift index j"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3 (Data.exists_test_form_inner_kernelForm): The twist must have weight zero and tame support exactly Q, with Q disjoint from its conjugate and Nm(Q) coprime to g₀g₁N.",
+   "old": "a tame character of U(1) whose tame part is non-trivial at every place of its set Q",
+   "new": "a weight-zero tame automorphic character of U(1) over E with tame support exactly the finite set Q, where Q is disjoint from its conjugate and Nm(Q) is coprime to g₀g₁N for the primes associated with D"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1 (stdClassSum_period_eq_zero): The declaration assumes a CM field with a chosen CM type and Weil data.",
+   "old": "Fix an auxiliary pair",
+   "new": "Over a CM field E with a chosen CM type and Weil data, fix an auxiliary pair"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1 (stdClassSum_period_eq_zero): W must have positive rank.",
+   "old": "of rank r",
+   "new": "of positive rank r"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1 (stdClassSum_period_eq_zero): The ordering uses the signed parameter, so negative-sign vectors are ordered by increasing parameter.",
+   "old": "by decreasing parameter",
+   "new": "by decreasing signed parameter at each infinite place"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1 (stdClassSum_period_eq_zero): Ξ must have the weight attached to the auxiliary pair.",
+   "old": "of the pair's level and character",
+   "new": "of the pair's weight, including its determinant exponent, and of the pair's level and character"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1 (stdClassSum_period_eq_zero): The first-block point h₁ is finite adelic.",
+   "old": "h₁ ∈ U(I_N)(𝔸)",
+   "new": "h₁ ∈ U(I_N)(𝔸_f)"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1 (stdClassSum_period_eq_zero): The row data e′ must select r distinct rows in the first block.",
+   "old": "let the rows e′ lie in the first block",
+   "new": "let e′ select r distinct rows in the first block, one for each basis index of W"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1 (stdClassSum_period_eq_zero): Each chosen-place residue matrix Y must have full column rank.",
+   "old": "the residues Y at the chosen places",
+   "new": "the n×r residue matrices Y of rank r at the chosen places"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1 (descentsVanish_hypSum): ψ is a family of multiplicative residue-field characters.",
+   "old": "the additive character ψ",
+   "new": "the family of multiplicative residue-field characters ψ"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1 (descentsVanish_hypSum): Lean assumes Weil data, which require E to contain a primitive 5040th root of unity.",
+   "old": "the CM field of the data, with splitting character υ",
+   "new": "the CM field of the data, equipped with Weil data including the splitting character υ and containing a primitive 5040th root of unity"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1 (descentsVanish_hypSum): The rank of W must be positive.",
+   "old": "of rank r",
+   "new": "of positive rank r"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1 (descentsVanish_hypSum): W carries a chosen adelic frame with prescribed Gram matrices.",
+   "old": "with r₋ minus signs at the real places",
+   "new": "with a chosen adelic frame giving the same diagonal sign matrix with r₋ minus signs at every real place and the identity Gram matrix at every finite place"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1 (descentsVanish_hypSum): The chosen and twist places together must be distinct, split, and free of conjugate pairs.",
+   "old": "the level places (chosen places and twist places)",
+   "new": "the chosen and twist places, all distinct and split, with no conjugate pair"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1 (descentsVanish_hypSum): The auxiliary character μ must have tame part ψ trivial off the level places, and b is its rank twist.",
+   "old": "the characters a = υ^{r₋} and b",
+   "new": "the characters a = υ^{r₋} and b = μυ^{⌊n/2⌋} on U(1), where μ is an automorphic character with tame part ψ trivial off the level places"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1 (descentsVanish_hypSum): The prescribed archimedean weight includes the pair’s determinant exponent.",
+   "old": "the weight κ attached to the pair",
+   "new": "the weight (κ, e) attached to the pair, where e is its prescribed determinant exponent at each infinite place"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1 (descentsVanish_hypSum): Ξ must transform by the pair’s prescribed level character.",
+   "old": "with the level of the pair at the level places",
+   "new": "transforming under the pair’s level subgroup by its prescribed character, the product over twist places of the inverse ψ_w evaluated on the determinant of the designated r-by-r block after reduction"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1.1 (AuxPair.descentsVanish_of_reflectionSum): The chosen and twist places must be disjoint.",
+   "old": "whose union S = M ∪ Q consists of distinct places and is disjoint from its complex conjugate S̄",
+   "new": "with M ∩ Q = ∅ and S = M ∪ Q disjoint from its complex conjugate S̄"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1.1 (AuxPair.descentsVanish_of_reflectionSum): W must carry a chosen adelic frame with prescribed Gram matrices.",
+   "old": "with prescribed signs at the real places",
+   "new": "with a chosen adelic frame giving the same prescribed diagonal signs at every infinite place and the identity Gram matrix at every finite place"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1.1 (AuxPair.descentsVanish_of_reflectionSum): The coordinate block must be proper.",
+   "old": "I_n of rank n",
+   "new": "I_n of rank n > r"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1.1 (AuxPair.descentsVanish_of_reflectionSum): The form space fixes an algebraic weight and a character of the level subgroup.",
+   "old": "a form on V of the pair's level",
+   "new": "an algebraic form on V = I_n of the pair's weight and level, transforming under right translation by a level element k by the scalar ∏_{w∈Q} ψ_w(det k_{w,ιι})⁻¹, where k_{w,ιι} is the ι×ι block of the reduction of k at w"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1.1 (AuxPair.descentsVanish_of_reflectionSum): The translating element is a lift in K₀ with identity reduction at the twist places.",
+   "old": "a level element reducing to diag(s_w, 1) on the block ι",
+   "new": "a lift in the standard finite compact subgroup K₀ reducing to diag(s_w, 1) on the block ι at w ∈ M and to the identity at w ∈ Q"
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1.2 (descentsVanish_add_planes): W, V, and W' each require a chosen adelic frame with a prescribed Gram matrix.",
+   "old": "adelic frame orthonormal at the infinite places and integral at the finite places).",
+   "new": "with the splitting frame orthonormal at the infinite places and integral at the finite places in the chosen adelic coordinates). Each of W, V, and W' has a chosen adelic frame whose Gram matrix is the identity at every finite place and is a diagonal sign matrix independent of the infinite place."
+  },
+  {
+   "unit_of_origin": "U0.5.3.2.3.1.1.2 (descentsVanish_add_planes): V must be positive definite at every infinite place.",
+   "old": "a totally definite hermitian space",
+   "new": "a hermitian space positive definite at every infinite place"
+  },
+  {
+   "unit_of_origin": "U0.5.4.1 (Data.crude_rows): Lean assumes fixed admissible data, which supply the tower and constrain the scales in the bound.",
+   "old": "There is a function γ on m-fold twists",
+   "new": "For fixed admissible data, there is a function γ on m-fold twists"
+  },
+  {
+   "unit_of_origin": "U0.5.4.1.1 (Data.exists_isTidy_integral_eq_gridPeriod): The test form Ξ must have the archimedean type conjugate to that of the lifted forms.",
+   "old": "every form Ξ on Y_m",
+   "new": "every form Ξ on Y_m of the archimedean type conjugate to that of the lifted forms"
+  },
+  {
+   "unit_of_origin": "U0.5.4.1.1 (Data.exists_isTidy_integral_eq_gridPeriod): Surjectivity is onto the principal-level forms of the prescribed archimedean type on Y₀.",
+   "old": "the forms on Y₀ of principal level at the chosen places",
+   "new": "the forms on Y₀ of the archimedean type prescribed by D, with doubled parameter `Data.paramW`, and of principal level at the chosen places"
+  },
+  {
+   "unit_of_origin": "U0.5.4.1.1.1.1 (eq_zero_of_petersson_restrict_eq_zero): The gap threshold for λ' uses the rank n+1 of Z.",
+   "old": "500n³ + 2A",
+   "new": "500(n+1)³ + 2A"
+  },
+  {
+   "unit_of_origin": "U0.5.4.1.1.1.1 (eq_zero_of_petersson_restrict_eq_zero): V must carry an adelic frame with the prescribed Gram matrix at every place.",
+   "old": "with signature vector s",
+   "new": "with signature vector s and a chosen adelic frame in which the Gram matrix is diag(s) at every infinite place and the identity at the finite adeles"
+  },
+  {
+   "unit_of_origin": "U0.5.4.1.2.1 (Data.IsTidy.exists_square_move): The grid residue ring is described as local.",
+   "old": "a finite local ring",
+   "new": "a finite commutative ring"
+  },
+  {
+   "unit_of_origin": "P__Data.exists_isGoodDatum_of_invariant (Data.exists_isGoodDatum_of_invariant): The English omits the fixed source weight from the quantifier over smooth forms on X₀.",
+   "old": "every smooth form φ on X₀",
+   "new": "every smooth algebraic form φ on X₀ of the prescribed source weight (D.κ, D.lastEntry 0)"
+  },
+  {
+   "unit_of_origin": "P__Grading.constTerm_mul (Grading.constTerm_mul): The English omits the shared Gram parameter and the relation between the source and target string lengths.",
+   "old": "Let the weights d on V′ be odd under reversal.",
+   "new": "Let 𝒴 and 𝒴′ be gradings of V and V′ with the same Gram parameter N and string lengths s and max(s − 1, 0), respectively. Let the weights d on V′ be odd under string reversal in 𝒴′."
+  },
+  {
+   "unit_of_origin": "P__theta_arrowProduct (theta_arrowProduct): The standalone statement omits the fixed CM type and Weil data and the standardizing adelic frames on V, V′, and V″.",
+   "old": "There is",
+   "new": "Let E be a stably unramified CM field with a fixed CM type and Weil data. Let V, V′, and V″ be finite-dimensional hermitian spaces over E, each equipped with an adelic frame in which its Gram matrix is the identity at every finite place and a fixed diagonal sign matrix at every infinite place. Then there is"
+  },
+  {
+   "unit_of_origin": "P__Data.weylNormSq_restrictToY_le (Data.weylNormSq_restrictToY_le): The standalone statement omits the admissible data on which the bound depends.",
+   "old": "For every",
+   "new": "Fix parameters P and admissible data D for P. For every"
+  },
+  {
+   "unit_of_origin": "P__Data.weylNormSq_restrictToY_le (Data.weylNormSq_restrictToY_le): The source form has the prescribed stage-m weight.",
+   "old": "every algebraic form F on X_m",
+   "new": "every algebraic form F on X_m of weight (κ, e_m), where e_m(τ) = ⌊n_{m−1}/2⌋ − w_m(τ)"
+  },
+  {
+   "unit_of_origin": "P__Data.filling_fits (Data.filling_fits): The factorization applies to the finite component of the adelic base point.",
+   "old": "the base point of Y_0 is the product of an idele",
+   "new": "the finite component of the base point of Y_0 is the product of a finite idele"
+  },
+  {
+   "unit_of_origin": "P__Data.filling_fits (Data.filling_fits): The factor is the Bessel embedding of the specified inverse lattice-scale scalar, whose centrality is on the X_0 side.",
+   "old": "a central element",
+   "new": "the Bessel embedding of the scalar matrix on X_0 with scalar (D.latticeScale 0)⁻¹"
+  },
+  {
+   "unit_of_origin": "P__Data.filling_fits (Data.filling_fits): The commutation quantifier ranges over the finite adelic unitary group of X_0.",
+   "old": "the central element commutes with the whole group",
+   "new": "the scalar matrix on X_0 with scalar (D.latticeScale 0)⁻¹ commutes with every element of the finite adelic unitary group of X_0"
+  },
+  {
+   "unit_of_origin": "P__Filling.exists_hasSum_cosetAmplitude (Filling.exists_hasSum_cosetAmplitude): The statement omits the admissibility assumption and the CM and Weil setting.",
+   "old": "Let Λ be a link",
+   "new": "Fix an admissible filling datum over a CM field E equipped with a fixed CM type and Weil data. Let Λ be a link"
+  },
+  {
+   "unit_of_origin": "P__BesselSystem.band_limits (BesselSystem.band_limits): The character depends on the imaginary part of x.",
+   "old": "x ↦ e(Re x)",
+   "new": "x ↦ exp(2i Im x)"
+  },
+  {
+   "unit_of_origin": "P__BesselSystem.band_limits (BesselSystem.band_limits): Each head weight is a product of damped powers evaluated at reciprocal magnitudes of partial products.",
+   "old": "the damped powers of exponent n⁶ of the partial products",
+   "new": "given at level i by ∏_{0≤l<i} ℓ_{n⁶}(|p₀⋯p_l|⁻¹)"
+  },
+  {
+   "unit_of_origin": "P__Filling.exists_isFillingLevel (Filling.exists_isFillingLevel): The local character uses the standard finite adelic character evaluated at −x/ϖ.",
+   "old": "the global standard character restricted to T",
+   "new": "the restriction of the shifted standard finite adelic character x ↦ ψ_f(−x/ϖ) via extension by zero off T, where ϖ is the generator of the different chosen in S"
+  },
+  {
+   "unit_of_origin": "P__Filling.exists_isFillingLevel (Filling.exists_isFillingLevel): The theorem assumes fixed filling data S over a CM field E with a CM type and Weil data.",
+   "old": "For every conjugation-stable finite set T of finite places",
+   "new": "Fix a CM field E with a CM type, Weil data, and filling data S of shape 𝔰. For every conjugation-stable finite set T of finite places of E"
+  },
+  {
+   "unit_of_origin": "P__Filling.eq_and_mem_classUnip_of_besselS (Filling.eq_and_mem_classUnip_of_besselS): Lean assumes an admissible filling datum, whose column level has trivial rational stabilizers and is the pullback of the principal level.",
+   "old": "Let γ",
+   "new": "For an admissible filling datum, let γ"
+  },
+  {
+   "unit_of_origin": "P__isLabelledColumn_of_hasProductLabel (isLabelledColumn_of_hasProductLabel): The English gives the wrong set of places where sphericality is required.",
+   "old": "at every place outside S that is not above ℓg₀g₁ and is neither a chosen place nor conjugate to one",
+   "new": "at every finite place lying outside S or above ℓg₀g₁, except for the chosen places and their conjugates"
+  },
+  {
+   "unit_of_origin": "P__isLabelledColumn_of_hasProductLabel (isLabelledColumn_of_hasProductLabel): The product-label hypothesis requires trivial auxiliary determinant characters.",
+   "old": "has product label c_i at each chosen place i",
+   "new": "has product label c_i of degree r at each chosen place i, relative to the fixed faithful character of its residue field, with trivial auxiliary determinant characters and one tuple of block sizes shared by all chosen places"
+  },
+  {
+   "unit_of_origin": "P__exists_isAnticyclotomicAt (exists_isAnticyclotomicAt): Lean requires ℓ to be prime, which the English excerpt leaves unstated.",
+   "old": "Let N ≥ 0,",
+   "new": "Let ℓ be prime. Let N ≥ 0,"
+  },
+  {
+   "unit_of_origin": "P__exists_isLaw (exists_isLaw): Lean requires ℓ to be prime.",
+   "old": "Let E be",
+   "new": "Let ℓ be a prime. Let E be"
+  },
+  {
+   "unit_of_origin": "P__Lift.KummerChart.mem_cupOrthogonal_of_scaledCupBounds (Lift.KummerChart.mem_cupOrthogonal_of_scaledCupBounds): The map from Γ to the local Galois group must be an open embedding for the topology used in the conclusion.",
+   "old": "Fix a Kummer chart with subgroup Γ'.",
+   "new": "Fix a Kummer chart for Γ with subgroup Γ'. Equip Γ with a topology for which the structure map Γ → G_p is an open embedding."
+  },
+  {
+   "unit_of_origin": "P__normLength_defect_le (normLength_defect_le): The homomorphism j from Γ to the absolute Galois group of ℚ_ℓ must have open image.",
+   "old": "with Γ-action",
+   "new": "with an action of a group Γ equipped with a homomorphism j : Γ → G_ℓ with open image"
+  },
+  {
+   "unit_of_origin": "P__normLength_defect_le (normLength_defect_le): Lean restricts O to the ring of integers of a finite Galois extension of ℚ_ℓ.",
+   "old": "a potentially crystalline O-lattice",
+   "new": "a potentially crystalline O-lattice (where O is the ring of integers of a finite Galois extension of ℚ_ℓ inside ℚ̄_ℓ)"
+  },
+  {
+   "unit_of_origin": "P__Lift.KummerChart.JumpLattice.mem_withExponents_stdExponent_iff (Lift.KummerChart.JumpLattice.mem_withExponents_stdExponent_iff): The standalone statement omits the restriction that L is a jump lattice for the Kummer chart.",
+   "old": "For x",
+   "new": "For a jump lattice L in the Kummer chart (crystalline on Γ′, with finite jump sets containing the Hodge–Tate jumps at the corresponding coefficient embeddings) and x"
+  },
+  {
+   "unit_of_origin": "P__Data.exists_isTameFor_costsSquares_one (Data.exists_isTameFor_costsSquares_one): The Euler-factor omission set also includes the conjugates of the primes dividing the modulus.",
+   "old": "with the factors at 𝔪_ϑ removed",
+   "new": "with the Euler factors at primes dividing 𝔪_ϑ and at their conjugates removed"
+  },
+  {
+   "unit_of_origin": "P__Data.hasSum_inner_triLift (Data.hasSum_inner_triLift): Lean requires an m-fold twist whose first m positive powers are twists with the same ramification set.",
+   "old": "for every twist ϑ",
+   "new": "for every m-fold twist ϑ"
+  },
+  {
+   "unit_of_origin": "P__IsEdgeFamily.exists_adjoint_first_arrow (IsEdgeFamily.exists_adjoint_first_arrow): The two edge families must use opposite source parameters and conjugate target types from the same target kernel pair.",
+   "old": "with characters a and polynomial P, and an edge family from S⁻ to T with characters",
+   "new": "with source parameter l, target type k from a conjugate pair of cuspidal kernels, characters a and polynomial P, and an edge family from S⁻ to T with source parameter −l, target type the conjugate of k from that same pair, and characters"
+  },
+  {
+   "unit_of_origin": "P__IsEdgeFamily.exists_adjoint_first_arrow (IsEdgeFamily.exists_adjoint_first_arrow): The identity quantifies over forms of the first edge’s specified types on S and T.",
+   "old": "all forms y on S and x on T",
+   "new": "all forms y of parameter l on S and x of type k on T"
+  },
+  {
+   "unit_of_origin": "P__IsEdgeFamily.exists_adjoint_first_arrow (IsEdgeFamily.exists_adjoint_first_arrow): The spaces are over a common CM field with fixed Weil data and carry adelic frames satisfying the standard Gram condition.",
+   "old": "hermitian spaces",
+   "new": "hermitian spaces over a common CM field with a fixed CM type and Weil data, equipped with adelic frames putting their Gram matrices in standard form"
+  },
+  {
+   "unit_of_origin": "P__pairTheta_decay_of_onto (pairTheta_decay_of_onto): The finite Schwartz–Bruhat function must depend only on the components at a set P of finite places disjoint from its conjugate.",
+   "old": "be Schwartz–Bruhat and, at places disjoint from their conjugates,",
+   "new": "be Schwartz–Bruhat above a set P of finite places disjoint from its conjugate, with the underlying function depending only on the components at P, and be"
+  },
+  {
+   "unit_of_origin": "P__pairTheta_modDatum_decay (pairTheta_modDatum_decay): The selected weighted norm of the Fock vector must be finite.",
+   "old": "of the Fock vector",
+   "new": "of any Fock vector w with N_M(w) < ∞"
+  },
+  {
+   "unit_of_origin": "P__pairTheta_modDatum_decay (pairTheta_modDatum_decay): The declaration assumes a CM field with a chosen CM type and the required Weil data.",
+   "old": "Let",
+   "new": "Over a CM field containing a primitive 5040th root of unity, with a fixed CM type and Weil data as defined by `WeilData`, let"
+  },
+  {
+   "unit_of_origin": "P__shear_invariant (shear_invariant): The standalone statement omits the semilocal-field structure on F and its relation to O.",
+   "old": "Let s",
+   "new": "Let F carry a SemilocalField structure with distinguished integral subring O. Let s"
+  },
+  {
+   "unit_of_origin": "P__shear_invariant (shear_invariant): The standalone statement omits the restriction to standard column data.",
+   "old": "If Ψ_s ∈ M",
+   "new": "If Ψ_s is the standard column datum attached to s and a complex-valued multiplicative character χ of F, Ψ_s ∈ M,"
+  },
+  {
+   "unit_of_origin": "P__exists_constant_term_thetaLarge (exists_constant_term_thetaLarge): Lean assumes a stably unramified CM field E with a fixed CM type and Weil data.",
+   "old": "(Tower property.) Let",
+   "new": "(Tower property.) Over a stably unramified CM field E with fixed CM type and Weil data, let"
+  },
+  {
+   "unit_of_origin": "P__ReadsAt.sourceTerm_localDatum (ReadsAt.sourceTerm_localDatum): The English tests integrality only on the components read at the tame places.",
+   "old": "y is not integral. If y is integral",
+   "new": "the full finite part of x fails to be integral at some finite place. If it is integral at every finite place"
+  },
+  {
+   "unit_of_origin": "P__ReadsAt.sourceTerm_localDatum (ReadsAt.sourceTerm_localDatum): The set of places being read must be disjoint from its complex conjugate.",
+   "old": "integral frame (K, I, L) at the tame places",
+   "new": "integral frame (K, I, L) at a set of tame places disjoint from its complex conjugate"
+  },
+  {
+   "unit_of_origin": "P__Space.Splitting.sourceTerm_levi (Space.Splitting.sourceTerm_levi): The opening sentence claims commutation with the full Levi subgroup.",
+   "old": "commutes with the Levi subgroup of the stabiliser of the planes",
+   "new": "intertwines the action of the Levi elements that fix the chosen isotropic subspace pointwise"
+  },
+  {
+   "unit_of_origin": "P__constTermAt_smul_k (constTermAt_smul_k): The English uses ξ for both the vector whose contribution is computed and the scalar that scales the adelic frame.",
+   "old": "For a nonzero rational multiple ξ of the isotropic frame vector of a splitting X, the contribution of ξ",
+   "new": "For a nonzero scalar ξ in the CM field E and a splitting X with isotropic frame vector k_X, the contribution of ξ k_X"
+  },
+  {
+   "unit_of_origin": "P__constTermAt_smul_k (constTermAt_smul_k): The English identifies A’s source term with translation alone.",
+   "old": "translate by the rank-one map scaled by ξ (the source term at ξ k̂_X)",
+   "new": "take A’s source term at k̂_X scaled by the adelic image of ξ"
+  },
+  {
+   "unit_of_origin": "P__Space.exists_trace_eq (Space.exists_trace_eq): K must lie in the standard integral subgroup of the common finite adelic unitary group.",
+   "old": "a compact open subgroup of the finite adelic points of the unitary group of rank n",
+   "new": "a compact open subgroup of the standard finite adelic unitary group of rank n contained in its standard integral subgroup"
+  },
+  {
+   "unit_of_origin": "P__Space.exists_trace_eq (Space.exists_trace_eq): Lean uses a single sign vector at every infinite place. The English allows the signs to vary by place.",
+   "old": "every choice of signs s at the infinite places",
+   "new": "every sign vector s used at all infinite places"
+  },
+  {
+   "unit_of_origin": "P__Space.exists_trace_eq (Space.exists_trace_eq): The hermitian space must come with an adelic frame that gives the specified archimedean form and the standard finite form.",
+   "old": "every hermitian space V of rank n with these signs",
+   "new": "every hermitian space V of rank n equipped with an adelic frame whose Gram matrix is diag(s) at every infinite place and the identity at the finite places"
+  },
+  {
+   "unit_of_origin": "P__Data.finrank_rows_eq_finrank_goodForms (Data.finrank_rows_eq_finrank_goodForms): The dimension equality assumes admissible data D, which determine m, the spaces, the target parameter, and the chosen places.",
+   "old": "For 1 ≤ j ≤ m,",
+   "new": "Fix admissible data D. For each integer 1 ≤ j ≤ m,"
+  },
+  {
+   "unit_of_origin": "P__explicit_matching_of_sum (explicit_matching_of_sum): The setup omits the field assumptions and the normalized adelic frames for V and U.",
+   "old": "V is a hermitian space of rank b and U another hermitian space.",
+   "new": "Over a stably unramified CM field E with fixed CM type and Weil data, V is a hermitian space of rank b and U another hermitian space, each with a chosen adelic frame in which its Gram matrix is a fixed diagonal sign matrix at every infinite place and the identity at every finite place."
+  },
+  {
+   "unit_of_origin": "P__explicit_matching_of_sum (explicit_matching_of_sum): The displayed sums omit the reciprocal stabilizer weights.",
+   "old": "for all x.",
+   "new": "for all x. Throughout, Σ_h and Σ_u denote the finite adelic class sums at standard level K_f for I_b and I_{rk U}, respectively, with each term weighted by the reciprocal of the stabilizer order of its class."
+  },
+  {
+   "unit_of_origin": "P__modKernel_embFin_mul (modKernel_embFin_mul): Lean requires both characters to have tame parts in addition to their archimedean weights.",
+   "old": "Let α, β have weights e, e′",
+   "new": "Let α, β have respective weights e, e′ and respective tame parts ψ, ψ′"
+  },
+  {
+   "unit_of_origin": "P__DenominatorLe.rank_one_bound (DenominatorLe.rank_one_bound): The section variables restrict the lift datum to the CM field attached to admissible data.",
+   "old": "for a lift datum",
+   "new": "for a lift datum over the CM field E attached to admissible data D"
+  },
+  {
+   "unit_of_origin": "P__Parameters.exists_isJetConjugate_generator (Parameters.exists_isJetConjugate_generator): The generator claim omits the requirement that V be standard over the parameter field E at level s.",
+   "old": "There is a datum F",
+   "new": "For fixed parameters P there is a natural number C₀ depending only on P such that for every level s ∈ ℕ and every standard hermitian space V over E = P.E(s), there is a datum F"
+  },
+  {
+   "unit_of_origin": "P__hecke_transfer_of_equivariant (hecke_transfer_of_equivariant): The English omits the fixed Weil data and the stable unramifiedness it requires.",
+   "old": "Let w be a split finite place",
+   "new": "Let w be a split finite place of a stably unramified CM field E with a fixed CM type and Weil data"
+  },
+  {
+   "unit_of_origin": "P__hecke_transfer_of_equivariant (hecke_transfer_of_equivariant): The English omits the requirement that T have dimension at least that of U.",
+   "old": "of dimensions d and d+e",
+   "new": "of dimensions d and d+e with e ≥ 0"
+  },
+  {
+   "unit_of_origin": "P__exists_norm_name_le (exists_norm_name_le): Lean assumes a CM field with a chosen CM type and Weil data.",
+   "old": "Let U and T be",
+   "new": "Over a stably unramified CM field with a fixed CM type and Weil data, let U and T be"
+  },
+  {
+   "unit_of_origin": "P__ThetaKernel.moderate_growth (ThetaKernel.moderate_growth): Lean requires the theta kernel’s complex normed representation space X to be complete.",
+   "old": "There are",
+   "new": "For a theta kernel on a complex Banach space X, there are"
+  },
+  {
+   "unit_of_origin": "P__exists_dual_pairing_of_isHCParam (exists_dual_pairing_of_isHCParam): The declaration assumes a CM number field with a chosen CM type and a common positive finite rank.",
+   "old": "Let (κ, e) and (κ′, e′) be weights",
+   "new": "Fix a CM number field E with a chosen CM type and a positive rank n. Let (κ, e) and (κ′, e′) be rank-n weights at the infinite places of E"
+  },
+  {
+   "unit_of_origin": "P__norm_dsCoeff_le_pow (norm_dsCoeff_le_pow): Lean requires positive dimension. The gap condition alone allows an empty index set.",
+   "old": "For a parameter λ of gap h",
+   "new": "In positive dimension, for a parameter λ of gap h"
+  },
+  {
+   "unit_of_origin": "P__integral_tail_le (integral_tail_le): The coordinate bound applies to the doubled Harish-Chandra parameter l = 2λ.",
+   "old": "|λ_i|",
+   "new": "|2λ_i|"
+  },
+  {
+   "unit_of_origin": "P__integral_tail_le (integral_tail_le): Lean requires positive rank and takes B and L to be natural numbers.",
+   "old": "Let λ",
+   "new": "For n ≥ 1 and B, L ∈ ℕ, let λ"
+  },
+  {
+   "unit_of_origin": "P__norm_dsCoeff_sub_le (norm_dsCoeff_sub_le): Lean takes both B and L to be natural numbers.",
+   "old": "For n ≥ 1 and",
+   "new": "For n ≥ 1, B, L ∈ ℕ, and"
+  },
+  {
+   "unit_of_origin": "P__exists_le_cost_of_vanishing (exists_le_cost_of_vanishing): Lean requires a finite set of variables.",
+   "old": "give each variable u of L[X_u] a positive integer κ_u",
+   "new": "give each variable u of L[X_u], where the variables range over a finite set, a positive integer κ_u"
+  },
+  {
+   "unit_of_origin": "P__Filling.sum_norm_amplitudeSum_le (Filling.sum_norm_amplitudeSum_le): The base CM field E must contain a primitive 5040th root of unity.",
+   "old": "an admissible filling datum",
+   "new": "an admissible filling datum over a CM field E containing a primitive 5040th root of unity"
+  },
+  {
+   "unit_of_origin": "P__Data.goodForms_inf_eigenPart_eq_bot (Data.goodForms_inf_eigenPart_eq_bot): The Harish–Chandra gap condition is required for both sign vectors at every infinite place.",
+   "old": "suppose their spaces of forms of principal level are finite-dimensional",
+   "new": "suppose that at each infinite place the common Harish–Chandra parameter defining the principal-level forms has gap at least 2r⁸ for each sign vector, where r is the common rank"
+  },
+  {
+   "unit_of_origin": "P__exists_isEquivariantLift (exists_isEquivariantLift): The functions in M have domain the matrices over F_S.",
+   "old": "over O_S",
+   "new": "over F_S"
+  },
+  {
+   "unit_of_origin": "P__exists_isEquivariantLift (exists_isEquivariantLift): The simultaneous translation law uses an inverse character with a modulus factor.",
+   "old": "the character of det given by υ^{rk S′} (localised at S)",
+   "new": "the determinant character d ↦ υ_S(d)^{−rk S′}|d|_S^{−rk S′/2}"
+  },
+  {
+   "unit_of_origin": "P__exists_isEquivariantLift (exists_isEquivariantLift): The standalone statement omits the ambient CM type and Weil data, including stable unramifiedness.",
+   "old": "Let 𝔠 = (ν, S, χ) be a split tame character",
+   "new": "Over a stably unramified CM field E with a fixed CM type and Weil data, let 𝔠 = (ν, S, χ) be a split tame character"
+  },
+  {
+   "unit_of_origin": "P__exists_isEquivariantLift (exists_isEquivariantLift): Each hermitian space must come with a standardizing adelic frame.",
+   "old": "W a hermitian space of even rank n, V and S′ hermitian spaces",
+   "new": "W a hermitian space of even rank n with a standardizing adelic frame, V and S′ hermitian spaces with standardizing adelic frames"
+  },
+  {
+   "unit_of_origin": "P__thetaLarge_move (thetaLarge_move): V and V₁ must each have a chosen adelic frame for their common standard form.",
+   "old": "hermitian spaces with the same signs",
+   "new": "hermitian spaces with the same signs, each equipped with an adelic frame in which its Gram matrix is diagonal with those signs at every infinite place and is the identity at every finite place"
+  },
+  {
+   "unit_of_origin": "P__exists_modKernel_integral_bound (exists_modKernel_integral_bound): Lean fixes admissible data D before choosing c and takes both standard spaces over the CM field attached to D.",
+   "old": "Fix definite standard spaces S, T and a degree d.",
+   "new": "Fix admissible data D with CM field E, prime product g, rank parameter k, and scale x₁. Fix definite standard spaces S, T over E and a degree d."
+  },
+  {
+   "unit_of_origin": "P__exists_modKernel_integral_bound (exists_modKernel_integral_bound): Lean requires automorphic characters of U(1) whose restrictions to the integral finite subgroup are given by tame residue characters.",
+   "old": "characters of known weights",
+   "new": "automorphic characters of U(1) of known weights whose restrictions to the integral finite subgroup are products of residue-field characters that are trivial at almost all places"
+  },
+  {
+   "unit_of_origin": "P__CMLattice.exists_log_theta (CMLattice.exists_log_theta): The supplied statement omits that d is prime and congruent to 7 modulo 8.",
+   "old": "In ℂ_p (via ι)",
+   "new": "Let d be prime with d ≡ 7 (mod 8) and K = ℚ(√−d). In ℂ_p (via ι)"
+  },
+  {
+   "unit_of_origin": "P__IsSplitLevel.translateSum_eq_sum_name (IsSplitLevel.translateSum_eq_sum_name): The standalone statement omits the common CM field, its chosen CM type, and the Weil data used by the finite model.",
+   "old": "Let 𝒮 and Π be split levels for N",
+   "new": "Over a stably unramified CM field E with a fixed CM type and Weil data, let 𝒮 and Π be split levels for N"
+  },
+  {
+   "unit_of_origin": "P__IsTriangle.eq_zero_of_weightedChain (IsTriangle.eq_zero_of_weightedChain): The node spaces are complex inner product spaces and both arrow families are ℂ-linear.",
+   "old": "inner product spaces F(i, n), arrows a : F(i, n) → F(i, n+1), transposed arrows d",
+   "new": "complex inner product spaces F(i, n), ℂ-linear arrows a : F(i, n) → F(i, n+1), transposed ℂ-linear arrows d"
+  },
+  {
+   "unit_of_origin": "P__IsTriangle.eq_zero_of_weightedChain (IsTriangle.eq_zero_of_weightedChain): Every weight is a nonzero natural number.",
+   "old": "weights w_n",
+   "new": "nonzero natural-number weights w_n"
+  },
+  {
+   "unit_of_origin": "P__IsTriangle.eq_zero_of_weightedChain (IsTriangle.eq_zero_of_weightedChain): The base embeddings are ℂ-linear isometries.",
+   "old": "isometric embeddings j_i",
+   "new": "ℂ-linear isometric embeddings j_i"
+  }
+ ]
+}

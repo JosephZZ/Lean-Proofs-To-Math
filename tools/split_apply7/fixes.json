@@ -1,0 +1,47 @@
+{
+ "_note": "Corrections of transcribed statements to match Lean (2026-11-30). Applied to every unit's receiver material and judge material.",
+ "fixes": [
+  {
+   "unit_of_origin": "exchange criterion [stdExchange_of_periods], Lean hc: realPairWeil ... (1, (G.sum p).1 * h)",
+   "old": "there is a finite-adelic point p such that",
+   "new": "there is an adelic point p of U(V′) × U(W₁) such that, writing p̃ for the real component of its block-diagonal image in U(V′ ⊕ W₁),"
+  },
+  {
+   "old": "real Weil translate by (1, p·h)",
+   "new": "real Weil translate by (1, p̃·h)"
+  },
+  {
+   "old": "along D at (p·h)⁻¹(B; 0)",
+   "new": "along D at (p̃·h)⁻¹(B; 0)"
+  },
+  {
+   "unit_of_origin": "AuxPair.resDetDatum: Lean ∏ ψ (det …), direct weight",
+   "old": "ψ_w(det s_w)^{-1}",
+   "new": "ψ_w(det s_w)"
+  },
+  {
+   "unit_of_origin": "safety criterion [Lift.Pairing.ScaledCupBounds.of_isSafe], Lean H: ∀ g h ∈ galMonoid (Γ′)",
+   "old": "Suppose that for every g ∈ Γ:\n(S0) if g lies in the open subgroup Γ', the pair (g·X − X, g·X' − X') is safe;\n(S1) the pair (X − X_Q, g·X' − X') is safe;\n(S2) the pair (g·X_Q − X_Q, X' − φX') is safe;\n(S3) the pair (X_Q − φX, g·φX' − φX') is safe.",
+   "new": "Suppose that for all g, h in the open subgroup Γ':\n(S0) the pair (g·X − X, g·(h·X' − X')) is safe;\n(S1) the pair (X_Q − X, g·X' − X') is safe;\n(S2) the pair (g·X_Q − X_Q, g·(φX' − X')) is safe;\n(S3) the pair (φX − X_Q, g·φX' − φX') is safe."
+  },
+  {
+   "unit_of_origin": "safe move [SidePairing.isSafe_of_exponents], Lean: w, y over 0 with exponents o, o′; third-side point at σ^{−l}i; conclusion (zτw, y), (w, zτy) safe",
+   "old": "The safe move: a kernel-lattice element of one side and a Galois difference of the other side, both at a letter i, form a safe pair whenever a third-side point at a cut j with i = σ^{t}j, transported by φ^t, has exponents satisfying −z^{(t)} − δ < ε.",
+   "new": "The safe move: kernel-lattice elements w, y of the two sides at a letter i give safe pairs (zτ·w, y) and (w, zτ·y) whenever a third-side point at σ^{−l}i has exponents o₂ with o + o′ + [a ≥ l]·o₂(a−l, −u−u′−1) > 0."
+  },
+  {
+   "old": "Let j be a letter, t ≥ 0 and i = σ^{t}j. Let K be a point of the third side at the letter j over ℓ^{κ}, with exponent profile z non-increasing in the jump at every step, and let z^{(t)} be its Frobenius transport to i. Let y be an element of the kernel lattice of the extension of S at letter i with exponents ε. Let w = g·x − x be a Galois difference of an element x of the extension lattice of S' at letter i, with exponents δ. Suppose that for every step a and all jumps u ∈ U_{σ^{−a}i}, v ∈ U'_{σ^{−a}i} one has −z^{(t)}(a, −u−v−1) − δ(a, v) < ε(a, u), and also < −u when t = 0. Then the pair (y, w) is safe: its pairing value lies in the small part of the coefficient ring on which φ − 1 is integrally invertible. The same holds with the roles of S and S' exchanged.",
+   "new": "Let i be a letter and l ≥ 0. Let w and y be elements of the extension lattices of S and S' at letter i lying over 0 (kernel-lattice elements), with exponent profiles o and o′. Let the third side have a point over ℓ^{κ} at the letter σ^{−l}i whose exponent profile o₂ is non-increasing in the jump. Suppose that for every step a and all jumps u, u′ one has o(a, u) + o′(a, u′) + [a ≥ l]·o₂(a − l, −u − u′ − 1) > 0. Then the pairs (zτ·w, y) and (w, zτ·y) are safe, where zτ is the fixed unit of the Kummer chart: their pairing values lie in the small part of the coefficient ring on which φ − 1 is integrally invertible."
+  },
+  {
+   "unit_of_origin": "U0.5.2.1.1.1.1.1.1 = stdExchange_of_periods; Lean: D : X.Splitting W₁ b [IsBaseAdapted D], D₁ : W₁.Splitting W Unit [IsBaseAdapted D₁]",
+   "old": "Let X be a hermitian space with two adapted splittings D and D₁ into a space W₁ (rank n, signs s) and b hyperbolic planes.",
+   "new": "Let X be a hermitian space with an adapted splitting D into a space W₁ (rank n, signs s) and b hyperbolic planes, and let D₁ be an adapted splitting of W₁ into a space W and one hyperbolic plane."
+  },
+  {
+   "unit_of_origin": "same; Lean uses (G.sum p).1 * h, the real component of the block-diagonal image",
+   "old": "ω_∞(1, p·h) · v|_{(p·h)⁻¹ (B;0)}",
+   "new": "ω_∞(1, p̃·h) · v|_{(p̃·h)⁻¹ (B;0)}, where p̃ is the real component of the block-diagonal image of p in U(L)"
+  }
+ ]
+}

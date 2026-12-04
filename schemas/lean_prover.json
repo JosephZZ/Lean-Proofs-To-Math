@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "reconstructed": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alternative": {
+          "type": "string",
+          "minLength": 1
+        },
+        "report": {
+          "type": "object",
+          "properties": {
+            "compilation": {
+              "type": "string"
+            },
+            "sorry_goals": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "deviations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "proposals": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "lean_notes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "library_issues": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additions": {
+              "type": "object",
+              "properties": {
+                "lean_details": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "math_steps": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "lean_details",
+                "math_steps"
+              ],
+              "additionalProperties": false
+            },
+            "stuck": {
+              "type": "string"
+            },
+            "findings": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "nodes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "minItems": 1
+                  },
+                  "reads_as": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "lean_says": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "evidence": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "load_bearing": {
+                    "enum": [
+                      "yes",
+                      "no",
+                      "unclear"
+                    ]
+                  },
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "nodes",
+                  "reads_as",
+                  "lean_says",
+                  "evidence",
+                  "load_bearing",
+                  "description"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "compilation",
+            "sorry_goals",
+            "deviations",
+            "proposals",
+            "lean_notes",
+            "library_issues"
+          ],
+          "additionalProperties": false
+        },
+        "fidelity": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "reconstructed",
+        "report"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "nav": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "required": [
+        "nav"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

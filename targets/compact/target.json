@@ -1,0 +1,15 @@
+{
+ "project": "../grh-lean/grh-compact",
+ "map": "data/map-compact",
+ "initial_map": "../gmap/mapv2/index",
+ "root": "riemannHypothesis",
+ "notes": [
+  "targets/compact/FOCUS.md",
+  "targets/compact/GUIDE.md",
+  "targets/compact/INDEX.md",
+  "../author_note.txt"
+ ],
+ "literature_modules": [
+  "Lib."
+ ]
+}

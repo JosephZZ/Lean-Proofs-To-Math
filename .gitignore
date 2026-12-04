@@ -1,0 +1,20 @@
+/data/
+/runs/
+/agent_*.log
+/tests/*.log
+/tests/smoke/
+/tests/lean-check/
+__pycache__/
+*.pyc
+/data/map-compact/
+/data
+/runs
+/config.local.env
+*.bak-*
+# run outputs and campaign state (not part of the method code)
+/runs_*.log
+/runs_recalibrate/
+/lean_stage/*.log
+/lean_stage/*.json
+/lean_stage/refine/
+/lean_stage/reviews/
